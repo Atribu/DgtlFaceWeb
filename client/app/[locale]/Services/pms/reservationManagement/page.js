@@ -290,7 +290,7 @@ export default async function Page({ params }) {
       ? `${baseUrl}/tr/hizmetlerimiz`
       : `${baseUrl}/en/services`;
 
-  // Master'daki eski parent /tr/pms-ota-yonetimi değil,
+  // Master'daki eski parent /tr/pms-ota değil,
   // canlı PMS & OTA parent URL kullanılmalı.
   const parentPmsOtaUrl =
     locale === "tr"

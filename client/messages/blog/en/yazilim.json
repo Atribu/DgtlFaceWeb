@@ -636,7 +636,7 @@
         "Difficulty / Level: Intermediate–Expert",
         "Word Count Range: 2300–2700",
         "Refresh Cycle: 365 days",
-        "Canonical: /en/software/blog/next-how-to-install-a-corporate-website-architecture-with-js"
+        "Canonical: /en/software/blog/how-to-install-corporate-website-architecture-with-nextjs"
       ],
       "strategySummary": "This content acts as the core child that feeds the “Website Development” service page with technical authority: It positions Next.js as an enterprise architecture decision system, not “just a framework”. Strengthens the consideration phase in Funnel; On the agency and brand side, \"SSR or SSG, what should be the URL and locale strategy, how to scale integrations?\" It clarifies decisions such as. Main business question: How do I maintain the performance/SEO advantage with the right rendering strategy + URL/route architecture + integration plan in Next.js? Dynamic layers such as reservation/room/price in hotel projects; In B2B, the lead + CMS/CRM scale is the testing ground for this architecture."
     },
@@ -2564,7 +2564,7 @@
     "relatedPosts": [
       {
         "title": "How to Set Up Corporate Website Architecture with Next.js?",
-        "href": "/en/software/blog/next-how-to-install-a-corporate-website-architecture-with-js"
+        "href": "/en/software/blog/how-to-install-corporate-website-architecture-with-nextjs"
       },
       {
         "title": "Hreflang and Multilingual Technical SEO: Mapping Guide",

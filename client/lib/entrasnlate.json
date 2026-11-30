@@ -7952,8 +7952,8 @@
         },
         "meta": {
             "silo": "Software",
-            "parentUrl": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
-            "url": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri-sss",
+            "parentUrl": "https://dgtlface.com/tr/yazilim",
+            "url": "https://dgtlface.com/tr/yazilim-sss",
             "title": "Web & Software Services FAQ – Comprehensive Guide to Web & Software Infrastructures | DGTLFACE",
             "description": "Frequently asked questions about Web & Software Services; corporate websites, reservation infrastructures and integrated software solutions. You can find DGTLFACE's professional approach focused on hotel and tourism on this FAQ page.",
             "pageName": "Web & Software Services FAQ (Infrastructure and Development Questions)",
@@ -8263,8 +8263,8 @@
         },
         "meta": {
             "silo": "Creative",
-            "mainPageUrl": "https://dgtlface.com/tr/creative-ve-tasarim",
-            "url": "https://dgtlface.com/tr/creative-ve-tasarim-sss",
+            "mainPageUrl": "https://dgtlface.com/tr/creative",
+            "url": "https://dgtlface.com/tr/creative-sss",
             "title": "Creative & Design Services FAQ – Brand Communication and Design Processes Guide | DGTLFACE",
             "description": "Frequently asked questions about Creative & Design Services; graphic design, video production, campaign creatives and brand identity. You can find DGTLFACE's professional approach focused on hotel and tourism on this FAQ page.",
             "pageName": "Creative & Design Services FAQ",
@@ -8530,7 +8530,7 @@
                 "items": [
                     {
                         "q": "How can I get a quote for Creative & Design Services with DGTLFACE?",
-                        "a": "All you have to do is share a brief outlining your brand, industry, target markets, the types of creative you need (graphics, video, motion, brandbook, etc.) and your budget range. In line with this information, the DGTLFACE team prepares a proposal and road map that includes scope, duration and cost framework. (Primary CTA: Get a quote for Creative & Design Services → /tr/creative-ve-tasarim)"
+                        "a": "All you have to do is share a brief outlining your brand, industry, target markets, the types of creative you need (graphics, video, motion, brandbook, etc.) and your budget range. In line with this information, the DGTLFACE team prepares a proposal and road map that includes scope, duration and cost framework. (Primary CTA: Get a quote for Creative & Design Services → /tr/creative)"
                     },
                     {
                         "q": "What does the call to “consult with an expert” mean on the creative side?",
@@ -8582,8 +8582,8 @@
         },
         "meta": {
             "silo": "Call Center",
-            "mainPageUrl": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
-            "pageUrl": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri-sss",
+            "mainPageUrl": "https://dgtlface.com/tr/cagri-merkezi",
+            "pageUrl": "https://dgtlface.com/tr/cagri-merkezi-sss",
             "title": "Call Center Services FAQ – Comprehensive Guide to Call Center Operations | DGTLFACE",
             "description": "Frequently asked questions about Call Center Services; multilingual support, reservations, after-sales processes and performance tracking. You can find DGTLFACE's professional approach focused on hotel and tourism on this FAQ page.",
             "primaryIntent": "transactional",
@@ -8893,8 +8893,8 @@
         },
         "meta": {
             "silo": "PMS & OTA",
-            "mainPageUrl": "https://dgtlface.com/tr/pms-ota-yonetimi",
-            "url": "https://dgtlface.com/tr/pms-ota-yonetimi-sss",
+            "mainPageUrl": "https://dgtlface.com/tr/pms-ota",
+            "url": "https://dgtlface.com/tr/pms-ota-sss",
             "title": "PMS & OTA Management FAQ – Hotel Technologies and Channel Management Guide | DGTLFACE",
             "metaDescription": "Frequently asked questions about PMS & OTA Management; hotel channel management, price optimization and reservation automation. You can find DGTLFACE's professional approach focused on hotel and tourism on this FAQ page.",
             "pageNameH1": "PMS & OTA Management FAQ",
@@ -9129,7 +9129,7 @@
                 "items": [
                     {
                         "q": "How can I get a quote for PMS & OTA Management with DGTLFACE?",
-                        "a": "<ul><li>It is sufficient to share a short brief summarizing your current PMS and channel manager status,</li><li>the OTAs and channels you work with,</li><li>the number of rooms and hotel type,</li><li>the problems you are experiencing (overbooking, manual work, price confusion, reporting, etc.)</li></ul>. DGTLFACE team; It prepares a proposal and roadmap for your PMS–OTA model, including scope, duration and cost.<strong>Primary CTA:</strong> <a href=\"/tr/pms-ota-yonetimi\">Get a quote for PMS & OTA Management</a>"
+                        "a": "<ul><li>It is sufficient to share a short brief summarizing your current PMS and channel manager status,</li><li>the OTAs and channels you work with,</li><li>the number of rooms and hotel type,</li><li>the problems you are experiencing (overbooking, manual work, price confusion, reporting, etc.)</li></ul>. DGTLFACE team; It prepares a proposal and roadmap for your PMS–OTA model, including scope, duration and cost.<strong>Primary CTA:</strong> <a href=\"/tr/pms-ota\">Get a quote for PMS & OTA Management</a>"
                     },
                     {
                         "q": "What does the call “consult with an expert” mean on the PMS & OTA side?",
@@ -9137,7 +9137,7 @@
                     },
                     {
                         "q": "Which pages should I review after the PMS & OTA Management FAQ?",
-                        "a": "<ul><li>PMS & OTA Management → <a href=\"/tr/pms-ota-yonetimi\">/tr/pms-ota-yonetimi</a></li><li>PMS Installation → <a href=\"/Services/pms/pmsInstallation\">pms integration</a></li><li>Hotel Digital Marketing → <a href=\"/tr/otel-dijital-marketing\">/tr/otel-digital-marketing</a></li><li>SEM → <a href=\"/Services/sem\">sem</a></li><li>General FAQ → <a href=\"/tr/sss\">/tr/faq</a></li></ul>These pages will help you see more clearly the relationship between hotel technologies, channel management and digital marketing."
+                        "a": "<ul><li>PMS & OTA Management → <a href=\"/tr/pms-ota\">/tr/pms-ota</a></li><li>PMS Installation → <a href=\"/Services/pms/pmsInstallation\">pms integration</a></li><li>Hotel Digital Marketing → <a href=\"/tr/otel-dijital-marketing\">/tr/otel-digital-marketing</a></li><li>SEM → <a href=\"/Services/sem\">sem</a></li><li>General FAQ → <a href=\"/tr/sss\">/tr/faq</a></li></ul>These pages will help you see more clearly the relationship between hotel technologies, channel management and digital marketing."
                     }
                 ]
             }
@@ -9181,7 +9181,7 @@
         },
         "meta": {
             "silo": "Data Analysis & Reporting",
-            "mainUrl": "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+            "mainUrl": "https://dgtlface.com/tr/raporlama",
             "pageUrl": "https://dgtlface.com/tr/veri-analiz-ve-raporlama-sss",
             "title": "Data Analysis & Reporting FAQ – Comprehensive Guide to Data Analysis and Reporting | DGTLFACE",
             "description": "Frequently asked questions about Data Analysis & Reporting; Data-driven decision making via GA4, Looker Studio and performance panels. You can find DGTLFACE's professional approach focused on hotel and tourism on this FAQ page.",
@@ -9544,7 +9544,7 @@
                 "items": [
                     {
                         "q": "What channels does your hotel digital marketing service cover?",
-                        "a": "Our hotel digital marketing service; <ul><li>SEO and content production (/Services/seo)</li><li>Google Ads, metasearch and other SEM channels (/Services/sem)</li><li>Social media management and advertisements (/Services/smm)</li><li>Web & software (corporate site + reservation infrastructure) (/tr/web-and-software-services)</li><li>PMS & OTA management (/tr/pms-ota-yonetimi)</li><li>Call center & message management (/tr/cagri-center-services)</li><li>Data analysis & reporting (/tr/data-analysis-and-reporting)</li></ul>All these topics are handled under a single strategy and a single reporting framework."
+                        "a": "Our hotel digital marketing service; <ul><li>SEO and content production (/Services/seo)</li><li>Google Ads, metasearch and other SEM channels (/Services/sem)</li><li>Social media management and advertisements (/Services/smm)</li><li>Web & software (corporate site + reservation infrastructure) (/tr/web-and-software-services)</li><li>PMS & OTA management (/tr/pms-ota)</li><li>Call center & message management (/tr/cagri-center-services)</li><li>Data analysis & reporting (/tr/data-analysis-and-reporting)</li></ul>All these topics are handled under a single strategy and a single reporting framework."
                     },
                     {
                         "q": "What role does SEO play in hotel digital marketing?",
@@ -11392,7 +11392,7 @@
                 "items": [
                     {
                         "q": "What does your local SEO service include?",
-                        "a": "<ul><li>Google Business Profile (GBP) installation and optimization,</li><li>arrangement of category, description, services and feature fields,</li><li>NAP (Name–Address–Phone) consistency analysis,</li><li>compatibility in maps and local directories (Maps, Apple, Yandex, etc.),</li><li>comment and score strategy,</li><li>local landing page and destination content recommendations,</li><li>performance and reporting. (call, route, web click, reservation).</li></ul>(→ <a href=\"/tr/seo/local-seo\">/tr/seo/local-seo</a>, <a href=\"/tr/seo-hizmetleri\">/tr/seo-hizmetleri</a>)"
+                        "a": "<ul><li>Google Business Profile (GBP) installation and optimization,</li><li>arrangement of category, description, services and feature fields,</li><li>NAP (Name–Address–Phone) consistency analysis,</li><li>compatibility in maps and local directories (Maps, Apple, Yandex, etc.),</li><li>comment and score strategy,</li><li>local landing page and destination content recommendations,</li><li>performance and reporting. (call, route, web click, reservation).</li></ul>(→ <a href=\"/tr/seo/local-seo\">/tr/seo/local-seo</a>, <a href=\"/tr/seo\">/tr/seo</a>)"
                     },
                     {
                         "q": "Which areas are critical in Google Business Profile optimization?",
@@ -14802,7 +14802,7 @@
                     },
                     {
                         "q": "Which pages should I review after the KVKK Compliance Service FAQ?",
-                        "a": "<ul><li> href=\"/tr/yazilim/cms-integrasyon\">CMS Integration</a> → /tr/yazilim/cms-integrasyon</li><li><a href=\"/tr/yazilim/server-guvenlik\">Server & Security</a> → /tr/yazilim/server-guvenlik</li><li><a href=\"/tr/yazilim/bakim-ve-destek\">Maintenance & Support</a> → /tr/yazilim/maintenance-ve-destek</li><li><a href=\"/tr/otel-dijital-pazarlama\">Hotel Digital Marketing</a> → /tr/otel-dijital-marketing</li></ul>These pages are based on a KVKK compliant technical infrastructure; It helps to show how it should be handled as a whole with web, CMS, security and digital marketing layers."
+                        "a": "<ul><li> href=\"/tr/yazilim/cms-integrasyon\">CMS Integration</a> → /tr/yazilim/cms-integrasyon</li><li><a href=\"/tr/yazilim/server-guvenlik\">Server & Security</a> → /tr/yazilim/server-guvenlik</li><li><a href=\"/tr/yazilim/bakim-ve-destek\">Maintenance & Support</a> → /tr/yazilim/maintenance-ve-destek</li><li><a href=\"/tr/otel\">Hotel Digital Marketing</a> → /tr/otel-dijital-marketing</li></ul>These pages are based on a KVKK compliant technical infrastructure; It helps to show how it should be handled as a whole with web, CMS, security and digital marketing layers."
                     }
                 ]
             }
@@ -30936,13 +30936,13 @@
                 "sheetSummary": [
                     "Silo: Software",
                     "Page (Hub) / URL: Website Development — /tr/software/website-development",
-                    "Blog / URL: /tr/software/blog/next-how-to-install-a-corporate-website-architecture-with-js",
+                    "Blog / URL: /tr/software/blog/how-to-install-corporate-website-architecture-with-nextjs",
                     "Blog Type: Core",
                     "Intent: Informational + Strategic (MoFu)",
                     "Difficulty / Level: Intermediate–Expert",
                     "Word Count Range: 2300–2700",
                     "Refresh Cycle: 365 days",
-                    "Canonical: /en/software/blog/next-how-to-install-a-corporate-website-architecture-with-js"
+                    "Canonical: /en/software/blog/how-to-install-corporate-website-architecture-with-nextjs"
                 ],
                 "strategySummary": "This content acts as the core child that feeds the “Website Development” service page with technical authority: It positions Next.js as an enterprise architecture decision system, not “just a framework”. Strengthens the consideration phase in Funnel; On the agency and brand side, \"SSR or SSG, what should be the URL and locale strategy, how to scale integrations?\" It clarifies decisions such as. Main business question: How do I maintain the performance/SEO advantage with the right rendering strategy + URL/route architecture + integration plan in Next.js? Dynamic layers such as reservation/room/price in hotel projects; In B2B, the lead + CMS/CRM scale is the testing ground for this architecture."
             },
@@ -33352,7 +33352,7 @@
                             "style": "ul",
                             "items": [
                                 "Hotel SEO guide: https://dgtlface.com/tr/otel/seo",
-                                "Hotel digital marketing hub: https://dgtlface.com/tr/otel-dijital-pazarlama",
+                                "Hotel digital marketing hub: https://dgtlface.com/tr/otel",
                                 "Technical SEO: https://dgtlface.com/tr/seo/teknik-seo",
                                 "Content SEO: https://dgtlface.com/tr/seo/icerik-seo",
                                 "Online sales / PMS-OTA context: https://dgtlface.com/tr/pms-ota/online-satis"
@@ -37146,7 +37146,7 @@
                                 "Fill in the mapping table and verify with test import (sample → expansion).",
                                 "Track the fixes with the error log and check the quality with the first reports after go-live."
                             ],
-                            "href": "/downloads/data-area-map-migration-test-checklist-v1.0.pdf",
+                            "href": "/downloads/data-alan-haritasi-migration-test-checklist-v1.0",
                             "buttonLabel": "Download Template"
                         },
                         {
@@ -37256,7 +37256,7 @@
                 },
                 {
                     "label": "PMS & OTA Management",
-                    "href": "https://dgtlface.com/tr/pms-ota-yonetimi"
+                    "href": "https://dgtlface.com/tr/pms-ota"
                 },
                 {
                     "label": "Online Sales",
@@ -37647,7 +37647,7 @@
                 "internalLinkTargets": [
                     "https://dgtlface.com/tr/raporlama/looker-studio",
                     "https://dgtlface.com/tr/raporlama/satis-donusum",
-                    "https://dgtlface.com/tr/pms-ota-yonetimi",
+                    "https://dgtlface.com/tr/pms-ota",
                     "https://dgtlface.com/tr/pms-ota/online-satis",
                     "https://dgtlface.com/tr/cagri-merkezi/performance-analizi",
                     "https://dgtlface.com/tr/raporlama"
@@ -37749,7 +37749,7 @@
                 },
                 {
                     "label": "Hotel digital marketing hub",
-                    "href": "https://dgtlface.com/tr/otel-dijital-pazarlama"
+                    "href": "https://dgtlface.com/tr/otel"
                 },
                 {
                     "label": "Content SEO",
@@ -38013,7 +38013,7 @@
                             "style": "ul",
                             "items": [
                                 "Hotel SEO service page: https://dgtlface.com/tr/otel/seo",
-                                "Hotel digital marketing hub: https://dgtlface.com/tr/otel-dijital-pazarlama",
+                                "Hotel digital marketing hub: https://dgtlface.com/tr/otel",
                                 "Content SEO: https://dgtlface.com/tr/seo/icerik-seo",
                                 "Local SEO: https://dgtlface.com/tr/seo/yerel-seo",
                                 "SMM content production (destination content process): https://dgtlface.com/tr/smm/icerik-uretimi"
@@ -41706,7 +41706,7 @@
                 },
                 {
                     "label": "PMS & OTA management",
-                    "href": "https://dgtlface.com/tr/pms-ota-yonetimi"
+                    "href": "https://dgtlface.com/tr/pms-ota"
                 },
                 {
                     "label": "PMS & OTA online sales",
@@ -41714,7 +41714,7 @@
                 },
                 {
                     "label": "Hotel digital marketing",
-                    "href": "https://dgtlface.com/tr/otel-dijital-pazarlama"
+                    "href": "https://dgtlface.com/tr/otel"
                 }
             ],
             "relatedPosts": [],
@@ -42183,7 +42183,7 @@
                         "CTA (Secondary): Download Multi-Property Hotel Dashboard Sample Template — “With the ready template, you can quickly set up and standardize the group panel and hotel drill-down pages.”",
                         "Secondary CTA Type: Download Asset",
                         "CTA Intensity (Intent: Informational + Strategic / MoFu): Primary CTA: 2 times ✅ (at the end of H1 + last 1/3) | Secondary CTA: 1 time ✅",
-                        "Link Placement (Internal Link Targets): https://dgtlface.com/tr/raporlama, https://dgtlface.com/tr/raporlama/looker-studio, https://dgtlface.com/tr/raporlama/benchmark-analizi, https://dgtlface.com/tr/pms-ota-yonetimi, https://dgtlface.com/tr/pms-ota/online-satis, https://dgtlface.com/tr/otel-dijital-pazarlama"
+                        "Link Placement (Internal Link Targets): https://dgtlface.com/tr/raporlama, https://dgtlface.com/tr/raporlama/looker-studio, https://dgtlface.com/tr/raporlama/benchmark-analizi, https://dgtlface.com/tr/pms-ota, https://dgtlface.com/tr/pms-ota/online-satis, https://dgtlface.com/tr/otel"
                     ]
                 }
             }
@@ -42266,11 +42266,11 @@
                 },
                 {
                     "label": "Hotel digital marketing",
-                    "href": "https://dgtlface.com/tr/otel-dijital-pazarlama"
+                    "href": "https://dgtlface.com/tr/otel"
                 },
                 {
                     "label": "SEO services",
-                    "href": "https://dgtlface.com/tr/seo-hizmetleri"
+                    "href": "https://dgtlface.com/tr/seo"
                 }
             ],
             "relatedPosts": [],
@@ -50807,7 +50807,7 @@
                                 "Standardize the price/condition data coming from the system as a “single line summary”.",
                                 "Correct multilingual texts with localization, not literal translation.",
                                 "Add “web advantage” (flexible cancellation, special offer, call support) block against OTA competitor.",
-                                "Strengthen your entity graph with internal links:\n\t• “hotel digital marketing” → https://dgtlface.com/tr/otel-dijital-pazarlama\n\t• “reservation management (PMS/OTA)” → https://dgtlface.com/tr/pms-ota/rezervasyon-yonetimi\n\t• “website development” → https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme\n\t• “web & software services” → https://dgtlface.com/tr/web-ve-yazilim-hizmetleri"
+                                "Strengthen your entity graph with internal links:\n\t• “hotel digital marketing” → https://dgtlface.com/tr/otel\n\t• “reservation management (PMS/OTA)” → https://dgtlface.com/tr/pms-ota/rezervasyon-yonetimi\n\t• “website development” → https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme\n\t• “web & software services” → https://dgtlface.com/tr/yazilim"
                             ]
                         }
                     ]
@@ -52117,7 +52117,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Internal link suggestions (compatible with Technical SEO note):\n\t• PMS installation: https://dgtlface.com/tr/pms-ota/pms-kurulum\n\t• Channel management: https://dgtlface.com/tr/pms-ota/kanal-yonetimi\n\t• OTA management: https://dgtlface.com/tr/otel/ota-yonetimi\n\t• Silo hub (Assumption): https://dgtlface.com/tr/pms-ota-yonetimi"
+                            "text": "Internal link suggestions (compatible with Technical SEO note):\n\t• PMS installation: https://dgtlface.com/tr/pms-ota/pms-kurulum\n\t• Channel management: https://dgtlface.com/tr/pms-ota/kanal-yonetimi\n\t• OTA management: https://dgtlface.com/tr/otel/ota-yonetimi\n\t• Silo hub (Assumption): https://dgtlface.com/tr/pms-ota"
                         }
                     ]
                 },
@@ -53764,7 +53764,7 @@
                         "Deliverables / Proof Card — 1200×1200 — hotel-instagram-strategy-guide-proof-08.webp — Card showing hotel social media deliverables and proof of trust"
                     ],
                     "technicalChecklist": [
-                        "Primary CTA target: https://dgtlface.com/tr/otel/sosyal-medya or https://dgtlface.com/tr/otel-dijital-pazarlama",
+                        "Primary CTA target: https://dgtlface.com/tr/otel/sosyal-medya or https://dgtlface.com/tr/otel",
                         "Secondary CTA target: https://dgtlface.com/tr/smm/icerik-uretimi or calendar asset page",
                         "Intent = Informational (MoFu): Primary CTA 2 times (H1 at the end of the intro + last 1/3), Secondary CTA 1 time (middle section / funnel or calendar part)",
                         "Table name: 1 Monthly Theme × Format × CTA Plan",
@@ -57553,7 +57553,7 @@
                 "secondary": {
                     "label": "Download Booking & Expedia Setup and Test Checklist",
                     "text": "Reduce go-live errors by following room/rate mapping and test reservation steps on a single page.",
-                    "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf"
+                    "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf"
                 }
             },
             "internalLinks": [
@@ -57944,7 +57944,7 @@
                                 "Latency observation target (minutes) was determined",
                                 "First 30-day monitoring KPI set determined"
                             ],
-                            "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf",
+                            "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf",
                             "buttonLabel": "Download Checklist"
                         },
                         {
@@ -57977,7 +57977,7 @@
                             "variant": "secondary",
                             "label": "Download Booking & Expedia Setup and Test Checklist",
                             "text": "Reduce go-live errors by following room/rate mapping and test reservation steps on a single page.",
-                            "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf"
+                            "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf"
                         }
                     ]
                 }
@@ -60706,7 +60706,7 @@
                         "CTA intensity (Intent: Informational + Strategic / MoFu): Primary CTA: 2 times (H1 at the end of the introduction + last 1/3), Secondary CTA: 1 time (middle section)",
                         "Primary CTA target: https://dgtlface.com/tr/seo/yerel-seo",
                         "Secondary CTA target: Assumption: the downloadable asset is served from a download area on the Local SEO page or from the source section on the performance analysis page (e.g. https://dgtlface.com/tr/seo/yerel-seo).",
-                        "Internal link targets (sheet): https://dgtlface.com/tr/seo/yerel-seo, https://dgtlface.com/tr/otel-dijital-pazarlama, https://dgtlface.com/tr/cagri-merkezi/performans-analizi"
+                        "Internal link targets (sheet): https://dgtlface.com/tr/seo/yerel-seo, https://dgtlface.com/tr/otel, https://dgtlface.com/tr/cagri-merkezi/performans-analizi"
                     ]
                 }
             }

@@ -137,7 +137,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Looker Studio (eski adıyla Data Studio), farklı kaynaklardan gelen verileri tek bir yerde toplayıp okunabilir, paylaşılabilir ve otomatik güncellenen dashboard’lara dönüştürür. Otel özelinde değerinin sebebi “rapor üretmek” değil; karar vermek için gerekli sinyalleri (trafik, talep, rezervasyon, gelir, maliyet) aynı ekranda buluşturmasıdır. Bu yaklaşım, otel ekiplerinin [veri kaynaklarını tek panelde görmek](/tr/veri-analiz-ve-raporlama) ve aynı rapor diliyle karar almak için ihtiyaç duyduğu yapının temelidir. Özellikle Antalya, Belek, Side, Kemer ve Bodrum gibi sezon dalgalanması yüksek destinasyonlarda “bu hafta ne oldu?” sorusuna hızlı cevap vermek kritik hale gelir."
+            "text": "Looker Studio (eski adıyla Data Studio), farklı kaynaklardan gelen verileri tek bir yerde toplayıp okunabilir, paylaşılabilir ve otomatik güncellenen dashboard’lara dönüştürür. Otel özelinde değerinin sebebi “rapor üretmek” değil; karar vermek için gerekli sinyalleri (trafik, talep, rezervasyon, gelir, maliyet) aynı ekranda buluşturmasıdır. Bu yaklaşım, otel ekiplerinin [veri kaynaklarını tek panelde görmek](/tr/raporlama) ve aynı rapor diliyle karar almak için ihtiyaç duyduğu yapının temelidir. Özellikle Antalya, Belek, Side, Kemer ve Bodrum gibi sezon dalgalanması yüksek destinasyonlarda “bu hafta ne oldu?” sorusuna hızlı cevap vermek kritik hale gelir."
           },
           {
             "type": "h3",
@@ -821,7 +821,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap :\nLooker Studio’da tek panel için önce GA4’ü “ortak omurga” yaparsınız; SEO (Search Console), SEM (Google Ads), SMM (Meta Ads / sosyal metrikler) verilerini bağlar, ardından “ortak KPI panosu” ile kanalları aynı ölçekte kıyaslarsınız. Son adımda, trafik→dönüşüm→gelir akışını tek ekranda gösterip kanal katkısını görünür kılarsınız. Bu yaklaşım, otellerin çok parçalı kanal verisini tek bir [multi-channel hotel reporting](/tr/veri-analiz-ve-raporlama) yapısı içinde okumasını sağlar."
+            "text": "Kısa cevap :\nLooker Studio’da tek panel için önce GA4’ü “ortak omurga” yaparsınız; SEO (Search Console), SEM (Google Ads), SMM (Meta Ads / sosyal metrikler) verilerini bağlar, ardından “ortak KPI panosu” ile kanalları aynı ölçekte kıyaslarsınız. Son adımda, trafik→dönüşüm→gelir akışını tek ekranda gösterip kanal katkısını görünür kılarsınız. Bu yaklaşım, otellerin çok parçalı kanal verisini tek bir [multi-channel hotel reporting](/tr/raporlama) yapısı içinde okumasını sağlar."
           },
           {
             "type": "p",
@@ -1346,7 +1346,7 @@
       },
       {
         "label": "PMS ve OTA Yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       },
       {
         "label": "Online Satış",
@@ -1407,7 +1407,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "GA4 ve Ads verisi “talep ve dijital davranış” tarafını gösterir; ancak otel satışında kararın özü PMS/OTA gelir gerçekliğidir. Çünkü “tıklama ve dönüşüm” her zaman “check-in ve net gelir” anlamına gelmeyebilir. İptal/no-show, komisyon, oda tipi dağılımı ve ülke kırılımı gibi revenue sinyalleri çoğu zaman PMS/OTA’da yaşar. Bu nedenle otellerin yalnızca trafik verisini değil, gelir gerçekliğini de [RevPAR dashboard](/tr/veri-analiz-ve-raporlama) mantığıyla birlikte okuması gerekir."
+            "text": "GA4 ve Ads verisi “talep ve dijital davranış” tarafını gösterir; ancak otel satışında kararın özü PMS/OTA gelir gerçekliğidir. Çünkü “tıklama ve dönüşüm” her zaman “check-in ve net gelir” anlamına gelmeyebilir. İptal/no-show, komisyon, oda tipi dağılımı ve ülke kırılımı gibi revenue sinyalleri çoğu zaman PMS/OTA’da yaşar. Bu nedenle otellerin yalnızca trafik verisini değil, gelir gerçekliğini de [RevPAR dashboard](/tr/raporlama) mantığıyla birlikte okuması gerekir."
           },
           {
             "type": "p",
@@ -1476,7 +1476,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu kısım, teknik kısmı sade tutarken revenue kararını güçlendiren alanları netleştirir. Amaç: “her alanı almak” değil, panelin karar sorularını cevaplaması. Veri modeli doğru kurulduğunda, [kanal bazlı doluluk ve gelir](/tr/pms-ota-yonetimi) kararlarını operasyonel rezervasyon yönetimiyle aynı çerçevede okumak mümkün olur."
+            "text": "Bu kısım, teknik kısmı sade tutarken revenue kararını güçlendiren alanları netleştirir. Amaç: “her alanı almak” değil, panelin karar sorularını cevaplaması. Veri modeli doğru kurulduğunda, [kanal bazlı doluluk ve gelir](/tr/pms-ota) kararlarını operasyonel rezervasyon yönetimiyle aynı çerçevede okumak mümkün olur."
           },
           {
             "type": "h3",
@@ -1745,7 +1745,7 @@
         "/tr/raporlama/blog/otel-satis-hunisi-looker-studio",
         "/tr/raporlama/blog/google-hotel-ads-ve-metasearch-performansi-looker-studio",
         "/tr/raporlama/blog/ga4-ve-looker-studio-veri-farklari",
-        "/tr/pms-ota-yonetimi",
+        "/tr/pms-ota",
         "/tr/pms-ota/online-satis",
         "/tr/raporlama/satis-donusum",
         "/tr/cagri-merkezi/performans-analizi"
@@ -1876,7 +1876,7 @@
       },
       {
         "label": "PMS / OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       },
       {
         "label": "Online satış",
@@ -1884,7 +1884,7 @@
       },
       {
         "label": "Otel dijital pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -1914,7 +1914,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Çok otelli mimariyi 4 parçayla kurun: (1) Property bazlı veri yapısı ve ortak sözlük, (2) üstte grup KPI özet dashboard’u, (3) altta otel bazlı drill-down dashboard katmanları, (4) rol bazlı erişim ve filtre/view kurgusu. Böylece hem grup toplam performansı tek ekranda görünür olur, hem de her otelin detayına kontrollü şekilde inilir. Bu yaklaşım, grup yapısını daha geniş bir [multi-property reporting](/tr/veri-analiz-ve-raporlama) mimarisi içinde yönetilebilir hale getirir."
+            "text": "Çok otelli mimariyi 4 parçayla kurun: (1) Property bazlı veri yapısı ve ortak sözlük, (2) üstte grup KPI özet dashboard’u, (3) altta otel bazlı drill-down dashboard katmanları, (4) rol bazlı erişim ve filtre/view kurgusu. Böylece hem grup toplam performansı tek ekranda görünür olur, hem de her otelin detayına kontrollü şekilde inilir. Bu yaklaşım, grup yapısını daha geniş bir [multi-property reporting](/tr/raporlama) mimarisi içinde yönetilebilir hale getirir."
           },
           {
             "type": "h3",
@@ -2146,7 +2146,7 @@
           },
           {
             "type": "p",
-            "text": "Kanal, fiyat, oda tipi ve müsaitlik verisinin sağlıklı akması için dashboard yapısını [tesis bazlı PMS ve OTA yönetimi](/tr/pms-ota-yonetimi) mantığıyla aynı sözlükte toplamak gerekir."
+            "text": "Kanal, fiyat, oda tipi ve müsaitlik verisinin sağlıklı akması için dashboard yapısını [tesis bazlı PMS ve OTA yönetimi](/tr/pms-ota) mantığıyla aynı sözlükte toplamak gerekir."
           },
           {
             "type": "media",
@@ -2279,7 +2279,7 @@
           },
           {
             "type": "p",
-            "text": "Tesis bazında kampanya görünürlüğü, kanal katkısı ve marka etkisini birlikte okumak isteyen ekipler için [grup otel dijital pazarlama performansı](/tr/otel-dijital-pazarlama) bu yapının önemli tamamlayıcısıdır."
+            "text": "Tesis bazında kampanya görünürlüğü, kanal katkısı ve marka etkisini birlikte okumak isteyen ekipler için [grup otel dijital pazarlama performansı](/tr/otel) bu yapının önemli tamamlayıcısıdır."
           },
           {
             "type": "media",
@@ -2380,7 +2380,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Executive dashboard, çok dilli / çok para birimli panel ve BigQuery sibling linkleri doğru bölümlere yerleştirildi",
           "Benchmark Analizi, PMS / OTA Yönetimi, Online Satış ve Otel Dijital Pazarlama bağlantıları grup performansı ve tesis kıyası bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -2509,7 +2509,7 @@
           },
           {
             "type": "p",
-            "text": "Executive dashboard, çok kanallı veriyi tek ekranda özetleyen bir “karar panelidir”. En iyi tasarım; 10–15 KPI’ı üstte özet kartlar, ortada trend ve sapma, altta kanal katkısı şeklinde katmanlar. Her KPI’nın “ne yapalım?” aksiyonuna bağlandığı kısa notlar, dashboard’u rapor değil yönetim aracı yapar. Bu yaklaşım, satış, pazarlama ve gelir verisini tek bir [merkezi veri analiz mimarisi](/tr/veri-analiz-ve-raporlama) içinde okuyabilen yönetim ekipleri için çok daha işlevsel hale gelir."
+            "text": "Executive dashboard, çok kanallı veriyi tek ekranda özetleyen bir “karar panelidir”. En iyi tasarım; 10–15 KPI’ı üstte özet kartlar, ortada trend ve sapma, altta kanal katkısı şeklinde katmanlar. Her KPI’nın “ne yapalım?” aksiyonuna bağlandığı kısa notlar, dashboard’u rapor değil yönetim aracı yapar. Bu yaklaşım, satış, pazarlama ve gelir verisini tek bir [merkezi veri analiz mimarisi](/tr/raporlama) içinde okuyabilen yönetim ekipleri için çok daha işlevsel hale gelir."
           },
           {
             "type": "h3",
@@ -3019,7 +3019,7 @@
         "tableStandard": "Tablo adı: “Executive KPI Seti (GM/Owner) — Kaynak & Karar”",
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Çok otelli mimari, hedef-gerçekleşen KPI ve görsel tasarım sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, Benchmark Analizi ve Online Satış bağlantıları yönetim toplantısı ve karar destek akışıyla ilişkilendirildi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -3111,7 +3111,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "OTA Fiyat Benchmark’ı",
@@ -3135,7 +3135,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -3163,7 +3163,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çerçeve, KPI’larınızı “tek başına” değil bağlam içinde yorumlamayı sağlar. Örneğin doluluğunuz artmış olabilir; ancak aynı dönemde rakip set doluluğu daha hızlı arttıysa, aslında pay kaybediyor olabilirsiniz. Tam tersi de mümkündür: Doluluğunuz sabit kalır ama rakipler düşerse, pazarda göreli olarak güçlenirsiniz. Bu yaklaşım, benchmark’ı yalnızca rakip izleme değil; fiyat, doluluk, gelir ve kanal verisini birlikte okuyan bir [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) olarak konumlandırır."
+            "text": "Bu çerçeve, KPI’larınızı “tek başına” değil bağlam içinde yorumlamayı sağlar. Örneğin doluluğunuz artmış olabilir; ancak aynı dönemde rakip set doluluğu daha hızlı arttıysa, aslında pay kaybediyor olabilirsiniz. Tam tersi de mümkündür: Doluluğunuz sabit kalır ama rakipler düşerse, pazarda göreli olarak güçlenirsiniz. Bu yaklaşım, benchmark’ı yalnızca rakip izleme değil; fiyat, doluluk, gelir ve kanal verisini birlikte okuyan bir [veri analiz ve raporlama mimarisi](/tr/raporlama) olarak konumlandırır."
           },
           {
             "type": "p",
@@ -3623,7 +3623,7 @@
           },
           {
             "type": "p",
-            "text": "Benchmark çıktıları yalnızca rakip kıyası için değil, fiyatlama, kampanya ve direct booking öncelikleri için de kullanılmalıdır; bu yüzden sonuçları [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) ile birlikte değerlendirin. Süreç, KPI seçimi ve raporlama detayları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da göz atabilirsiniz."
+            "text": "Benchmark çıktıları yalnızca rakip kıyası için değil, fiyatlama, kampanya ve direct booking öncelikleri için de kullanılmalıdır; bu yüzden sonuçları [otel dijital pazarlama kararları](/tr/otel) ile birlikte değerlendirin. Süreç, KPI seçimi ve raporlama detayları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da göz atabilirsiniz."
           },
           {
             "type": "p",
@@ -3732,7 +3732,7 @@
         ],
         "technicalChecklist": [
           "Parent_URL intro paragrafında /tr/raporlama/benchmark-analizi adresine bağlandı",
-          "Cluster hub /tr/veri-analiz-ve-raporlama ilk bölüm bağlamında eklendi",
+          "Cluster hub /tr/raporlama ilk bölüm bağlamında eklendi",
           "Money page ikinci kez rakip set seçimi bölümünde kullanıldı; üçüncü görünür kullanım eklenmedi",
           "Sibling linkler: OTA fiyat benchmarkı, PMS gelir benchmarkı ve benchmark dashboard tasarımı doğru bağlamlarda yerleştirildi",
           "Cross-silo linkler: Satış Dönüşüm, PMS / OTA Online Satış ve Otel Dijital Pazarlama doğal geçişlerle eklendi",
@@ -3836,7 +3836,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Otel Benchmark Analizi Nedir?",
@@ -3909,7 +3909,7 @@
           },
           {
             "type": "p",
-            "text": "OTA fiyat benchmark, klasik [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) yaklaşımının fiyat tarafındaki pratik uygulamasıdır. Burada izlediğiniz şey yalnızca “fiyat” değil; fiyatın arkasındaki sinyaldir: rakipler hangi günlerde agresifleşiyor, hangi günlerde premium kalıyor, parity nerede bozuluyor, hangi oda tipinde fark açılıyor? Özellikle Antalya–Belek gibi sezonsal resort bölgelerinde, fiyatın “gün gün” değiştiği dönemlerde bu analiz, düzenli çalışan bir [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde satış ve revenue ekipleri için hızlı yön duygusu verir."
+            "text": "OTA fiyat benchmark, klasik [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) yaklaşımının fiyat tarafındaki pratik uygulamasıdır. Burada izlediğiniz şey yalnızca “fiyat” değil; fiyatın arkasındaki sinyaldir: rakipler hangi günlerde agresifleşiyor, hangi günlerde premium kalıyor, parity nerede bozuluyor, hangi oda tipinde fark açılıyor? Özellikle Antalya–Belek gibi sezonsal resort bölgelerinde, fiyatın “gün gün” değiştiği dönemlerde bu analiz, düzenli çalışan bir [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde satış ve revenue ekipleri için hızlı yön duygusu verir."
           },
           {
             "type": "media",
@@ -4347,7 +4347,7 @@
         ],
         "technicalChecklist": [
           "Parent_URL intro paragrafında /tr/raporlama/benchmark-analizi adresine bağlandı",
-          "Cluster hub /tr/veri-analiz-ve-raporlama ilk H2 bağlamında eklendi",
+          "Cluster hub /tr/raporlama ilk H2 bağlamında eklendi",
           "Money page ikinci kez rakip seti ve fiyat konumlandırma bölümünde kullanıldı; üçüncü görünür kullanım eklenmedi",
           "Sibling linkler: benchmark başlangıç rehberi, PMS gelir benchmarkı ve kanal karması benchmarkı doğru bağlamlarda yerleştirildi",
           "Cross-silo linkler: OTA Entegrasyonu, Kanal Yönetimi, Online Satış ve Otel Reklam Yönetimi doğal geçişlerle eklendi",
@@ -4443,7 +4443,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Otel Benchmark Analizi Nedir?",
@@ -4471,7 +4471,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -4516,7 +4516,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "SEO benchmark’ı; organik görünürlüğünüzü rakiplerle kıyaslayıp “hangi kelime grubunda nerede duruyorum?” sorusunu yanıtlar. Bu yapı, [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) mantığının dijital görünürlük tarafıdır ve güçlü bir [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde konumlandığında daha anlamlı hale gelir. Otellerde kritik ayrım şudur:\n\t•\tMarka kelimeleri: otel adı + varyasyonlar (genelde yüksek görünürlük hedeflenir)\n\t•\tDestinasyon/generic kelimeler: “antalya hotel”, “side resort”, “belek family resort” gibi (asıl büyüme ve yeni talep burada)"
+            "text": "SEO benchmark’ı; organik görünürlüğünüzü rakiplerle kıyaslayıp “hangi kelime grubunda nerede duruyorum?” sorusunu yanıtlar. Bu yapı, [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) mantığının dijital görünürlük tarafıdır ve güçlü bir [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde konumlandığında daha anlamlı hale gelir. Otellerde kritik ayrım şudur:\n\t•\tMarka kelimeleri: otel adı + varyasyonlar (genelde yüksek görünürlük hedeflenir)\n\t•\tDestinasyon/generic kelimeler: “antalya hotel”, “side resort”, “belek family resort” gibi (asıl büyüme ve yeni talep burada)"
           },
           {
             "type": "p",
@@ -4740,7 +4740,7 @@
           },
           {
             "type": "p",
-            "text": "Bu benchmark çıktıları yalnız rapor değil; kanal yatırımı, içerik önceliği ve teklif mesajı için de temel oluşturur. Bu yüzden sonuçları [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) ile birlikte değerlendirin. Süreç, metrik seçimi ve benchmark yöntemi için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da göz atabilirsiniz."
+            "text": "Bu benchmark çıktıları yalnız rapor değil; kanal yatırımı, içerik önceliği ve teklif mesajı için de temel oluşturur. Bu yüzden sonuçları [otel dijital pazarlama kararları](/tr/otel) ile birlikte değerlendirin. Süreç, metrik seçimi ve benchmark yöntemi için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da göz atabilirsiniz."
           },
           {
             "type": "media",
@@ -4822,7 +4822,7 @@
         ],
         "technicalChecklist": [
           "Parent_URL intro paragrafında /tr/raporlama/benchmark-analizi adresine bağlandı",
-          "Cluster hub /tr/veri-analiz-ve-raporlama ilk SEO benchmark bölümünde eklendi",
+          "Cluster hub /tr/raporlama ilk SEO benchmark bölümünde eklendi",
           "Money page ikinci kez dijital görünürlük kıyası bölümünde kullanıldı; üçüncü görünür kullanım eklenmedi",
           "Sibling linkler: benchmark başlangıç rehberi, benchmark dashboard tasarımı ve sosyal medya benchmarkı doğru bağlamlarda yerleştirildi",
           "Cross-silo linkler: SEO Raporlama, SEM Reklam Raporlama, SMM Analiz Raporlama ve Otel Dijital Pazarlama doğal geçişlerle eklendi",
@@ -4913,7 +4913,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Otel Benchmark Analizi Nedir?",
@@ -4987,7 +4987,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yaklaşım, klasik [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) çerçevesini otelin gelir katmanına taşır ve bunu daha geniş bir [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde anlamlandırır: KPI’ları doğru tanımlarsınız, PMS verisini temiz ve tutarlı çıkarırsınız, sonra rakip/pazar kıyasıyla göreli performans görürsünüz. Özellikle Antalya/Belek gibi sezonsal destinasyonlarda, aynı doluluğun “iyi” olup olmadığını ancak pazarın o haftaki davranışıyla birlikte okuyabilirsiniz."
+            "text": "Bu yaklaşım, klasik [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) çerçevesini otelin gelir katmanına taşır ve bunu daha geniş bir [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde anlamlandırır: KPI’ları doğru tanımlarsınız, PMS verisini temiz ve tutarlı çıkarırsınız, sonra rakip/pazar kıyasıyla göreli performans görürsünüz. Özellikle Antalya/Belek gibi sezonsal destinasyonlarda, aynı doluluğun “iyi” olup olmadığını ancak pazarın o haftaki davranışıyla birlikte okuyabilirsiniz."
           },
           {
             "type": "media",
@@ -5509,14 +5509,14 @@
         ],
         "technicalChecklist": [
           "Parent_URL intro paragrafında /tr/raporlama/benchmark-analizi adresine bağlandı",
-          "Cluster hub /tr/veri-analiz-ve-raporlama ilk içerik bölümünde eklendi",
+          "Cluster hub /tr/raporlama ilk içerik bölümünde eklendi",
           "Money page ikinci kez doluluk / ADR / RevPAR kıyası bölümünde kullanıldı; üçüncü görünür kullanım eklenmedi",
           "Sibling linkler: Otel Benchmark Analizi, Kanal Karması Benchmarkı ve Bütçe / Forecast Doğruluk Oranı doğru bağlamlarda yerleştirildi",
           "Cross-silo linkler: Online Satış, Satış Dönüşüm, Çağrı Merkezi Performans Analizi ve Otel Reklam Yönetimi doğal geçişlerle eklendi",
           "Ana money page görünür metinde maksimum 2 kez kullanıldı",
           "FAQ linki sonuç bölümünde 1 kez kullanıldı",
           "Secondary CTA Türü: Download Asset",
-          "Link Yerleşimi (Internal Link Targets): /tr/raporlama/benchmark-analizi, /tr/veri-analiz-ve-raporlama, /tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir, /tr/raporlama/blog/kanal-karmasi-benchmarki-ota-web-call-center, /tr/raporlama/blog/butce-ve-forecast-dogruluk-orani-benchmarki, /tr/pms-ota/online-satis, /tr/raporlama/satis-donusum, /tr/cagri-merkezi/performans-analizi, /tr/otel/reklam-yonetimi",
+          "Link Yerleşimi (Internal Link Targets): /tr/raporlama/benchmark-analizi, /tr/raporlama, /tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir, /tr/raporlama/blog/kanal-karmasi-benchmarki-ota-web-call-center, /tr/raporlama/blog/butce-ve-forecast-dogruluk-orani-benchmarki, /tr/pms-ota/online-satis, /tr/raporlama/satis-donusum, /tr/cagri-merkezi/performans-analizi, /tr/otel/reklam-yonetimi",
           "Primary CTA hedefi: /tr/raporlama/benchmark-analizi",
           "Secondary CTA hedefi: /downloads/doluluk-revpar-adr-benchmark-kpi-listesi-v1.0.pdf",
           "Canonical kontrolü (parametreli sayfalar dahil)",
@@ -5611,7 +5611,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Otel Benchmark Analizi Nedir?",
@@ -5659,7 +5659,7 @@
           },
           {
             "type": "p",
-            "text": "Şablon yaklaşımı ise her otelde aynı sorular tekrarlandığı için kritiktir: doluluk/ADR/RevPAR, kanal karması, rakip set, sezon pencereleri… Bu parçaları standartlaştırınca hem temel [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) mantığı korunur hem de [benchmark verisini tek ekranda görmek](/tr/veri-analiz-ve-raporlama) mümkün hale gelir."
+            "text": "Şablon yaklaşımı ise her otelde aynı sorular tekrarlandığı için kritiktir: doluluk/ADR/RevPAR, kanal karması, rakip set, sezon pencereleri… Bu parçaları standartlaştırınca hem temel [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) mantığı korunur hem de [benchmark verisini tek ekranda görmek](/tr/raporlama) mümkün hale gelir."
           },
           {
             "type": "h3",
@@ -5988,7 +5988,7 @@
         ],
         "technicalChecklist": [
           "Parent_URL intro paragrafında /tr/raporlama/benchmark-analizi adresine bağlandı",
-          "Cluster hub /tr/veri-analiz-ve-raporlama yalnızca 1 kez, ilk içerik bölümünde kullanıldı",
+          "Cluster hub /tr/raporlama yalnızca 1 kez, ilk içerik bölümünde kullanıldı",
           "Money page ikinci kez rakip kıyas paneli bölümünde kullanıldı; üçüncü görünür kullanım eklenmedi",
           "Sibling linkler: Otel Benchmark Analizi, SEO ve SEM Benchmarkı, PMS ve Gelir Benchmarkı doğru bağlamlarda yerleştirildi",
           "Cross-silo linkler: Looker Studio Raporlama ve PMS / OTA Online Satış doğal geçişlerle eklendi",
@@ -5996,7 +5996,7 @@
           "Veri Analiz ve Raporlama hub URL'si görünür metinde 1 kez kullanıldı",
           "FAQ linki sonuç bölümünde 1 kez kullanıldı",
           "Secondary CTA Türü: Download Asset",
-          "Link Yerleşimi (Internal Link Targets): /tr/raporlama/benchmark-analizi, /tr/veri-analiz-ve-raporlama, /tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir, /tr/raporlama/blog/seo-ve-sem-benchmarki-ile-dijital-gorunurlugu-olcmek, /tr/raporlama/blog/pms-ve-gelir-benchmarki-doluluk-revpar-adr, /tr/raporlama/looker-studio, /tr/pms-ota/online-satis",
+          "Link Yerleşimi (Internal Link Targets): /tr/raporlama/benchmark-analizi, /tr/raporlama, /tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir, /tr/raporlama/blog/seo-ve-sem-benchmarki-ile-dijital-gorunurlugu-olcmek, /tr/raporlama/blog/pms-ve-gelir-benchmarki-doluluk-revpar-adr, /tr/raporlama/looker-studio, /tr/pms-ota/online-satis",
           "Primary CTA hedefi: /tr/raporlama/looker-studio",
           "Secondary CTA hedefi: /downloads/benchmark-dashboard-ornek-sablonu-v1.0.pdf",
           "Canonical kontrolü (parametreli sayfalar dahil)",
@@ -6112,7 +6112,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Satış hunisi (funnel), potansiyel misafirin ilk temasından (ör. Google araması veya Instagram keşfi) başlayıp, rezervasyon ve gelire kadar giden yolu adım adım görünür kılan modeldir. Otellerde funnel “e-ticaret”ten daha karmaşıktır çünkü:\n\t•\tSatın alma kararı daha “yüksek değerli”dir (konaklama bütçesi)\n\t•\tÇok kanal vardır (web, OTA, çağrı merkezi, acente)\n\t•\tKarar süresi uzundur (karşılaştırma, aile onayı, uçuş planı vb.)\n\t•\tStok dinamiktir (oda fiyatı/availability gün gün değişir)\n\nBu çerçeve, <a href=\"/tr/veri-analiz-ve-raporlama\">rezervasyon ve gelir KPI’ları</a> ile birlikte okunduğunda satış verisini yalnızca hacim değil, karar kalitesi açısından da anlamlandırır."
+            "text": "Satış hunisi (funnel), potansiyel misafirin ilk temasından (ör. Google araması veya Instagram keşfi) başlayıp, rezervasyon ve gelire kadar giden yolu adım adım görünür kılan modeldir. Otellerde funnel “e-ticaret”ten daha karmaşıktır çünkü:\n\t•\tSatın alma kararı daha “yüksek değerli”dir (konaklama bütçesi)\n\t•\tÇok kanal vardır (web, OTA, çağrı merkezi, acente)\n\t•\tKarar süresi uzundur (karşılaştırma, aile onayı, uçuş planı vb.)\n\t•\tStok dinamiktir (oda fiyatı/availability gün gün değişir)\n\nBu çerçeve, <a href=\"/tr/raporlama\">rezervasyon ve gelir KPI’ları</a> ile birlikte okunduğunda satış verisini yalnızca hacim değil, karar kalitesi açısından da anlamlandırır."
           },
           {
             "type": "h3",
@@ -6505,7 +6505,7 @@
           },
           {
             "type": "p",
-            "text": "Bu veriyi düzenli yorumlayan ekipler için <a href=\"/tr/otel-dijital-pazarlama\">otel dijital pazarlama kararları</a>, artık yalnızca kampanya sezgisine değil funnel içindeki gerçek kayıp ve gelir sinyallerine dayanır."
+            "text": "Bu veriyi düzenli yorumlayan ekipler için <a href=\"/tr/otel\">otel dijital pazarlama kararları</a>, artık yalnızca kampanya sezgisine değil funnel içindeki gerçek kayıp ve gelir sinyallerine dayanır."
           },
           {
             "type": "p",
@@ -6693,7 +6693,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Çok kanallı satış hunisi, farklı kaynaklardan (Google Ads, Meta Ads, OTA, organik arama, referral) gelen trafiği “kanal bazında ayrı ayrı” değil; aynı funnel adımlarına bağlayarak okuma yaklaşımıdır. Otellerde bu yaklaşım kritiktir çünkü kullanıcı, çoğu zaman tek kanalda “başlamaz ve bitirmez”: OTA’da fiyat görür, Google’da marka arar, web’de oda detaylarına bakar, sonra call center’dan kapanış yapar. Bu nedenle <a href=\"/tr/veri-analiz-ve-raporlama\">attribution ve gelir katkısı</a> verisi, reklam ve rezervasyon akışıyla birlikte aynı analiz katmanında toplanmalıdır."
+            "text": "Çok kanallı satış hunisi, farklı kaynaklardan (Google Ads, Meta Ads, OTA, organik arama, referral) gelen trafiği “kanal bazında ayrı ayrı” değil; aynı funnel adımlarına bağlayarak okuma yaklaşımıdır. Otellerde bu yaklaşım kritiktir çünkü kullanıcı, çoğu zaman tek kanalda “başlamaz ve bitirmez”: OTA’da fiyat görür, Google’da marka arar, web’de oda detaylarına bakar, sonra call center’dan kapanış yapar. Bu nedenle <a href=\"/tr/raporlama\">attribution ve gelir katkısı</a> verisi, reklam ve rezervasyon akışıyla birlikte aynı analiz katmanında toplanmalıdır."
           },
           {
             "type": "h3",
@@ -7354,7 +7354,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu üç KPI birbirinin alternatifi değil, farklı soruların cevabıdır. <a href=\"/tr/veri-analiz-ve-raporlama\">RevPAR ve kârlılık raporları</a> aynı veri mimarisi içinde birlikte okunduğunda, hangi soruya hangi KPI ile cevap vereceğiniz netleşir."
+            "text": "Bu üç KPI birbirinin alternatifi değil, farklı soruların cevabıdır. <a href=\"/tr/raporlama\">RevPAR ve kârlılık raporları</a> aynı veri mimarisi içinde birlikte okunduğunda, hangi soruya hangi KPI ile cevap vereceğiniz netleşir."
           },
           {
             "type": "h3",
@@ -7760,7 +7760,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "ROAS, ROI ve RevPAR “hangisi daha iyi?” diye kıyaslanacak metrikler değil; farklı kararları yöneten araçlardır. Otel özelinde doğru KPI seti; kanal karması (OTA/web/call center), sezon/destinasyon etkisi ve kârlılık merceği olmadan eksik kalır. Bu çerçeveyi kurduğunuzda “yüksek ROAS ama düşük kâr” gibi tuzakları erken yakalar, bütçe ve fiyat kararlarını <a href=\"/tr/otel-dijital-pazarlama\">kârlılık odaklı otel dijital pazarlama kararları</a> ile daha doğru verirsiniz."
+            "text": "ROAS, ROI ve RevPAR “hangisi daha iyi?” diye kıyaslanacak metrikler değil; farklı kararları yöneten araçlardır. Otel özelinde doğru KPI seti; kanal karması (OTA/web/call center), sezon/destinasyon etkisi ve kârlılık merceği olmadan eksik kalır. Bu çerçeveyi kurduğunuzda “yüksek ROAS ama düşük kâr” gibi tuzakları erken yakalar, bütçe ve fiyat kararlarını <a href=\"/tr/otel\">kârlılık odaklı otel dijital pazarlama kararları</a> ile daha doğru verirsiniz."
           },
           {
             "type": "p",
@@ -7956,7 +7956,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Upper funnel bilinirlik ve talep yaratır; mid funnel kullanıcıyı kıyaslama ve değerlendirme aşamasında taşır; lower funnel ise rezervasyon niyeti yüksek kitleyi satışa dönüştürür. Otelde her katmanın “başarı metriği” farklıdır; bu yüzden <a href=\"/tr/veri-analiz-ve-raporlama\">kanal ve KPI eşleşmesi</a> kurulmadan tek KPI ile tüm kampanyaları yargılamak performans algısını çarpıtır."
+            "text": "Upper funnel bilinirlik ve talep yaratır; mid funnel kullanıcıyı kıyaslama ve değerlendirme aşamasında taşır; lower funnel ise rezervasyon niyeti yüksek kitleyi satışa dönüştürür. Otelde her katmanın “başarı metriği” farklıdır; bu yüzden <a href=\"/tr/raporlama\">kanal ve KPI eşleşmesi</a> kurulmadan tek KPI ile tüm kampanyaları yargılamak performans algısını çarpıtır."
           },
           {
             "type": "p",
@@ -8319,7 +8319,7 @@
           },
           {
             "type": "p",
-            "text": "Katman bazlı KPI seti + kanal rol haritası + 3 blok dashboard birlikte kurulduğunda rapor toplantıları “kavga” üretmez; doğrudan aksiyon üretir. Bu da bütçe dağılımını daha tutarlı hale getirir ve <a href=\"/tr/otel-dijital-pazarlama\">bilinirlikten rezervasyona giden yol</a> içinde pazarlamayı satış-gelir raporlarıyla aynı dile taşır."
+            "text": "Katman bazlı KPI seti + kanal rol haritası + 3 blok dashboard birlikte kurulduğunda rapor toplantıları “kavga” üretmez; doğrudan aksiyon üretir. Bu da bütçe dağılımını daha tutarlı hale getirir ve <a href=\"/tr/otel\">bilinirlikten rezervasyona giden yol</a> içinde pazarlamayı satış-gelir raporlarıyla aynı dile taşır."
           },
           {
             "type": "p",
@@ -8505,7 +8505,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Aynı “rezervasyon” kelimesi, üç kanalda üç farklı süreç anlamına gelir. Bu süreçleri aynı KPI ile ölçmeye çalıştığınızda iki risk doğar:\n\t1.\tYanlış kanal teşviki: En çok rezervasyon getiren kanala bütçe/öncelik yığılır ama net gelir düşebilir.\n\t2.\tYanlış teşhis: Sorun web dönüşümünde (UX/ödeme) iken, ekip pazarlama harcamasını suçlayabilir.\n\nOtel özelinde doğru yaklaşım şudur: Kanalı süreç olarak tanımla → KPI sözlüğü oluştur → net gelir lensini ekle → <a href=\"/tr/veri-analiz-ve-raporlama\">dağıtım stratejisi</a> kararına bağla."
+            "text": "Aynı “rezervasyon” kelimesi, üç kanalda üç farklı süreç anlamına gelir. Bu süreçleri aynı KPI ile ölçmeye çalıştığınızda iki risk doğar:\n\t1.\tYanlış kanal teşviki: En çok rezervasyon getiren kanala bütçe/öncelik yığılır ama net gelir düşebilir.\n\t2.\tYanlış teşhis: Sorun web dönüşümünde (UX/ödeme) iken, ekip pazarlama harcamasını suçlayabilir.\n\nOtel özelinde doğru yaklaşım şudur: Kanalı süreç olarak tanımla → KPI sözlüğü oluştur → net gelir lensini ekle → <a href=\"/tr/raporlama\">dağıtım stratejisi</a> kararına bağla."
           },
           {
             "type": "h3",
@@ -8572,7 +8572,7 @@
           },
           {
             "type": "p",
-            "text": "Call center dönüşümü “kapanış becerisi” ve süreç disipliniyle belirlenir. Sadece arama sayısına bakmak yanıltır.\n\nÖnerilen KPI seti (çekirdek):\n\t•\tArama hacmi: inbound call sayısı (veya lead sayısı)\n\t•\tCevaplanma oranı: kaç arama yanıtlandı?\n\t•\tTeklif oranı: yanıtlananların kaçına teklif verildi?\n\t•\tKapanış oranı (conversion): teklif→rezervasyon\n\t•\tOrtalama satış değeri: rezervasyon başına gelir\n\t•\tNet gelir lensi (Varsayım): iade/iptal etkisi + operasyonel maliyet notu\n\nMini örnek:\nBelek’te yüksek sezon öncesi çağrı artar; cevaplanma düşerse, aslında “talep var ama kaçıyor” demektir. Bu, pazarlama değil operasyon problemidir ve <a href=\"/tr/cagri-merkezi-hizmetleri\">call center rezervasyon katkısı</a> doğru ölçülmeden netleşmez."
+            "text": "Call center dönüşümü “kapanış becerisi” ve süreç disipliniyle belirlenir. Sadece arama sayısına bakmak yanıltır.\n\nÖnerilen KPI seti (çekirdek):\n\t•\tArama hacmi: inbound call sayısı (veya lead sayısı)\n\t•\tCevaplanma oranı: kaç arama yanıtlandı?\n\t•\tTeklif oranı: yanıtlananların kaçına teklif verildi?\n\t•\tKapanış oranı (conversion): teklif→rezervasyon\n\t•\tOrtalama satış değeri: rezervasyon başına gelir\n\t•\tNet gelir lensi (Varsayım): iade/iptal etkisi + operasyonel maliyet notu\n\nMini örnek:\nBelek’te yüksek sezon öncesi çağrı artar; cevaplanma düşerse, aslında “talep var ama kaçıyor” demektir. Bu, pazarlama değil operasyon problemidir ve <a href=\"/tr/cagri-merkezi\">call center rezervasyon katkısı</a> doğru ölçülmeden netleşmez."
           },
           {
             "type": "p",
@@ -9093,7 +9093,7 @@
       },
       {
         "label": "PMS & OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       }
     ],
     "relatedPosts": [
@@ -9117,7 +9117,7 @@
           },
           {
             "type": "p",
-            "text": "Otel tarafında bu harita özellikle kritiktir çünkü veri; resepsiyon check-in ekranından web rezervasyon formuna, çağrı merkezinden PMS/CRM’e, OTA ekstranetlerinden muhasebeye kadar dağınık şekilde akar. Harita sayesinde “hangi veri nereden geliyor, hangi amaçla işleniyor, kim görüyor, ne kadar tutuluyor” soruları netleşir; bu yapı genel <a href=\"/tr/veri-analiz-ve-raporlama\">sistem bazlı veri dokümantasyonu</a> yaklaşımı içinde okunmalıdır."
+            "text": "Otel tarafında bu harita özellikle kritiktir çünkü veri; resepsiyon check-in ekranından web rezervasyon formuna, çağrı merkezinden PMS/CRM’e, OTA ekstranetlerinden muhasebeye kadar dağınık şekilde akar. Harita sayesinde “hangi veri nereden geliyor, hangi amaçla işleniyor, kim görüyor, ne kadar tutuluyor” soruları netleşir; bu yapı genel <a href=\"/tr/raporlama\">sistem bazlı veri dokümantasyonu</a> yaklaşımı içinde okunmalıdır."
           },
           {
             "type": "list",
@@ -9234,7 +9234,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu bölüm, <a href=\"/tr/raporlama/kvkk-veri-guvenligi\">otel veri akışı</a> dokümantasyonunun kalbidir. Çünkü veri haritası; sistem envanteri olmadan sağlıklı kurulamaz. Buradaki hedef, otelde veri üreten ve veri işleyen tüm kaynakları çıkarmak ve aralarındaki bağlantıları tanımlamaktır; özellikle <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA veri akışı</a> rezervasyon ve kanal senkronizasyonu tarafında haritanın omurgasını oluşturur."
+            "text": "Bu bölüm, <a href=\"/tr/raporlama/kvkk-veri-guvenligi\">otel veri akışı</a> dokümantasyonunun kalbidir. Çünkü veri haritası; sistem envanteri olmadan sağlıklı kurulamaz. Buradaki hedef, otelde veri üreten ve veri işleyen tüm kaynakları çıkarmak ve aralarındaki bağlantıları tanımlamaktır; özellikle <a href=\"/tr/pms-ota\">PMS ve OTA veri akışı</a> rezervasyon ve kanal senkronizasyonu tarafında haritanın omurgasını oluşturur."
           },
           {
             "type": "h3",
@@ -9595,7 +9595,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Özetle; KVKK veri haritası, oteldeki kişisel veri akışını “görünür” kılar. Görünür olan süreç yönetilir: gereksiz veri toplanmaz, erişimler sadeleşir, saklama/silme mantığı netleşir ve raporlama hızlanır. Bu rehberdeki yaklaşım, özellikle PMS–OTA–web–çağrı merkezi hattında parçalı kalan veriyi tek çatı altında toplar. Telefon, WhatsApp, e-posta ve form temas noktalarını ayrıca okumak için <a href=\"/tr/cagri-merkezi-hizmetleri\">çağrı merkezi veri akışı</a> katmanını da aynı çerçevede değerlendirebilir; uygulama detaylarını görmek için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
+            "text": "Özetle; KVKK veri haritası, oteldeki kişisel veri akışını “görünür” kılar. Görünür olan süreç yönetilir: gereksiz veri toplanmaz, erişimler sadeleşir, saklama/silme mantığı netleşir ve raporlama hızlanır. Bu rehberdeki yaklaşım, özellikle PMS–OTA–web–çağrı merkezi hattında parçalı kalan veriyi tek çatı altında toplar. Telefon, WhatsApp, e-posta ve form temas noktalarını ayrıca okumak için <a href=\"/tr/cagri-merkezi\">çağrı merkezi veri akışı</a> katmanını da aynı çerçevede değerlendirebilir; uygulama detaylarını görmek için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
           },
           {
             "type": "cta",
@@ -9771,7 +9771,7 @@
           },
           {
             "type": "p",
-            "text": "Otellerde risk analizi özellikle önemlidir çünkü veri akışı çok aktörlüdür: web sitesi, rezervasyon motoru, PMS, OTA/kanal yöneticisi, çağrı merkezi, CRM, muhasebe ve bazen dış ajanslar aynı veriye temas eder. Bu çoklu temas, sadece “hack” değil, en sık görülen şekilde insan hatası ve erişim zafiyeti risklerini büyütür; bu yüzden <a href=\"/tr/veri-analiz-ve-raporlama\">rezervasyon verisi risk analizi</a> yalnız hukuki dokümantasyon değil, kullanıcı erişimi, log kaydı, sistem entegrasyonu ve teknik güvenlik kontrollerini birlikte okuyan bir raporlama katmanı olarak ele alınmalıdır."
+            "text": "Otellerde risk analizi özellikle önemlidir çünkü veri akışı çok aktörlüdür: web sitesi, rezervasyon motoru, PMS, OTA/kanal yöneticisi, çağrı merkezi, CRM, muhasebe ve bazen dış ajanslar aynı veriye temas eder. Bu çoklu temas, sadece “hack” değil, en sık görülen şekilde insan hatası ve erişim zafiyeti risklerini büyütür; bu yüzden <a href=\"/tr/raporlama\">rezervasyon verisi risk analizi</a> yalnız hukuki dokümantasyon değil, kullanıcı erişimi, log kaydı, sistem entegrasyonu ve teknik güvenlik kontrollerini birlikte okuyan bir raporlama katmanı olarak ele alınmalıdır."
           },
           {
             "type": "h3",
@@ -10312,7 +10312,7 @@
           },
           {
             "type": "p",
-            "text": "İç link notu: Bağlam güçlendirme için https://dgtlface.com/tr/raporlama/kvkk-veri-guvenligi, https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti, https://dgtlface.com/tr/yazilim/sunucu-guvenlik, https://dgtlface.com/tr/pms-ota-yonetimi sayfalarına yönlendirme planlayın."
+            "text": "İç link notu: Bağlam güçlendirme için https://dgtlface.com/tr/raporlama/kvkk-veri-guvenligi, https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti, https://dgtlface.com/tr/yazilim/sunucu-guvenlik, https://dgtlface.com/tr/pms-ota sayfalarına yönlendirme planlayın."
           }
         ]
       },
@@ -10526,7 +10526,7 @@
           },
           {
             "type": "p",
-            "text": "İkinci kritik boyut ise ölçümdür: İzin oranı ölçülmeden, Analytics/raporlar “tüm kullanıcılar” gibi yorumlanır. Oysa pratikte raporlar çoğu zaman izin veren kullanıcılar evrenini temsil eder. Bu fark anlaşılmadığında, pazarlama KPI’ları (trafik, dönüşüm, ROAS) yanlış yorumlanabilir; bu yüzden <a href=\"/tr/veri-analiz-ve-raporlama\">izin kayıtlarının takibi</a> genel veri analiz mimarisinin doğrudan parçası olmalıdır."
+            "text": "İkinci kritik boyut ise ölçümdür: İzin oranı ölçülmeden, Analytics/raporlar “tüm kullanıcılar” gibi yorumlanır. Oysa pratikte raporlar çoğu zaman izin veren kullanıcılar evrenini temsil eder. Bu fark anlaşılmadığında, pazarlama KPI’ları (trafik, dönüşüm, ROAS) yanlış yorumlanabilir; bu yüzden <a href=\"/tr/raporlama\">izin kayıtlarının takibi</a> genel veri analiz mimarisinin doğrudan parçası olmalıdır."
           },
           {
             "type": "h3",
@@ -10972,7 +10972,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "KVKK uyumlu cookie/consent yönetimi, “banner gösterdik” seviyesinde bitmez. Asıl değer; tercihleri kategori bazında loglamak, tag’leri yalnız izin varsa çalıştırmak ve opt-in oranlarını raporlayarak ölçümün evrenini doğru okumaktır. Böylece hem denetim dosyanız güçlenir hem de pazarlama/SEO raporlarınız daha doğru yorumlanır. İzin kapsamının kampanya ve remarketing kararlarını nasıl etkilediğini ayrıca <a href=\"/tr/otel-dijital-pazarlama\">izinli veriye dayalı otel dijital pazarlama kararları</a> tarafında okuyabilir; uygulama detaylarını görmek için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
+            "text": "KVKK uyumlu cookie/consent yönetimi, “banner gösterdik” seviyesinde bitmez. Asıl değer; tercihleri kategori bazında loglamak, tag’leri yalnız izin varsa çalıştırmak ve opt-in oranlarını raporlayarak ölçümün evrenini doğru okumaktır. Böylece hem denetim dosyanız güçlenir hem de pazarlama/SEO raporlarınız daha doğru yorumlanır. İzin kapsamının kampanya ve remarketing kararlarını nasıl etkilediğini ayrıca <a href=\"/tr/otel\">izinli veriye dayalı otel dijital pazarlama kararları</a> tarafında okuyabilir; uygulama detaylarını görmek için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
           },
           {
             "type": "cta",
@@ -11203,7 +11203,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu bölümün ana prensibi: Önce kayıt, sonra analiz. Çünkü iyi kayıt yoksa, doğru analiz ve doğru aksiyon çıkmaz. Ayrıca “kayıt kalitesi” denetimde en değerli varlıktır; bu nedenle olay akışını <a href=\"/tr/veri-analiz-ve-raporlama\">log tabanlı ihlal analizi</a> perspektifiyle genel veri analiz mimarisi içine yerleştirmek gerekir."
+            "text": "Bu bölümün ana prensibi: Önce kayıt, sonra analiz. Çünkü iyi kayıt yoksa, doğru analiz ve doğru aksiyon çıkmaz. Ayrıca “kayıt kalitesi” denetimde en değerli varlıktır; bu nedenle olay akışını <a href=\"/tr/raporlama\">log tabanlı ihlal analizi</a> perspektifiyle genel veri analiz mimarisi içine yerleştirmek gerekir."
           },
           {
             "type": "h3",
@@ -11294,7 +11294,7 @@
           },
           {
             "type": "p",
-            "text": "Mini örnek:\nSide’de bir otelin PMS hesabı yetkisiz kullanıldı şüphesi var. PMS login log’ları yoksa, olay “iddia” olarak kalır. Log varsa; IP/time/user üzerinden olay çerçevelenir ve kontrol aksiyonu netleşir (MFA, kişi bazlı hesap, rol kısıtı). Çok kanallı yapılarda <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA olay senaryoları</a> ayrıca izlenmelidir."
+            "text": "Mini örnek:\nSide’de bir otelin PMS hesabı yetkisiz kullanıldı şüphesi var. PMS login log’ları yoksa, olay “iddia” olarak kalır. Log varsa; IP/time/user üzerinden olay çerçevelenir ve kontrol aksiyonu netleşir (MFA, kişi bazlı hesap, rol kısıtı). Çok kanallı yapılarda <a href=\"/tr/pms-ota\">PMS ve OTA olay senaryoları</a> ayrıca izlenmelidir."
           },
           {
             "type": "callout",
@@ -11511,7 +11511,7 @@
           },
           {
             "type": "p",
-            "text": "PMS ve OTA tarafı kadar telefon, WhatsApp, e-posta ve form temas noktaları da olay sonrasında kanıt üretir; bu yüzden <a href=\"/tr/cagri-merkezi-hizmetleri\">çağrı merkezi olay kayıtları</a> aynı playbook içinde ele alınmalı, süreç detayları için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfası da referans alınmalıdır."
+            "text": "PMS ve OTA tarafı kadar telefon, WhatsApp, e-posta ve form temas noktaları da olay sonrasında kanıt üretir; bu yüzden <a href=\"/tr/cagri-merkezi\">çağrı merkezi olay kayıtları</a> aynı playbook içinde ele alınmalı, süreç detayları için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfası da referans alınmalıdır."
           },
           {
             "type": "media",
@@ -11704,7 +11704,7 @@
           },
           {
             "type": "p",
-            "text": "Denetimde talep edilen şey çoğu zaman “tek bir dosya” değil; otelin veri işleme süreçlerini kanıtlayan pakettir. Bu paketin omurgası; (1) veri envanteri ve veri haritası, (2) erişim ve log kanıtları, (3) rıza/consent ve aydınlatma kayıtları, (4) rezervasyon–PMS–çağrı merkezi gibi süreçlerden örnek kayıtlardır. Bunu sadece belge toplamak değil, genel <a href=\"/tr/veri-analiz-ve-raporlama\">denetim dosya yapısı</a> içinde sürdürülen bir raporlama sistemi olarak görmek gerekir."
+            "text": "Denetimde talep edilen şey çoğu zaman “tek bir dosya” değil; otelin veri işleme süreçlerini kanıtlayan pakettir. Bu paketin omurgası; (1) veri envanteri ve veri haritası, (2) erişim ve log kanıtları, (3) rıza/consent ve aydınlatma kayıtları, (4) rezervasyon–PMS–çağrı merkezi gibi süreçlerden örnek kayıtlardır. Bunu sadece belge toplamak değil, genel <a href=\"/tr/raporlama\">denetim dosya yapısı</a> içinde sürdürülen bir raporlama sistemi olarak görmek gerekir."
           },
           {
             "type": "h3",
@@ -12328,7 +12328,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Satış hunisi, otel tarafında “insanların rezervasyona giden yolunu” adım adım görünür kılar. Funnel yalnız pazarlama metriği değildir; teklif sunumu, rezervasyon formu ve ödeme adımları gibi “satış” katmanını da kapsar. Özellikle resort bölgelerde (Antalya/Belek/Side/Kemer/Bodrum) sezon talebi dalgalandıkça, funnel’daki kayıp noktaları değişebilir: bazen trafik düşer, bazen dönüşüm düşer. Bu yüzden [ziyaretçi teklif rezervasyon akışı](/tr/veri-analiz-ve-raporlama) tek bir karar destek yapısı içinde okunmalıdır."
+            "text": "Satış hunisi, otel tarafında “insanların rezervasyona giden yolunu” adım adım görünür kılar. Funnel yalnız pazarlama metriği değildir; teklif sunumu, rezervasyon formu ve ödeme adımları gibi “satış” katmanını da kapsar. Özellikle resort bölgelerde (Antalya/Belek/Side/Kemer/Bodrum) sezon talebi dalgalandıkça, funnel’daki kayıp noktaları değişebilir: bazen trafik düşer, bazen dönüşüm düşer. Bu yüzden [ziyaretçi teklif rezervasyon akışı](/tr/raporlama) tek bir karar destek yapısı içinde okunmalıdır."
           },
           {
             "type": "h3",
@@ -12885,7 +12885,7 @@
       },
       {
         "label": "Otel dijital pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -12913,7 +12913,7 @@
           },
           {
             "type": "p",
-            "text": "Segmentasyon, “satışın nereden geldiğini” değil, kârlılığın nereden geldiğini gösterir. Antalya gibi destinasyonlarda Almanya/İngiltere/Rusya gibi pazarların sezon davranışı farklıdır; kanal tercihleri (OTA vs direct) ve oda tipi talebi de değişir. Bu farkları tek toplam KPI içinde kaybederseniz, fiyat ve kampanya kararlarını “ortalama” üzerinden alırsınız. Bu yüzden ülke, kanal ve oda tipi kırılımını tek bir [market segment dashboard](/tr/veri-analiz-ve-raporlama) mantığında birlikte okumak gerekir."
+            "text": "Segmentasyon, “satışın nereden geldiğini” değil, kârlılığın nereden geldiğini gösterir. Antalya gibi destinasyonlarda Almanya/İngiltere/Rusya gibi pazarların sezon davranışı farklıdır; kanal tercihleri (OTA vs direct) ve oda tipi talebi de değişir. Bu farkları tek toplam KPI içinde kaybederseniz, fiyat ve kampanya kararlarını “ortalama” üzerinden alırsınız. Bu yüzden ülke, kanal ve oda tipi kırılımını tek bir [market segment dashboard](/tr/raporlama) mantığında birlikte okumak gerekir."
           },
           {
             "type": "p",
@@ -13351,7 +13351,7 @@
           },
           {
             "type": "p",
-            "text": "Aynı segment mantığı, [pazar segmentasyonunun dijital pazarlama etkisi](/tr/otel-dijital-pazarlama) üzerinden bütçe, hedefleme ve kampanya dili kararlarını da daha ölçülebilir hale getirir."
+            "text": "Aynı segment mantığı, [pazar segmentasyonunun dijital pazarlama etkisi](/tr/otel) üzerinden bütçe, hedefleme ve kampanya dili kararlarını da daha ölçülebilir hale getirir."
           },
           {
             "type": "p",
@@ -13399,7 +13399,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "PMS / OTA entegrasyonu, sezonluk performans ve çok dilli panel sibling linkleri doğru bölümlere yerleştirildi",
           "Benchmark, Online Satış ve Otel Dijital Pazarlama linkleri segment bazlı karar desteği bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -13535,7 +13535,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Looker Studio’da sorun çoğu zaman araçtan değil, “ne ölçüyoruz?” sorusunun net olmamasından çıkar. Otellerde aynı dashboard’u hem GM’ye hem pazarlamaya hem operasyona “tek rapor” diye sıkıştırmak, raporu kalabalıklaştırır. Üstüne bir de GA4/Ads/PMS gibi kaynaklar yanlış bağlanınca rapor “güven kaybı” yaşar. Bu yüzden iyi bir panel, yalnız veri göstermeyi değil; [veri kaynağı ve filtre sorunları](/tr/veri-analiz-ve-raporlama) dahil tüm rapor kalitesini birlikte ele almalıdır."
+            "text": "Looker Studio’da sorun çoğu zaman araçtan değil, “ne ölçüyoruz?” sorusunun net olmamasından çıkar. Otellerde aynı dashboard’u hem GM’ye hem pazarlamaya hem operasyona “tek rapor” diye sıkıştırmak, raporu kalabalıklaştırır. Üstüne bir de GA4/Ads/PMS gibi kaynaklar yanlış bağlanınca rapor “güven kaybı” yaşar. Bu yüzden iyi bir panel, yalnız veri göstermeyi değil; [veri kaynağı ve filtre sorunları](/tr/raporlama) dahil tüm rapor kalitesini birlikte ele almalıdır."
           },
           {
             "type": "p",
@@ -13932,7 +13932,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Temel rehber, görsel tasarım ve GA4 veri farkları sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, Benchmark, Reklam ve SEO bağlantıları hata etkisi bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -14068,7 +14068,7 @@
           },
           {
             "type": "p",
-            "text": "Ortak dashboard’un çalışması için önce “kim neyin sahibi?” sorusu netleşmeli. Ajansın görevi paneli inşa etmek ve optimize etmektir; otel ekibinin görevi panelden karar almak ve aksiyonu işletmektir. Bu ayrım olmazsa rapor “gönder–bak” döngüsünde kalır. Bu nedenle ajans ve otelin aynı tanım setiyle konuştuğu [paylaşım ve yetki yönetimi](/tr/veri-analiz-ve-raporlama) yaklaşımı en baştan net kurulmalıdır."
+            "text": "Ortak dashboard’un çalışması için önce “kim neyin sahibi?” sorusu netleşmeli. Ajansın görevi paneli inşa etmek ve optimize etmektir; otel ekibinin görevi panelden karar almak ve aksiyonu işletmektir. Bu ayrım olmazsa rapor “gönder–bak” döngüsünde kalır. Bu nedenle ajans ve otelin aynı tanım setiyle konuştuğu [paylaşım ve yetki yönetimi](/tr/raporlama) yaklaşımı en baştan net kurulmalıdır."
           },
           {
             "type": "h3",
@@ -14541,7 +14541,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Executive dashboard, resepsiyon / satış KPI paneli ve Excel'den geçiş sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, Reklam ve SEO bağlantıları operasyonel review bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -14678,7 +14678,7 @@
           },
           {
             "type": "p",
-            "text": "Seasonality, otelde yalnız talebi değil; fiyatı, kanal karmasını ve kampanya ihtiyacını değiştirir. “Aynı KPI setiyle tüm yıl” okumak, yaz sezonunda doğru olsa bile düşük sezonda yanıltıcı olabilir. Bu yüzden panel mantığı, döneme göre “neye bakacağımı” değiştirir ve bunu bir [seasonality dashboard](/tr/veri-analiz-ve-raporlama) yaklaşımı içinde ele almak gerekir."
+            "text": "Seasonality, otelde yalnız talebi değil; fiyatı, kanal karmasını ve kampanya ihtiyacını değiştirir. “Aynı KPI setiyle tüm yıl” okumak, yaz sezonunda doğru olsa bile düşük sezonda yanıltıcı olabilir. Bu yüzden panel mantığı, döneme göre “neye bakacağımı” değiştirir ve bunu bir [seasonality dashboard](/tr/raporlama) yaklaşımı içinde ele almak gerekir."
           },
           {
             "type": "p",
@@ -15150,7 +15150,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Pazar segmentasyonu, hedef-gerçekleşen KPI ve Hotel Ads sibling linkleri doğru bölümlere yerleştirildi",
           "Benchmark, Satış & Dönüşüm ve Online Satış bağlantıları sezonsal karar bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -15290,7 +15290,7 @@
           },
           {
             "type": "p",
-            "text": "Farkı çözmek için önce şunu netleştirin: Looker Studio “kendi ölçmez”, GA4’ten (ve diğer kaynaklardan) gelen veriyi gösterir. Dolayısıyla fark; ya GA4’teki rapor görünümü ile Looker Studio’nun çektiği veri arasında (tarih/filtre/segment), ya da Looker Studio’da seçilen metrik/boyut kombinasyonunda oluşur. Bu yüzden veri tutarlılığını yalnız teknik hata değil, [rapor güvenilirliği](/tr/veri-analiz-ve-raporlama) problemi olarak ele almak gerekir."
+            "text": "Farkı çözmek için önce şunu netleştirin: Looker Studio “kendi ölçmez”, GA4’ten (ve diğer kaynaklardan) gelen veriyi gösterir. Dolayısıyla fark; ya GA4’teki rapor görünümü ile Looker Studio’nun çektiği veri arasında (tarih/filtre/segment), ya da Looker Studio’da seçilen metrik/boyut kombinasyonunda oluşur. Bu yüzden veri tutarlılığını yalnız teknik hata değil, [rapor güvenilirliği](/tr/raporlama) problemi olarak ele almak gerekir."
           },
           {
             "type": "h3",
@@ -15745,7 +15745,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "PMS / OTA entegrasyonu, dashboard hataları ve veri isimlendirme sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, Reklam ve Online Satış bağlantıları troubleshooting bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -15846,7 +15846,7 @@
       },
       {
         "label": "Çağrı merkezi hizmetleri",
-        "href": "/tr/cagri-merkezi-hizmetleri"
+        "href": "/tr/cagri-merkezi"
       },
       {
         "label": "Çağrı merkezi performans analizi",
@@ -15878,7 +15878,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Otel satışında telefon ve WhatsApp/DM; özellikle kararsız misafir, özel talep ve fiyat/oda sorularında kapanışı belirler. Bu kanalların değeri “kaç çağrı aldık?” değil; kaç fırsatı rezervasyona çevirdik? sorusudur. Antalya/Side/Belek/Alanya gibi resort bölgelerde yoğun saatlerde cevaplanma düşerse, kaçan fırsat doğrudan gelire yansır. Bu yüzden [WhatsApp talep analizi](/tr/veri-analiz-ve-raporlama) ve çağrı verisini yalnız operasyonel yoğunluk değil, rezervasyon, satış ve dil bazlı performans açısından da okumak gerekir."
+            "text": "Otel satışında telefon ve WhatsApp/DM; özellikle kararsız misafir, özel talep ve fiyat/oda sorularında kapanışı belirler. Bu kanalların değeri “kaç çağrı aldık?” değil; kaç fırsatı rezervasyona çevirdik? sorusudur. Antalya/Side/Belek/Alanya gibi resort bölgelerde yoğun saatlerde cevaplanma düşerse, kaçan fırsat doğrudan gelire yansır. Bu yüzden [WhatsApp talep analizi](/tr/raporlama) ve çağrı verisini yalnız operasyonel yoğunluk değil, rezervasyon, satış ve dil bazlı performans açısından da okumak gerekir."
           },
           {
             "type": "h3",
@@ -15921,7 +15921,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Önce çağrı merkezi ve WhatsApp/DM verisini standart export formatında hazırlayın (tarih, saat, kanal, dil, sonuç). Sonra veri kaynağına göre (call center yazılımı, WhatsApp API veya manuel dosya) Looker Studio’ya bağlayın. KPI’ları (cevaplanma, bekleme, yanıt, dönüşüm) kartlayıp iletişimi rezervasyon hunisiyle eşleştirin. En sonda saat/dil/pazar kırılımıyla paneli operasyonel karar aracına çevirin. Burada amaç mesaj içeriğini değil, talep tipi ve outcome gibi anonim alanları raporlamaktır; saha tarafındaki [telefon ve WhatsApp çağrı merkezi operasyonu](/tr/cagri-merkezi-hizmetleri) ile dashboard dilinin aynı sözlükte buluşması gerekir."
+            "text": "Önce çağrı merkezi ve WhatsApp/DM verisini standart export formatında hazırlayın (tarih, saat, kanal, dil, sonuç). Sonra veri kaynağına göre (call center yazılımı, WhatsApp API veya manuel dosya) Looker Studio’ya bağlayın. KPI’ları (cevaplanma, bekleme, yanıt, dönüşüm) kartlayıp iletişimi rezervasyon hunisiyle eşleştirin. En sonda saat/dil/pazar kırılımıyla paneli operasyonel karar aracına çevirin. Burada amaç mesaj içeriğini değil, talep tipi ve outcome gibi anonim alanları raporlamaktır; saha tarafındaki [telefon ve WhatsApp çağrı merkezi operasyonu](/tr/cagri-merkezi) ile dashboard dilinin aynı sözlükte buluşması gerekir."
           },
           {
             "type": "h3",
@@ -16392,7 +16392,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Otel satış hunisi, resepsiyon KPI paneli ve gerçek zamanlı operasyon sibling linkleri doğru bölümlere yerleştirildi",
           "Çağrı Merkezi Hizmetleri, Performans Analizi ve Satış & Dönüşüm bağlantıları iletişimden rezervasyona dönüşüm bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -16523,7 +16523,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Aynı KPI setini tüm ekiplere göstermek, hem resepsiyonu hem satış ekibini “yanlış metrikle” boğar. Resepsiyon; hız, hata ve misafir akışını yönetir. Satış/revenue; gelir, kanal mix ve hedef sapmasını yönetir. Panel tasarımında ilk kural: Ekip → measuredBy → KPI mantığını netleştirmek. Bu ayrımı [operasyon ve gelir takibi](/tr/veri-analiz-ve-raporlama) mantığıyla kurduğunuzda ön büro, rezervasyon ve satış ekipleri aynı veri sözlüğüyle konuşmaya başlar."
+            "text": "Aynı KPI setini tüm ekiplere göstermek, hem resepsiyonu hem satış ekibini “yanlış metrikle” boğar. Resepsiyon; hız, hata ve misafir akışını yönetir. Satış/revenue; gelir, kanal mix ve hedef sapmasını yönetir. Panel tasarımında ilk kural: Ekip → measuredBy → KPI mantığını netleştirmek. Bu ayrımı [operasyon ve gelir takibi](/tr/raporlama) mantığıyla kurduğunuzda ön büro, rezervasyon ve satış ekipleri aynı veri sözlüğüyle konuşmaya başlar."
           },
           {
             "type": "media",
@@ -16941,7 +16941,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Çağrı merkezi verileri, executive dashboard ve hedef-gerçekleşen KPI sibling linkleri doğru bölümlere yerleştirildi",
           "Rezervasyon Yönetimi, Çağrı Merkezi Performans Analizi ve Satış & Dönüşüm bağlantıları ekip KPI bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -17068,7 +17068,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Otel yöneticisi (GM/Owner) dashboard’a “uzun analiz” için değil, hızlı kontrol ve karar için bakar. Bu yüzden tasarımın ilk hedefi “görsel şov” değil, [okunabilir panel](/tr/veri-analiz-ve-raporlama) mantığıyla önceliklendirilmiş karar ekranı olmalıdır. Doluluk, gelir ve kanal mix; çoğu otelde ilk 10 saniyede görülmesi gereken çekirdek üçlüdür."
+            "text": "Otel yöneticisi (GM/Owner) dashboard’a “uzun analiz” için değil, hızlı kontrol ve karar için bakar. Bu yüzden tasarımın ilk hedefi “görsel şov” değil, [okunabilir panel](/tr/raporlama) mantığıyla önceliklendirilmiş karar ekranı olmalıdır. Doluluk, gelir ve kanal mix; çoğu otelde ilk 10 saniyede görülmesi gereken çekirdek üçlüdür."
           },
           {
             "type": "media",
@@ -17549,7 +17549,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Dashboard hataları, executive dashboard ve temel rehber sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm ve SEO Raporlama bağlantıları görsel hiyerarşi ve KPI önceliği bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -17652,7 +17652,7 @@
       },
       {
         "label": "PMS ve OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       }
     ],
     "relatedPosts": [
@@ -17676,7 +17676,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Raporlama projeleri genelde “ilk dashboard” ile güzel başlar, sonra bozulur. Çünkü yeni kaynak eklenir, yeni ekip gelir, farklı isimler oluşur: `channel`, `kanal`, `sales_channel`, `source_medium`… Bir süre sonra kimse “doğru alan hangisi?” sorusunu cevaplayamaz. Bu yüzden [sürdürülebilir raporlama yapısı](/tr/veri-analiz-ve-raporlama), yalnız dashboard kurmakla değil; veri alanlarının, KPI adlarının ve kaynak tanımlarının standartlaştırılmasıyla mümkündür."
+            "text": "Raporlama projeleri genelde “ilk dashboard” ile güzel başlar, sonra bozulur. Çünkü yeni kaynak eklenir, yeni ekip gelir, farklı isimler oluşur: `channel`, `kanal`, `sales_channel`, `source_medium`… Bir süre sonra kimse “doğru alan hangisi?” sorusunu cevaplayamaz. Bu yüzden [sürdürülebilir raporlama yapısı](/tr/raporlama), yalnız dashboard kurmakla değil; veri alanlarının, KPI adlarının ve kaynak tanımlarının standartlaştırılmasıyla mümkündür."
           },
           {
             "type": "media",
@@ -17999,7 +17999,7 @@
           },
           {
             "type": "p",
-            "text": "Operasyon tarafında [PMS ve OTA alan isim standardı](/tr/pms-ota-yonetimi), kanal, oda tipi, rezervasyon durumu ve gelir alanlarının raporlamaya uygun şekilde sabitlenmesi için doğal sonraki adımdır."
+            "text": "Operasyon tarafında [PMS ve OTA alan isim standardı](/tr/pms-ota), kanal, oda tipi, rezervasyon durumu ve gelir alanlarının raporlamaya uygun şekilde sabitlenmesi için doğal sonraki adımdır."
           },
           {
             "type": "p",
@@ -18159,7 +18159,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "GA4 veri farkları, çok otelli mimari ve BigQuery sibling linkleri doğru bölümlere yerleştirildi",
           "Benchmark Analizi ve PMS / OTA Yönetimi bağlantıları alan standardı bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -18290,7 +18290,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Excel, hızlı başlar; büyüdükçe sorun çıkarır: aynı dosyanın farklı versiyonları, yanlış formül, yanlış tarih filtresi, yanlış pivot… Özellikle Antalya/Belek/Side gibi sezonsal dalgalanması yüksek otellerde, “aynı dönem kıyası” ve “kanal karması” Excel’de çoğu zaman elle ve hataya açık yürür. Üstelik rapor üretmek 3–5 saati buluyorsa, ekip rapor üretmekten aksiyon almaya vakit bulamaz. Bu yüzden [tek doğru veri kaynağı](/tr/veri-analiz-ve-raporlama) mantığı, manuel dosya yönetiminden daha sürdürülebilir bir raporlama düzeni kurar."
+            "text": "Excel, hızlı başlar; büyüdükçe sorun çıkarır: aynı dosyanın farklı versiyonları, yanlış formül, yanlış tarih filtresi, yanlış pivot… Özellikle Antalya/Belek/Side gibi sezonsal dalgalanması yüksek otellerde, “aynı dönem kıyası” ve “kanal karması” Excel’de çoğu zaman elle ve hataya açık yürür. Üstelik rapor üretmek 3–5 saati buluyorsa, ekip rapor üretmekten aksiyon almaya vakit bulamaz. Bu yüzden [tek doğru veri kaynağı](/tr/raporlama) mantığı, manuel dosya yönetiminden daha sürdürülebilir bir raporlama düzeni kurar."
           },
           {
             "type": "media",
@@ -18898,7 +18898,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Metasearch, kullanıcıya fiyat karşılaştırması yaptırdığı için “satın almaya yakın” trafiği getirir. Bu yüzden metasearch performansını sadece tıklama ve CPC ile okumak eksiktir; otel için kritik olan, rezervasyon ve net gelir etkisidir. Antalya ve Bodrum gibi güçlü uluslararası talep alan destinasyonlarda, pazar/ülke kırılımı ve kanal karması (OTA vs direct) metasearch stratejisini doğrudan değiştirir. Bu nedenle [metasearch analitiği](/tr/veri-analiz-ve-raporlama), reklam görünürlüğünü PMS, OTA, direkt rezervasyon ve gelir verileriyle aynı karar mimarisinde okuma ihtiyacına dayanır."
+            "text": "Metasearch, kullanıcıya fiyat karşılaştırması yaptırdığı için “satın almaya yakın” trafiği getirir. Bu yüzden metasearch performansını sadece tıklama ve CPC ile okumak eksiktir; otel için kritik olan, rezervasyon ve net gelir etkisidir. Antalya ve Bodrum gibi güçlü uluslararası talep alan destinasyonlarda, pazar/ülke kırılımı ve kanal karması (OTA vs direct) metasearch stratejisini doğrudan değiştirir. Bu nedenle [metasearch analitiği](/tr/raporlama), reklam görünürlüğünü PMS, OTA, direkt rezervasyon ve gelir verileriyle aynı karar mimarisinde okuma ihtiyacına dayanır."
           },
           {
             "type": "media",
@@ -19409,7 +19409,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "PMS / OTA entegrasyonu, sezonluk performans ve hedef-gerçekleşen KPI sibling linkleri doğru bölümlere yerleştirildi",
           "Online Satış, Satış & Dönüşüm ve Otel Reklam Yönetimi bağlantıları kârlılık bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -19541,7 +19541,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Hedef vs gerçekleşen raporu, tanım net değilse yanlış karar üretir. İlk adım; “hedef”in neyi ifade ettiğini yazılı hale getirmektir: aylık gelir hedefi mi, doluluk hedefi mi, yoksa kanal bazlı bütçe hedefi mi? Ayrıca “gerçekleşen” verinin kaynağı (PMS mi, web mi, OTA dahil mi) net olmalıdır. Bu yapı, [budget vs actual dashboard](/tr/veri-analiz-ve-raporlama) mantığıyla bütçe, hedef, sapma ve aksiyon ihtiyacını aynı raporlama dilinde toplar."
+            "text": "Hedef vs gerçekleşen raporu, tanım net değilse yanlış karar üretir. İlk adım; “hedef”in neyi ifade ettiğini yazılı hale getirmektir: aylık gelir hedefi mi, doluluk hedefi mi, yoksa kanal bazlı bütçe hedefi mi? Ayrıca “gerçekleşen” verinin kaynağı (PMS mi, web mi, OTA dahil mi) net olmalıdır. Bu yapı, [budget vs actual dashboard](/tr/raporlama) mantığıyla bütçe, hedef, sapma ve aksiyon ihtiyacını aynı raporlama dilinde toplar."
           },
           {
             "type": "media",
@@ -20046,7 +20046,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Executive dashboard, sezonluk performans ve Hotel Ads sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, Benchmark Analizi ve Online Satış bağlantıları hedef-gerçekleşen bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -20145,11 +20145,11 @@
       },
       {
         "label": "PMS / OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       },
       {
         "label": "Otel dijital pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -20173,7 +20173,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Oteliniz aynı anda birden fazla pazara satış yapıyorsa, rapor “toplam gelir”i gösterse bile karar için yeterli olmayabilir. Çünkü EUR gelirle TRY geliri doğrudan toplamak veya pazarları farklı para birimlerinde kıyaslamak yanıltır. Aynı şekilde, dashboard’u sadece TR etiketlerle bırakmak; yabancı yatırımcı veya partnerin raporu “okuyamamasına” yol açar. Bu nedenle [uluslararası otel reporting](/tr/veri-analiz-ve-raporlama) yaklaşımında ülke, dil ve para birimi katmanlarını aynı model içinde düşünmek gerekir."
+            "text": "Oteliniz aynı anda birden fazla pazara satış yapıyorsa, rapor “toplam gelir”i gösterse bile karar için yeterli olmayabilir. Çünkü EUR gelirle TRY geliri doğrudan toplamak veya pazarları farklı para birimlerinde kıyaslamak yanıltır. Aynı şekilde, dashboard’u sadece TR etiketlerle bırakmak; yabancı yatırımcı veya partnerin raporu “okuyamamasına” yol açar. Bu nedenle [uluslararası otel reporting](/tr/raporlama) yaklaşımında ülke, dil ve para birimi katmanlarını aynı model içinde düşünmek gerekir."
           },
           {
             "type": "media",
@@ -20502,7 +20502,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yapının sahada sağlıklı çalışması için [PMS ve OTA para birimi yönetimi](/tr/pms-ota-yonetimi) tarafında kanal, fiyat ve rezervasyon alanlarının standardize edilmesi; pazarlama tarafında ise [pazar bazlı dijital pazarlama raporu](/tr/otel-dijital-pazarlama) ile ülke ve dil bazlı kampanya kararlarının aynı veriyle beslenmesi gerekir. Kurulum ve bakım sorularını da [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
+            "text": "Bu yapının sahada sağlıklı çalışması için [PMS ve OTA para birimi yönetimi](/tr/pms-ota) tarafında kanal, fiyat ve rezervasyon alanlarının standardize edilmesi; pazarlama tarafında ise [pazar bazlı dijital pazarlama raporu](/tr/otel) ile ülke ve dil bazlı kampanya kararlarının aynı veriyle beslenmesi gerekir. Kurulum ve bakım sorularını da [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
           },
           {
             "type": "media",
@@ -20678,7 +20678,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Çok otelli mimari, pazar segmentasyonu ve BigQuery sibling linkleri doğru bölümlere yerleştirildi",
           "PMS / OTA Yönetimi ve Otel Dijital Pazarlama bağlantıları uluslararası raporlama bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -20782,11 +20782,11 @@
       },
       {
         "label": "PMS / OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       },
       {
         "label": "Otel dijital pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -20826,7 +20826,7 @@
           },
           {
             "type": "p",
-            "text": "BigQuery “tek model, tek sözlük” yaklaşımıyla veriyi merkezileştirir; Looker Studio ise bu modele bağlanıp yönetime uygun “tek panel” deneyimi sağlar. Bu yüzden [Looker Studio veri modeli](/tr/veri-analiz-ve-raporlama) yaklaşımı yalnız dashboard kurmak değil, veriyi önce merkezi, temiz ve ölçeklenebilir bir analiz katmanında toplamak anlamına gelir."
+            "text": "BigQuery “tek model, tek sözlük” yaklaşımıyla veriyi merkezileştirir; Looker Studio ise bu modele bağlanıp yönetime uygun “tek panel” deneyimi sağlar. Bu yüzden [Looker Studio veri modeli](/tr/raporlama) yaklaşımı yalnız dashboard kurmak değil, veriyi önce merkezi, temiz ve ölçeklenebilir bir analiz katmanında toplamak anlamına gelir."
           },
           {
             "type": "h3",
@@ -20867,7 +20867,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Veriyi BigQuery’ye toplamak, “her şeyi bir yere yığmak” değil; kaynakları düzenli ve izlenebilir bir pipeline ile içeri almak demektir. Bu aşamada [PMS ve OTA verisini veri ambarına almak](/tr/pms-ota-yonetimi) dahil olmak üzere 4 kaynak ailesi için kısa bir strateji belirlemek yeterlidir."
+            "text": "Veriyi BigQuery’ye toplamak, “her şeyi bir yere yığmak” değil; kaynakları düzenli ve izlenebilir bir pipeline ile içeri almak demektir. Bu aşamada [PMS ve OTA verisini veri ambarına almak](/tr/pms-ota) dahil olmak üzere 4 kaynak ailesi için kısa bir strateji belirlemek yeterlidir."
           },
           {
             "type": "h3",
@@ -21159,7 +21159,7 @@
           },
           {
             "type": "p",
-            "text": "Merkezi veri mimarisi yalnız raporlama hızını değil; [merkezi veriyle otel dijital pazarlama kararı](/tr/otel-dijital-pazarlama) tarafında kampanya bütçesi, kanal katkısı ve pazar performansını aynı veri zeminiyle yorumlama kabiliyetini de güçlendirir. Kurulum ve bakım adımlarını ise [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
+            "text": "Merkezi veri mimarisi yalnız raporlama hızını değil; [merkezi veriyle otel dijital pazarlama kararı](/tr/otel) tarafında kampanya bütçesi, kanal katkısı ve pazar performansını aynı veri zeminiyle yorumlama kabiliyetini de güçlendirir. Kurulum ve bakım adımlarını ise [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
           },
           {
             "type": "cta",
@@ -21329,7 +21329,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Çok otelli mimari, veri isimlendirme standartları ve çok dilli / çok para birimli sibling linkleri doğru bölümlere yerleştirildi",
           "Benchmark Analizi, PMS / OTA Yönetimi ve Otel Dijital Pazarlama bağlantıları merkezi veri mimarisi bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -21433,11 +21433,11 @@
       },
       {
         "label": "PMS / OTA yönetimi",
-        "href": "/tr/pms-ota-yonetimi"
+        "href": "/tr/pms-ota"
       },
       {
         "label": "Otel dijital pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -21461,7 +21461,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Aşağıdaki liste, “trend + otel karşılığı + Looker Studio rolü” mantığında, hızlı taranabilir şekilde özetlendi. Burada [Looker Studio trendleri 2026](/tr/veri-analiz-ve-raporlama) tarafında önemli olan şey, AI’ı otomatik karar motoru gibi görmek değil; doğru veri modeli, KPI standardı ve insan kontrollü karar desteğiyle birlikte ele almaktır."
+            "text": "Aşağıdaki liste, “trend + otel karşılığı + Looker Studio rolü” mantığında, hızlı taranabilir şekilde özetlendi. Burada [Looker Studio trendleri 2026](/tr/raporlama) tarafında önemli olan şey, AI’ı otomatik karar motoru gibi görmek değil; doğru veri modeli, KPI standardı ve insan kontrollü karar desteğiyle birlikte ele almaktır."
           },
           {
             "type": "media",
@@ -21665,7 +21665,7 @@
           },
           {
             "type": "p",
-            "text": "Bu sinyallerin güvenilir olması için [PMS ve OTA verisiyle tahminleme](/tr/pms-ota-yonetimi) tarafında rezervasyon, kanal, fiyat ve kontenjan verisinin temiz ve standart olması gerekir; aksi halde AI yalnızca zayıf veriyi daha hızlı yorumlamış olur."
+            "text": "Bu sinyallerin güvenilir olması için [PMS ve OTA verisiyle tahminleme](/tr/pms-ota) tarafında rezervasyon, kanal, fiyat ve kontenjan verisinin temiz ve standart olması gerekir; aksi halde AI yalnızca zayıf veriyi daha hızlı yorumlamış olur."
           },
           {
             "type": "h3",
@@ -21796,7 +21796,7 @@
           },
           {
             "type": "p",
-            "text": "Özellikle pazarlama senaryolarında [hotel analytics future](/tr/otel-dijital-pazarlama) bakışı; kampanya bütçesi, hedefleme ve kanal katkısı kararlarını hızlandırır. Kurulum, veri kaynağı ve bakım tarafındaki temel çerçeveyi de [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
+            "text": "Özellikle pazarlama senaryolarında [hotel analytics future](/tr/otel) bakışı; kampanya bütçesi, hedefleme ve kanal katkısı kararlarını hızlandırır. Kurulum, veri kaynağı ve bakım tarafındaki temel çerçeveyi de [Looker Studio Raporlama hakkında sık sorulan sorular](/tr/raporlama/looker-studio-sss) sayfasında ayrıca toparladık."
           },
           {
             "type": "cta",
@@ -21912,7 +21912,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "Gerçek zamanlı operasyon, sohbet tabanlı raporlama ve ESG sibling linkleri doğru bölümlere yerleştirildi",
           "Satış & Dönüşüm, PMS / OTA Yönetimi ve Otel Dijital Pazarlama bağlantıları AI karar desteği bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -22044,7 +22044,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Aşağıdaki maddeler, çerezsiz dönemde “panelleri ayakta tutmanın” çekirdek modelidir. Burada [first-party data ile raporlama](/tr/veri-analiz-ve-raporlama) yaklaşımı, yalnız dashboard tasarımı değil; izinli veri toplama, veri standardı ve güvenilir ölçümleme yapısıyla birlikte düşünülmelidir."
+            "text": "Aşağıdaki maddeler, çerezsiz dönemde “panelleri ayakta tutmanın” çekirdek modelidir. Burada [first-party data ile raporlama](/tr/raporlama) yaklaşımı, yalnız dashboard tasarımı değil; izinli veri toplama, veri standardı ve güvenilir ölçümleme yapısıyla birlikte düşünülmelidir."
           },
           {
             "type": "media",
@@ -22517,7 +22517,7 @@
         ],
         "technicalChecklist": [
           "Money page içerikte maksimum 2 kez kullanıldı",
-          "Hub linki /tr/veri-analiz-ve-raporlama bağlamında 1 kez kullanıldı",
+          "Hub linki /tr/raporlama bağlamında 1 kez kullanıldı",
           "GA4 veri farkları, veri isimlendirme standartları ve ESG sibling linkleri doğru bölümlere yerleştirildi",
           "KVKK Veri Güvenliği, KVKK Uyum Hizmeti ve Reklam Raporlama bağlantıları cookieless ölçüm bağlamında işlendi",
           "FAQ linki sonuç alanında 1 kez kullanıldı",
@@ -22662,7 +22662,7 @@
           },
           {
             "type": "p",
-            "text": "Özellikle Antalya/Belek/Side/Kemer gibi yüksek hacimli resort otellerde yoğun giriş-çıkış dönemlerinde “dakika”lar önemlidir. Anlık panellerin değeri, geçmiş rapor üretmek değil; anlık müdahale ile kayıp fırsatı azaltmaktır. Bu yaklaşım, housekeeping, çağrı merkezi ve rezervasyon akışını daha geniş bir [anlık yönetim ekranı](/tr/veri-analiz-ve-raporlama) mimarisi içinde okumayı gerektirir."
+            "text": "Özellikle Antalya/Belek/Side/Kemer gibi yüksek hacimli resort otellerde yoğun giriş-çıkış dönemlerinde “dakika”lar önemlidir. Anlık panellerin değeri, geçmiş rapor üretmek değil; anlık müdahale ile kayıp fırsatı azaltmaktır. Bu yaklaşım, housekeeping, çağrı merkezi ve rezervasyon akışını daha geniş bir [anlık yönetim ekranı](/tr/raporlama) mimarisi içinde okumayı gerektirir."
           },
           {
             "type": "h3",
@@ -23357,7 +23357,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -23381,7 +23381,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Otellerde en kıymetli kaynak zaman: GM’in ve üst yönetimin zamanı. Geleneksel dashboard’larda zamanın büyük kısmı “nerede ne var?” aramaya gider. Sesli/sohbet tabanlı model, “5 dakikalık KPI özeti” ve “doğal dil soru” ile bu arama yükünü azaltmayı hedefler. Antalya/Bodrum gibi çok tesisli yapılarda bu fayda daha görünür olur: yönetici “tek tek panel” yerine “tek soru” sorar. Bu yaklaşım, otel ekiplerinin veriyi yalnızca görmek değil; [conversational analytics](/tr/veri-analiz-ve-raporlama) mantığıyla sorgulamak istediği yeni bir raporlama alışkanlığına işaret eder."
+            "text": "Otellerde en kıymetli kaynak zaman: GM’in ve üst yönetimin zamanı. Geleneksel dashboard’larda zamanın büyük kısmı “nerede ne var?” aramaya gider. Sesli/sohbet tabanlı model, “5 dakikalık KPI özeti” ve “doğal dil soru” ile bu arama yükünü azaltmayı hedefler. Antalya/Bodrum gibi çok tesisli yapılarda bu fayda daha görünür olur: yönetici “tek tek panel” yerine “tek soru” sorar. Bu yaklaşım, otel ekiplerinin veriyi yalnızca görmek değil; [conversational analytics](/tr/raporlama) mantığıyla sorgulamak istediği yeni bir raporlama alışkanlığına işaret eder."
           },
           {
             "type": "media",
@@ -23974,7 +23974,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -24015,7 +24015,7 @@
           },
           {
             "type": "p",
-            "text": "Antalya ve Bodrum gibi destinasyonlarda sezon yoğunluğu yüksek olduğu için tüketim (kWh, su) dalgalanır; bu da “normalize KPI” ihtiyacını artırır. ESG tarafını sadece yıllık beyan olarak değil, düzenli takip edilen bir [sürdürülebilirlik raporlaması](/tr/veri-analiz-ve-raporlama) disiplini olarak kurduğunuzda enerji, su, atık, karbon, gelir ve doluluk verisini aynı yönetim mimarisinde okuyabilirsiniz."
+            "text": "Antalya ve Bodrum gibi destinasyonlarda sezon yoğunluğu yüksek olduğu için tüketim (kWh, su) dalgalanır; bu da “normalize KPI” ihtiyacını artırır. ESG tarafını sadece yıllık beyan olarak değil, düzenli takip edilen bir [sürdürülebilirlik raporlaması](/tr/raporlama) disiplini olarak kurduğunuzda enerji, su, atık, karbon, gelir ve doluluk verisini aynı yönetim mimarisinde okuyabilirsiniz."
           },
           {
             "type": "h3",
@@ -24689,7 +24689,7 @@
       },
       {
         "label": "Veri Analiz ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Destinasyon Benchmarkı",
@@ -24713,7 +24713,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -24753,7 +24753,7 @@
           },
           {
             "type": "p",
-            "text": "Reputation benchmark; Google/OTA/TripAdvisor puanı, yorum sayısı ve yorumların güncelliğini rakip setle kıyaslayarak itibar konumunuzu ölçer. Bu yaklaşım, güçlü bir [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde değerlendirildiğinde yalnızca ortalama puanı değil; hacim, güncellik ve platform kırılımını birlikte okumanızı sağlar."
+            "text": "Reputation benchmark; Google/OTA/TripAdvisor puanı, yorum sayısı ve yorumların güncelliğini rakip setle kıyaslayarak itibar konumunuzu ölçer. Bu yaklaşım, güçlü bir [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde değerlendirildiğinde yalnızca ortalama puanı değil; hacim, güncellik ve platform kırılımını birlikte okumanızı sağlar."
           },
           {
             "type": "media",
@@ -25347,7 +25347,7 @@
       },
       {
         "label": "Veri Analizi & Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "SEO ve SEM Benchmark’ı",
@@ -25375,7 +25375,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -25407,7 +25407,7 @@
           },
           {
             "type": "p",
-            "text": "Otel sosyal medya benchmark’ı; Instagram ve Reels KPI’larını (erişim, etkileşim, kaydetme, izlenme) rakip setle kıyaslayarak gerçek performans konumunu ölçmektir. Amaç, takipçi sayısına takılmadan hangi içerik tipinin talep ürettiğini görüp stratejiyi güncellemektir. Bu yaklaşım, [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde sosyal medya verisini oran, içerik türü ve rakip bağlamında okumayı gerektirir."
+            "text": "Otel sosyal medya benchmark’ı; Instagram ve Reels KPI’larını (erişim, etkileşim, kaydetme, izlenme) rakip setle kıyaslayarak gerçek performans konumunu ölçmektir. Amaç, takipçi sayısına takılmadan hangi içerik tipinin talep ürettiğini görüp stratejiyi güncellemektir. Bu yaklaşım, [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde sosyal medya verisini oran, içerik türü ve rakip bağlamında okumayı gerektirir."
           },
           {
             "type": "media",
@@ -25764,7 +25764,7 @@
           },
           {
             "type": "p",
-            "text": "Instagram verisi Instagram Insights/Meta panelinden alınır; export edilip manuel kıyas tablosuyla benchmark yapılabilir. Amaç, KPI tanımlarını sabitleyip her ay aynı metriklerle trend okumaktır. Bu çıktıyı [otel sosyal medya performansı](/tr/otel/sosyal-medya) planına ve [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) akışına bağlamak için kurulum detaylarını [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) üzerinden de netleştirebilirsiniz."
+            "text": "Instagram verisi Instagram Insights/Meta panelinden alınır; export edilip manuel kıyas tablosuyla benchmark yapılabilir. Amaç, KPI tanımlarını sabitleyip her ay aynı metriklerle trend okumaktır. Bu çıktıyı [otel sosyal medya performansı](/tr/otel/sosyal-medya) planına ve [otel dijital pazarlama kararları](/tr/otel) akışına bağlamak için kurulum detaylarını [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) üzerinden de netleştirebilirsiniz."
           }
         ]
       },
@@ -25973,7 +25973,7 @@
       },
       {
         "label": "Veri Analizi & Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "Web Rezervasyon Dönüşüm Benchmark’ı",
@@ -26001,7 +26001,7 @@
       },
       {
         "label": "Otel Dijital Pazarlama",
-        "href": "/tr/otel-dijital-pazarlama"
+        "href": "/tr/otel"
       }
     ],
     "relatedPosts": [
@@ -26033,7 +26033,7 @@
           },
           {
             "type": "p",
-            "text": "Core Web Vitals; sayfanın ne kadar hızlı yüklenip (LCP), ne kadar stabil kaldığını (CLS) ve ne kadar hızlı tepki verdiğini (INP) ölçer. Otel sitelerinde bu metrikler, hem SEO görünürlüğünü hem de rezervasyon funnel’ındaki dönüşümü etkileyebilecek kritik kullanıcı deneyimi sinyalleridir. Bu yüzden ölçümü yalnızca tek test sonucu gibi değil, [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde cihaz, tarih, lokasyon ve rakip set bağlamıyla okumak gerekir."
+            "text": "Core Web Vitals; sayfanın ne kadar hızlı yüklenip (LCP), ne kadar stabil kaldığını (CLS) ve ne kadar hızlı tepki verdiğini (INP) ölçer. Otel sitelerinde bu metrikler, hem SEO görünürlüğünü hem de rezervasyon funnel’ındaki dönüşümü etkileyebilecek kritik kullanıcı deneyimi sinyalleridir. Bu yüzden ölçümü yalnızca tek test sonucu gibi değil, [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde cihaz, tarih, lokasyon ve rakip set bağlamıyla okumak gerekir."
           },
           {
             "type": "media",
@@ -26529,7 +26529,7 @@
       },
       {
         "label": "Veri Analizi & Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "PMS ve Gelir Benchmark’ı",
@@ -26589,7 +26589,7 @@
           },
           {
             "type": "p",
-            "text": "Kanal karması benchmark’ı; OTA, web ve call center satış payınızı rakip set ve pazarla kıyaslayarak hangi kanala fazla bağımlı olduğunuzu ve kârlı dengeyi nasıl kuracağınızı gösterir. Amaç, “OTA’yı kesmek” değil; komisyon ve net gelir etkisiyle dengeli büyümektir. Bu model, [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde kanal yüzdelerini tek başına değil, komisyon, net gelir ve dönüşüm etkisiyle birlikte okur."
+            "text": "Kanal karması benchmark’ı; OTA, web ve call center satış payınızı rakip set ve pazarla kıyaslayarak hangi kanala fazla bağımlı olduğunuzu ve kârlı dengeyi nasıl kuracağınızı gösterir. Amaç, “OTA’yı kesmek” değil; komisyon ve net gelir etkisiyle dengeli büyümektir. Bu model, [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde kanal yüzdelerini tek başına değil, komisyon, net gelir ve dönüşüm etkisiyle birlikte okur."
           },
           {
             "type": "media",
@@ -27057,7 +27057,7 @@
       },
       {
         "label": "Veri Analizi ve Raporlama",
-        "href": "/tr/veri-analiz-ve-raporlama"
+        "href": "/tr/raporlama"
       },
       {
         "label": "OTA Fiyat Benchmark’ı",
@@ -27170,7 +27170,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kampanya KPI’ları “sadece satış” değildir; dönem ve pazar kırılımıyla okunmalıdır. Bu yaklaşım, [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde kampanya sonuçlarını gelir, maliyet, kanal ve dönüşüm sinyalleriyle birlikte değerlendirmeyi gerektirir."
+            "text": "Kampanya KPI’ları “sadece satış” değildir; dönem ve pazar kırılımıyla okunmalıdır. Bu yaklaşım, [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde kampanya sonuçlarını gelir, maliyet, kanal ve dönüşüm sinyalleriyle birlikte değerlendirmeyi gerektirir."
           },
           {
             "type": "h3",
@@ -27654,7 +27654,7 @@
           },
           {
             "type": "p",
-            "text": "Bu katmanları aynı modelde yorumlamak, [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde konumlanan bir [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) yaklaşımının temelini oluşturur."
+            "text": "Bu katmanları aynı modelde yorumlamak, [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde konumlanan bir [otel benchmark analizi](/tr/raporlama/blog/otel-benchmark-analizi-nedir-nasil-yapilir) yaklaşımının temelini oluşturur."
           },
           {
             "type": "media",
@@ -28066,7 +28066,7 @@
           },
           {
             "type": "p",
-            "text": "Pazar ortalamasıyla gerideyseniz, sadece fiyat düzeltmek yetmez; dijital pazarlama ve içerik/teklif kalitesi de etkiler. /tr/otel-dijital-pazarlama hattına bağlanan bir “destinasyon mesajı” kurgusu, özellikle Antalya/Belek/Side gibi destinasyon kelimelerinde görünürlüğü güçlendirebilir."
+            "text": "Pazar ortalamasıyla gerideyseniz, sadece fiyat düzeltmek yetmez; dijital pazarlama ve içerik/teklif kalitesi de etkiler. /tr/otel hattına bağlanan bir “destinasyon mesajı” kurgusu, özellikle Antalya/Belek/Side gibi destinasyon kelimelerinde görünürlüğü güçlendirebilir."
           },
           {
             "type": "p",
@@ -28074,7 +28074,7 @@
           },
           {
             "type": "p",
-            "text": "Bu içgörüleri [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) seviyesine taşıdığınızda, bölgeye göre kampanya planı ve konumlandırma mesajı daha isabetli kurulabilir."
+            "text": "Bu içgörüleri [otel dijital pazarlama kararları](/tr/otel) seviyesine taşıdığınızda, bölgeye göre kampanya planı ve konumlandırma mesajı daha isabetli kurulabilir."
           },
           {
             "type": "h3",
@@ -28485,7 +28485,7 @@
           },
           {
             "type": "p",
-            "text": "Bu KPI setini [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde konumlandırıp [oda başı ek gelir](/tr/raporlama/blog/pms-ve-gelir-benchmarki-doluluk-revpar-adr) ile toplam gelir tablosuna bağlamak, yan gelirin gerçek katkısını daha net gösterir."
+            "text": "Bu KPI setini [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde konumlandırıp [oda başı ek gelir](/tr/raporlama/blog/pms-ve-gelir-benchmarki-doluluk-revpar-adr) ile toplam gelir tablosuna bağlamak, yan gelirin gerçek katkısını daha net gösterir."
           },
           {
             "type": "h3",
@@ -28922,7 +28922,7 @@
           },
           {
             "type": "p",
-            "text": "Bu içgörüleri [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) ile birleştirdiğinizde, hangi segmentte hangi spa/F&B teklifinin öne çıkarılacağı daha net planlanabilir; ayrıca yöntem ve KPI tanımları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da bakabilirsiniz."
+            "text": "Bu içgörüleri [otel dijital pazarlama kararları](/tr/otel) ile birleştirdiğinizde, hangi segmentte hangi spa/F&B teklifinin öne çıkarılacağı daha net planlanabilir; ayrıca yöntem ve KPI tanımları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da bakabilirsiniz."
           }
         ]
       },
@@ -29157,7 +29157,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yaklaşım, [web dönüşüm benchmarkı](/tr/raporlama/benchmark-analizi) kurgusunu [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde ele alıp tek oran yerine kaynak, cihaz ve funnel kırılımlarını birlikte yorumlamayı gerektirir."
+            "text": "Bu yaklaşım, [web dönüşüm benchmarkı](/tr/raporlama/benchmark-analizi) kurgusunu [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde ele alıp tek oran yerine kaynak, cihaz ve funnel kırılımlarını birlikte yorumlamayı gerektirir."
           },
           {
             "type": "list",
@@ -29608,7 +29608,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çıktıları [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) seviyesine taşıdığınızda kanal yatırımı ve direct rezervasyon öncelikleri daha netleşir; ayrıca yöntem ve KPI detayları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da bakabilirsiniz."
+            "text": "Bu çıktıları [otel dijital pazarlama kararları](/tr/otel) seviyesine taşıdığınızda kanal yatırımı ve direct rezervasyon öncelikleri daha netleşir; ayrıca yöntem ve KPI detayları için [Benchmark Analizi hakkında sık sorulan sorular](/tr/raporlama/benchmark-analiz-sss) sayfasına da bakabilirsiniz."
           }
         ]
       },
@@ -29819,7 +29819,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [repeat guest benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde yalnızca tekrar sayısı olarak değil; segment, kanal, memnuniyet ve lifetime value potansiyeliyle birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [repeat guest benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde yalnızca tekrar sayısı olarak değil; segment, kanal, memnuniyet ve lifetime value potansiyeliyle birlikte okumayı gerektirir."
           },
           {
             "type": "p",
@@ -30222,7 +30222,7 @@
           },
           {
             "type": "p",
-            "text": "Bu veriyi [CRM ve loyalty performansı](/tr/otel-dijital-pazarlama) bakışıyla kullandığınızda, yeniden pazarlama bütçesi, sadakat segmentleri ve repeat teklif mesajları daha doğru şekillenir."
+            "text": "Bu veriyi [CRM ve loyalty performansı](/tr/otel) bakışıyla kullandığınızda, yeniden pazarlama bütçesi, sadakat segmentleri ve repeat teklif mesajları daha doğru şekillenir."
           },
           {
             "type": "media",
@@ -30452,7 +30452,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [operasyonel verimlilik benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, housekeeping, vardiya ve kalite sinyallerini [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [operasyonel verimlilik benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, housekeeping, vardiya ve kalite sinyallerini [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde birlikte okumayı gerektirir."
           },
           {
             "type": "p",
@@ -30628,7 +30628,7 @@
           },
           {
             "type": "p",
-            "text": "Bu planlamada [PMS ve OTA verileriyle operasyon takibi](/tr/pms-ota-yonetimi) oda durumu, rezervasyon akışı ve kanal bazlı yoğunluk tahminini aynı çerçevede görmeyi kolaylaştırır."
+            "text": "Bu planlamada [PMS ve OTA verileriyle operasyon takibi](/tr/pms-ota) oda durumu, rezervasyon akışı ve kanal bazlı yoğunluk tahminini aynı çerçevede görmeyi kolaylaştırır."
           },
           {
             "type": "table",
@@ -30798,7 +30798,7 @@
           },
           {
             "type": "p",
-            "text": "Benzer şekilde [misafir iletişimi ve operasyon yükü](/tr/cagri-merkezi-hizmetleri) dengesi doğru kurulursa, ön büro ve saha ekiplerinin üzerindeki baskı daha sürdürülebilir hale gelir."
+            "text": "Benzer şekilde [misafir iletişimi ve operasyon yükü](/tr/cagri-merkezi) dengesi doğru kurulursa, ön büro ve saha ekiplerinin üzerindeki baskı daha sürdürülebilir hale gelir."
           },
           {
             "type": "h3",
@@ -30853,7 +30853,7 @@
           },
           {
             "type": "p",
-            "text": "Kapasite ve hizmet standardı netleştiğinde, [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) da daha doğru verilir; çünkü satabileceğiniz talep ile taşıyabileceğiniz operasyon seviyesi aynı stratejide buluşur."
+            "text": "Kapasite ve hizmet standardı netleştiğinde, [otel dijital pazarlama kararları](/tr/otel) da daha doğru verilir; çünkü satabileceğiniz talep ile taşıyabileceğiniz operasyon seviyesi aynı stratejide buluşur."
           },
           {
             "type": "media",
@@ -31094,7 +31094,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [personel maliyeti benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde ciro, doluluk, departman yükü ve hizmet standardıyla birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [personel maliyeti benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde ciro, doluluk, departman yükü ve hizmet standardıyla birlikte okumayı gerektirir."
           },
           {
             "type": "p",
@@ -31269,7 +31269,7 @@
           },
           {
             "type": "p",
-            "text": "Bu sezon etkisini doğru yönetmek için [rezervasyon verisiyle personel planlama](/tr/pms-ota-yonetimi) yaklaşımıyla doluluk, kanal akışı ve operasyon yoğunluğu aynı tabloda görülmelidir."
+            "text": "Bu sezon etkisini doğru yönetmek için [rezervasyon verisiyle personel planlama](/tr/pms-ota) yaklaşımıyla doluluk, kanal akışı ve operasyon yoğunluğu aynı tabloda görülmelidir."
           },
           {
             "type": "table",
@@ -31542,7 +31542,7 @@
           },
           {
             "type": "p",
-            "text": "Bu kapasite ve kalite resmi, [otel dijital pazarlama kararları](/tr/otel-dijital-pazarlama) tarafında hangi kampanya yoğunluğunu güvenle taşıyabileceğinizi de belirler."
+            "text": "Bu kapasite ve kalite resmi, [otel dijital pazarlama kararları](/tr/otel) tarafında hangi kampanya yoğunluğunu güvenle taşıyabileceğinizi de belirler."
           },
           {
             "type": "p",
@@ -31823,7 +31823,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [enerji maliyeti benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, faturaları yalnızca muhasebe kalemi olarak değil; [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde doluluk, sezon, tüketim yoğunluğu ve yatırım geri dönüşüyle birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [enerji maliyeti benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, faturaları yalnızca muhasebe kalemi olarak değil; [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde doluluk, sezon, tüketim yoğunluğu ve yatırım geri dönüşüyle birlikte okumayı gerektirir."
           },
           {
             "type": "media",
@@ -32241,7 +32241,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çıktılar, [sürdürülebilirlik iletişimi ve otel pazarlaması](/tr/otel-dijital-pazarlama) tarafında abartısız ve doğrulanmış mesajlarla markaya değer katabilir."
+            "text": "Bu çıktılar, [sürdürülebilirlik iletişimi ve otel pazarlaması](/tr/otel) tarafında abartısız ve doğrulanmış mesajlarla markaya değer katabilir."
           },
           {
             "type": "p",
@@ -32507,7 +32507,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [MICE gelir benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde yalnızca salon satışı olarak değil; kullanım oranı, m² başı gelir, teklif dönüşümü ve operasyon yüküyle birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [MICE gelir benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde yalnızca salon satışı olarak değil; kullanım oranı, m² başı gelir, teklif dönüşümü ve operasyon yüküyle birlikte okumayı gerektirir."
           },
           {
             "type": "h3",
@@ -32882,7 +32882,7 @@
           },
           {
             "type": "p",
-            "text": "Bu sonuçlar [MICE satışları için otel dijital pazarlama](/tr/otel-dijital-pazarlama) tarafında kurumsal hedefleme, B2B içerik ve marka konumlandırmasını daha somut hale getirir."
+            "text": "Bu sonuçlar [MICE satışları için otel dijital pazarlama](/tr/otel) tarafında kurumsal hedefleme, B2B içerik ve marka konumlandırmasını daha somut hale getirir."
           },
           {
             "type": "p",
@@ -33117,7 +33117,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [iptal ve no-show benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde kanal, pazar, ön ödeme ve gelir etkisiyle birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [iptal ve no-show benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde kanal, pazar, ön ödeme ve gelir etkisiyle birlikte okumayı gerektirir."
           },
           {
             "type": "list",
@@ -33780,7 +33780,7 @@
           },
           {
             "type": "p",
-            "text": "Sağlıklı bir [forecast doğruluk benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/veri-analiz-ve-raporlama) içinde yalnızca tahmin kontrolü olarak değil; dönem, pazar, kanal ve maliyet sapmalarıyla birlikte okumayı gerektirir."
+            "text": "Sağlıklı bir [forecast doğruluk benchmarkı](/tr/raporlama/benchmark-analizi) yaklaşımı, bu veriyi [veri analiz ve raporlama mimarisi](/tr/raporlama) içinde yalnızca tahmin kontrolü olarak değil; dönem, pazar, kanal ve maliyet sapmalarıyla birlikte okumayı gerektirir."
           },
           {
             "type": "list",
@@ -34191,7 +34191,7 @@
           },
           {
             "type": "p",
-            "text": "Bu sonuçlar [planlama isabeti](/tr/otel-dijital-pazarlama) tarafında kampanya bütçesi, kanal yatırımı ve talep yönetimi kararlarını daha sağlam temele oturtur."
+            "text": "Bu sonuçlar [planlama isabeti](/tr/otel) tarafında kampanya bütçesi, kanal yatırımı ve talep yönetimi kararlarını daha sağlam temele oturtur."
           },
           {
             "type": "p",
@@ -34460,7 +34460,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yapı, <a href=\"/tr/veri-analiz-ve-raporlama\">veri analiz ve raporlama mimarisi</a> içinde fiyat, puan, görünürlük ve uyarı akışını aynı karar katmanında toplar."
+            "text": "Bu yapı, <a href=\"/tr/raporlama\">veri analiz ve raporlama mimarisi</a> içinde fiyat, puan, görünürlük ve uyarı akışını aynı karar katmanında toplar."
           },
           {
             "type": "h3",
@@ -34999,7 +34999,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yapı, <a href=\"/tr/otel-dijital-pazarlama\">fiyat ve görünürlük uyarıları</a>nı kampanya, kanal yatırımı ve talep yönetimi kararlarına bağlamayı kolaylaştırır."
+            "text": "Bu yapı, <a href=\"/tr/otel\">fiyat ve görünürlük uyarıları</a>nı kampanya, kanal yatırımı ve talep yönetimi kararlarına bağlamayı kolaylaştırır."
           },
           {
             "type": "media",
@@ -35277,7 +35277,7 @@
           },
           {
             "type": "p",
-            "text": "Bu <a href=\"/tr/veri-analiz-ve-raporlama\">çok kaynaklı benchmark verisi</a>, fiyat, görünürlük, puan, kanal ve pazar sinyallerini aynı analiz katmanında topladığı için veri analiz ve raporlama mimarisinin doğal uzantısıdır."
+            "text": "Bu <a href=\"/tr/raporlama\">çok kaynaklı benchmark verisi</a>, fiyat, görünürlük, puan, kanal ve pazar sinyallerini aynı analiz katmanında topladığı için veri analiz ve raporlama mimarisinin doğal uzantısıdır."
           },
           {
             "type": "list",
@@ -35482,7 +35482,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Hub’ın en zor ama en değerli kısmı, iç veri (PMS performansı) ile dış sinyali (OTA/metasearch fiyat ve görünürlük) aynı katmanda buluşturmaktır. <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA verileriyle benchmark takibi</a>, pazar ne yapıyor ve biz ne yapıyoruz sorusunu aynı çerçevede okumayı sağlar."
+            "text": "Hub’ın en zor ama en değerli kısmı, iç veri (PMS performansı) ile dış sinyali (OTA/metasearch fiyat ve görünürlük) aynı katmanda buluşturmaktır. <a href=\"/tr/pms-ota\">PMS ve OTA verileriyle benchmark takibi</a>, pazar ne yapıyor ve biz ne yapıyoruz sorusunu aynı çerçevede okumayı sağlar."
           },
           {
             "type": "h3",
@@ -35975,7 +35975,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yapı, enerji, su, atık, karbon, maliyet ve kurumsal talep verisini aynı analiz katmanında buluşturan <a href=\"/tr/veri-analiz-ve-raporlama\">sürdürülebilirlik kıyası</a> yaklaşımıyla daha anlamlı hale gelir."
+            "text": "Bu yapı, enerji, su, atık, karbon, maliyet ve kurumsal talep verisini aynı analiz katmanında buluşturan <a href=\"/tr/raporlama\">sürdürülebilirlik kıyası</a> yaklaşımıyla daha anlamlı hale gelir."
           },
           {
             "type": "h3",
@@ -36283,7 +36283,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çerçevede <a href=\"/tr/otel-dijital-pazarlama\">B2B ve tur operatörü talebi</a>, ESG verisini yalnızca raporlama değil aynı zamanda konumlandırma ve güven inşası verisi olarak da okumayı gerektirir."
+            "text": "Bu çerçevede <a href=\"/tr/otel\">B2B ve tur operatörü talebi</a>, ESG verisini yalnızca raporlama değil aynı zamanda konumlandırma ve güven inşası verisi olarak da okumayı gerektirir."
           },
           {
             "type": "p",
@@ -36709,7 +36709,7 @@
           },
           {
             "type": "p",
-            "text": "Misafir deneyimi benchmark’ında 2026’nın kritik farkı, “tek kaynak” yerine “çok kaynak” birleşimidir. Puan ortalaması tek başına yanıltıcı olabilir; çünkü yorum hacmi, güncellik, dil farkı ve anket örneklemi farklıdır. Bu yüzden <a href=\"/tr/veri-analiz-ve-raporlama\">misafir deneyimi benchmarkı</a> veriyi tek KPI yerine birlikte okuyan bir analiz katmanına ihtiyaç duyar."
+            "text": "Misafir deneyimi benchmark’ında 2026’nın kritik farkı, “tek kaynak” yerine “çok kaynak” birleşimidir. Puan ortalaması tek başına yanıltıcı olabilir; çünkü yorum hacmi, güncellik, dil farkı ve anket örneklemi farklıdır. Bu yüzden <a href=\"/tr/raporlama\">misafir deneyimi benchmarkı</a> veriyi tek KPI yerine birlikte okuyan bir analiz katmanına ihtiyaç duyar."
           },
           {
             "type": "h3",
@@ -37128,7 +37128,7 @@
           },
           {
             "type": "p",
-            "text": "Bu ritimde <a href=\"/tr/otel-dijital-pazarlama\">misafir deneyimi verisine dayalı pazarlama kararları</a>, yorumlarda öne çıkan tema ve güven sinyallerini kampanya dili, teklif kurgusu ve marka iletişimiyle eşleştirmeyi kolaylaştırır."
+            "text": "Bu ritimde <a href=\"/tr/otel\">misafir deneyimi verisine dayalı pazarlama kararları</a>, yorumlarda öne çıkan tema ve güven sinyallerini kampanya dili, teklif kurgusu ve marka iletişimiyle eşleştirmeyi kolaylaştırır."
           },
           {
             "type": "p",
@@ -37349,7 +37349,7 @@
           },
           {
             "type": "p",
-            "text": "Benchmark network; birden fazla otelin, belirli KPI setlerini (doluluk/ADR/RevPAR/kanal karması) anonimleştirerek ortak bir havuzda topladığı ve katılımcılara “pazar bandı + trend raporu” olarak sunduğu iş modelidir. Önemli nokta, network’ün “rakibi ifşa etmeden” kıyas sağlamasıdır. Bu yapı, <a href=\"/tr/veri-analiz-ve-raporlama\">küresel ve yerel kıyas havuzu</a> verisini birlikte okuyacak bir analiz disiplini de gerektirir."
+            "text": "Benchmark network; birden fazla otelin, belirli KPI setlerini (doluluk/ADR/RevPAR/kanal karması) anonimleştirerek ortak bir havuzda topladığı ve katılımcılara “pazar bandı + trend raporu” olarak sunduğu iş modelidir. Önemli nokta, network’ün “rakibi ifşa etmeden” kıyas sağlamasıdır. Bu yapı, <a href=\"/tr/raporlama\">küresel ve yerel kıyas havuzu</a> verisini birlikte okuyacak bir analiz disiplini de gerektirir."
           },
           {
             "type": "h3",
@@ -37368,7 +37368,7 @@
           },
           {
             "type": "p",
-            "text": "Katılımcı otellerde bu akış çoğu zaman <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA verileriyle kıyas havuzu</a> kurularak beslenir; doluluk, kanal ve rezervasyon akışı bu katmanda standartlaştırılır."
+            "text": "Katılımcı otellerde bu akış çoğu zaman <a href=\"/tr/pms-ota\">PMS ve OTA verileriyle kıyas havuzu</a> kurularak beslenir; doluluk, kanal ve rezervasyon akışı bu katmanda standartlaştırılır."
           },
           {
             "type": "media",
@@ -37785,7 +37785,7 @@
           },
           {
             "type": "p",
-            "text": "Bu olgunluk seviyesinde <a href=\"/tr/otel-dijital-pazarlama\">pazar sinyallerine dayalı otel dijital pazarlama kararları</a>, yalnızca kampanya zamanlamasını değil konumlandırma ve kanal mesajlarını da daha net şekillendirir."
+            "text": "Bu olgunluk seviyesinde <a href=\"/tr/otel\">pazar sinyallerine dayalı otel dijital pazarlama kararları</a>, yalnızca kampanya zamanlamasını değil konumlandırma ve kanal mesajlarını da daha net şekillendirir."
           },
           {
             "type": "p",
@@ -38005,7 +38005,7 @@
           },
           {
             "type": "p",
-            "text": "Direct booking ve OTA, aynı “satış” gibi görünse de, iki farklı iş modeli ve iki farklı maliyet gerçeği taşır. Sağlıklı bir <a href=\"/tr/veri-analiz-ve-raporlama\">web ve OTA performans kıyası</a> için bu farkları aynı veri mimarisinde okumak gerekir:"
+            "text": "Direct booking ve OTA, aynı “satış” gibi görünse de, iki farklı iş modeli ve iki farklı maliyet gerçeği taşır. Sağlıklı bir <a href=\"/tr/raporlama\">web ve OTA performans kıyası</a> için bu farkları aynı veri mimarisinde okumak gerekir:"
           },
           {
             "type": "list",
@@ -38696,7 +38696,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap : Önce booking engine akışındaki kritik adımları çıkarın (arama, oda seçimi, checkout, purchase) ve her birini ayrı GA4 event’i olarak tanımlayın. Sonra bu event’leri tarih, oda tipi, fiyat, para birimi gibi parametrelerle zenginleştirip, <a href=\"/tr/veri-analiz-ve-raporlama\">funnel exploration</a> mantığında adım adım kaybı izleyecek şekilde sıralayın."
+            "text": "Kısa cevap : Önce booking engine akışındaki kritik adımları çıkarın (arama, oda seçimi, checkout, purchase) ve her birini ayrı GA4 event’i olarak tanımlayın. Sonra bu event’leri tarih, oda tipi, fiyat, para birimi gibi parametrelerle zenginleştirip, <a href=\"/tr/raporlama\">funnel exploration</a> mantığında adım adım kaybı izleyecek şekilde sıralayın."
           },
           {
             "type": "media",
@@ -39427,7 +39427,7 @@
           },
           {
             "type": "p",
-            "text": "Toplam dönüşüm, iyi bir “alarm”dır ama iyi bir “teşhis” değildir. Teşhis için segment gerekir: hangi pazarın hangi cihazda hangi ürün (oda/paket) ile dönüşüm verdiğini <a href=\"/tr/veri-analiz-ve-raporlama\">pazar ve cihaz kıyası</a> mantığında okumadan, kampanya bütçesi ve teklif stratejisi çoğunlukla yanlış genellemelerle ilerler."
+            "text": "Toplam dönüşüm, iyi bir “alarm”dır ama iyi bir “teşhis” değildir. Teşhis için segment gerekir: hangi pazarın hangi cihazda hangi ürün (oda/paket) ile dönüşüm verdiğini <a href=\"/tr/raporlama\">pazar ve cihaz kıyası</a> mantığında okumadan, kampanya bütçesi ve teklif stratejisi çoğunlukla yanlış genellemelerle ilerler."
           },
           {
             "type": "h3",
@@ -39723,7 +39723,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Segment analizi “rapor” olarak kalırsa değer üretmez; bulguyu aksiyona çevirmek gerekir. Bu bölüm, segmentlerden stratejiye geçiş köprüsüdür ve segment performansını <a href=\"/tr/raporlama/benchmark-analizi\">benchmark ile karşılaştırmak</a> ya da <a href=\"/tr/otel-dijital-pazarlama\">teklif ve fiyat optimizasyonu</a> kararlarına taşımak için kullanılır."
+            "text": "Segment analizi “rapor” olarak kalırsa değer üretmez; bulguyu aksiyona çevirmek gerekir. Bu bölüm, segmentlerden stratejiye geçiş köprüsüdür ve segment performansını <a href=\"/tr/raporlama/benchmark-analizi\">benchmark ile karşılaştırmak</a> ya da <a href=\"/tr/otel\">teklif ve fiyat optimizasyonu</a> kararlarına taşımak için kullanılır."
           },
           {
             "type": "h3",
@@ -40010,7 +40010,7 @@
           },
           {
             "type": "p",
-            "text": "Lead’in “rezervasyon” olmadığını ama rezervasyona giden yolun başlangıcı olduğunu kabul etmek gerekir. Bu yüzden lead kanallarını “ekstra iş” değil, satış hunisinin üst adımı ve <a href=\"/tr/veri-analiz-ve-raporlama\">satış ekibi verimliliği</a> açısından ölçülen bir veri katmanı olarak yönetmek gerekir; ayrıca bunu <a href=\"/tr/raporlama/blog/call-center-web-ve-ota-cok-kanalli-rezervasyon-donusumunu-raporlamak\">çok kanallı rezervasyon dönüşümü</a> içinde okumak gerekir."
+            "text": "Lead’in “rezervasyon” olmadığını ama rezervasyona giden yolun başlangıcı olduğunu kabul etmek gerekir. Bu yüzden lead kanallarını “ekstra iş” değil, satış hunisinin üst adımı ve <a href=\"/tr/raporlama\">satış ekibi verimliliği</a> açısından ölçülen bir veri katmanı olarak yönetmek gerekir; ayrıca bunu <a href=\"/tr/raporlama/blog/call-center-web-ve-ota-cok-kanalli-rezervasyon-donusumunu-raporlamak\">çok kanallı rezervasyon dönüşümü</a> içinde okumak gerekir."
           },
           {
             "type": "h3",
@@ -40325,7 +40325,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Lead verisi sadece satış raporu değildir; pazarlama bütçesini, kreatifi ve hedeflemeyi de yönlendirir. Çünkü lead kalitesi segmentlere göre değişir ve kapanış gücü operasyonla şekillenir; bu yüzden <a href=\"/tr/otel-dijital-pazarlama\">lead verisine dayalı otel dijital pazarlama kararları</a> daha isabetli kanal ve teklif planlaması sağlar."
+            "text": "Lead verisi sadece satış raporu değildir; pazarlama bütçesini, kreatifi ve hedeflemeyi de yönlendirir. Çünkü lead kalitesi segmentlere göre değişir ve kapanış gücü operasyonla şekillenir; bu yüzden <a href=\"/tr/otel\">lead verisine dayalı otel dijital pazarlama kararları</a> daha isabetli kanal ve teklif planlaması sağlar."
           },
           {
             "type": "h3",
@@ -40656,7 +40656,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap : Konsolidasyon, her tesisi ayrı ayrı takip etmek yerine tüm portföyü aynı funnel ve KPI tanımlarıyla tek panelde görmeyi sağlar. Böylece tesisler arası kıyas doğru yapılır, hangi pazar/kanal kombinasyonunun nerede güçlü olduğu görünür ve bütçe/yatırım kararları portföy performansına göre verilir; bu yapı birden fazla otelden gelen veriyi <a href=\"/tr/veri-analiz-ve-raporlama\">merkez ofis KPI paneli</a> mantığında okumayı mümkün kılar."
+            "text": "Kısa cevap : Konsolidasyon, her tesisi ayrı ayrı takip etmek yerine tüm portföyü aynı funnel ve KPI tanımlarıyla tek panelde görmeyi sağlar. Böylece tesisler arası kıyas doğru yapılır, hangi pazar/kanal kombinasyonunun nerede güçlü olduğu görünür ve bütçe/yatırım kararları portföy performansına göre verilir; bu yapı birden fazla otelden gelen veriyi <a href=\"/tr/raporlama\">merkez ofis KPI paneli</a> mantığında okumayı mümkün kılar."
           },
           {
             "type": "media",
@@ -40900,7 +40900,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Multi-property raporlama “tek rapor” değil, mimari ister. <a href=\"/tr/raporlama/looker-studio\">Multi-property dönüşüm dashboardu</a> görselleştirme katmanıdır; asıl güç, veri ambarında ortak modele dönüştürülmüş veriyle gelir ve bu model çoğu zaman <a href=\"/tr/pms-ota-yonetimi\">tesisler arası PMS ve OTA veri standardı</a> ile beslenir."
+            "text": "Multi-property raporlama “tek rapor” değil, mimari ister. <a href=\"/tr/raporlama/looker-studio\">Multi-property dönüşüm dashboardu</a> görselleştirme katmanıdır; asıl güç, veri ambarında ortak modele dönüştürülmüş veriyle gelir ve bu model çoğu zaman <a href=\"/tr/pms-ota\">tesisler arası PMS ve OTA veri standardı</a> ile beslenir."
           },
           {
             "type": "h3",
@@ -40974,7 +40974,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Tek dashboard herkese uymaz. Merkez ofis “portföy performansı ve yatırım kararı” ister; tesis ekibi ise “neden kaybediyoruz ve ne yapacağız?” ister. Aynı veriyle iki katman üretmek en doğru yaklaşımdır ve bu ayrım <a href=\"/tr/otel-dijital-pazarlama\">grup seviyesinde otel dijital pazarlama kararları</a> için de kritik hale gelir."
+            "text": "Tek dashboard herkese uymaz. Merkez ofis “portföy performansı ve yatırım kararı” ister; tesis ekibi ise “neden kaybediyoruz ve ne yapacağız?” ister. Aynı veriyle iki katman üretmek en doğru yaklaşımdır ve bu ayrım <a href=\"/tr/otel\">grup seviyesinde otel dijital pazarlama kararları</a> için de kritik hale gelir."
           },
           {
             "type": "h3",
@@ -41302,7 +41302,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap : A/B test, aynı dönemde iki teklif varyantını (kontrol vs varyant) benzer segmentlere gösterip dönüşüm ve gelir KPI’larıyla kıyaslamaktır. Otellerde bu, fiyat (indirim oranı) veya teklif bileşeni (upgrade, transfer, ekstra gece) gibi unsurların rezervasyon ve kârlılık etkisini ölçmek için kullanılır; bu farkı <a href=\"/tr/veri-analiz-ve-raporlama\">dönüşüm uplift analizi</a> mantığında okumak gerekir."
+            "text": "Kısa cevap : A/B test, aynı dönemde iki teklif varyantını (kontrol vs varyant) benzer segmentlere gösterip dönüşüm ve gelir KPI’larıyla kıyaslamaktır. Otellerde bu, fiyat (indirim oranı) veya teklif bileşeni (upgrade, transfer, ekstra gece) gibi unsurların rezervasyon ve kârlılık etkisini ölçmek için kullanılır; bu farkı <a href=\"/tr/raporlama\">dönüşüm uplift analizi</a> mantığında okumak gerekir."
           },
           {
             "type": "media",
@@ -41945,7 +41945,7 @@
           },
           {
             "type": "p",
-            "text": "LTV’yi anlamak, pazarlama ile sadakat/CRM’i aynı masaya getirir. Çünkü LTV sadece “ne kadar gelir bıraktı?” değil, “hangi segment tekrar gelir ve hangi teklifle tutulur?” sorusudur; bunu <a href=\"/tr/raporlama/blog/crm-ve-email-pazarlama-donusum-raporlari-sadakat\">CRM ve e-mail dönüşüm raporları</a> ile birlikte ve <a href=\"/tr/veri-analiz-ve-raporlama\">cohort bazlı gelir</a> mantığında okumak gerekir."
+            "text": "LTV’yi anlamak, pazarlama ile sadakat/CRM’i aynı masaya getirir. Çünkü LTV sadece “ne kadar gelir bıraktı?” değil, “hangi segment tekrar gelir ve hangi teklifle tutulur?” sorusudur; bunu <a href=\"/tr/raporlama/blog/crm-ve-email-pazarlama-donusum-raporlari-sadakat\">CRM ve e-mail dönüşüm raporları</a> ile birlikte ve <a href=\"/tr/raporlama\">cohort bazlı gelir</a> mantığında okumak gerekir."
           },
           {
             "type": "h3",
@@ -42254,7 +42254,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap : LTV yüksek segmentlere daha fazla bütçe ve retention (sadakat) yatırımı yapılır; düşük LTV segmentlerde acquisition verimliliği ve marj korunumu önceliklenir. LTV’yi ROAS/CAC ile birlikte okuyarak “kısa vadede pahalı ama uzun vadede değerli” segmentlere doğru yatırım yapılabilir ve <a href=\"/tr/otel-dijital-pazarlama\">LTV verisine dayalı otel dijital pazarlama kararları</a> daha net verilir."
+            "text": "Kısa cevap : LTV yüksek segmentlere daha fazla bütçe ve retention (sadakat) yatırımı yapılır; düşük LTV segmentlerde acquisition verimliliği ve marj korunumu önceliklenir. LTV’yi ROAS/CAC ile birlikte okuyarak “kısa vadede pahalı ama uzun vadede değerli” segmentlere doğru yatırım yapılabilir ve <a href=\"/tr/otel\">LTV verisine dayalı otel dijital pazarlama kararları</a> daha net verilir."
           },
           {
             "type": "h3",
@@ -42560,7 +42560,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Kısa cevap : UpSell, misafiri daha yüksek değerli seçeneğe taşımaktır (oda upgrade, daha iyi manzara, premium paket). Cross-sell ise ek ürün satmaktır (spa, geç çıkış, transfer, restoran paketi). Otellerde bu teklifler doğru kurgulandığında <a href=\"/tr/veri-analiz-ve-raporlama\">kişi / oda başı ek gelir</a> artırarak toplam kârlılığı büyütür."
+            "text": "Kısa cevap : UpSell, misafiri daha yüksek değerli seçeneğe taşımaktır (oda upgrade, daha iyi manzara, premium paket). Cross-sell ise ek ürün satmaktır (spa, geç çıkış, transfer, restoran paketi). Otellerde bu teklifler doğru kurgulandığında <a href=\"/tr/raporlama\">kişi / oda başı ek gelir</a> artırarak toplam kârlılığı büyütür."
           },
           {
             "type": "media",
@@ -42954,7 +42954,7 @@
           },
           {
             "type": "p",
-            "text": "Bu veriler, hangi teklifin hangi segmentte ve hangi temas noktasında ölçekleneceğini belirleyen <a href=\"/tr/otel-dijital-pazarlama\">ek satış tekliflerine dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Kurgu tarafında sık dönen sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da göz atabilirsiniz."
+            "text": "Bu veriler, hangi teklifin hangi segmentte ve hangi temas noktasında ölçekleneceğini belirleyen <a href=\"/tr/otel\">ek satış tekliflerine dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Kurgu tarafında sık dönen sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da göz atabilirsiniz."
           },
           {
             "type": "cta",
@@ -43160,7 +43160,7 @@
           },
           {
             "type": "p",
-            "text": "RFP hunisi, talebi (RFP) tekil bir kayıt olarak alıp teklif gönderme ve won/lost sonucuna bağlayan ölçüm modelidir. RFP sayısı, teklif oranı, kazanma oranı ve kişi/gece geliri KPI’larıyla hem satış ekibi verimliliğini hem müşteri kalitesini aynı raporda görürsünüz; bu da <a href=\"/tr/veri-analiz-ve-raporlama\">B2B gelir kalitesi</a> analizinin temelidir."
+            "text": "RFP hunisi, talebi (RFP) tekil bir kayıt olarak alıp teklif gönderme ve won/lost sonucuna bağlayan ölçüm modelidir. RFP sayısı, teklif oranı, kazanma oranı ve kişi/gece geliri KPI’larıyla hem satış ekibi verimliliğini hem müşteri kalitesini aynı raporda görürsünüz; bu da <a href=\"/tr/raporlama\">B2B gelir kalitesi</a> analizinin temelidir."
           },
           {
             "type": "h3",
@@ -43506,7 +43506,7 @@
           },
           {
             "type": "p",
-            "text": "RFP hunisi doğru raporlandığında, hangi acente veya kurumsal müşterinin uzun vadede daha kârlı olduğu netleşir; bu da satış ekibinin zamanını ve bütçesini doğru segmentlere ayırmasını sağlar. En büyük kazanım, “çok talep” algısını “kaliteli talep + yüksek win + değer” gerçeğine çevirmektir. Bu bakış, <a href=\"/tr/otel-dijital-pazarlama\">B2B gelir kalitesine dayalı otel dijital pazarlama kararları</a> için de temel oluşturur; tekrar dönen sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
+            "text": "RFP hunisi doğru raporlandığında, hangi acente veya kurumsal müşterinin uzun vadede daha kârlı olduğu netleşir; bu da satış ekibinin zamanını ve bütçesini doğru segmentlere ayırmasını sağlar. En büyük kazanım, “çok talep” algısını “kaliteli talep + yüksek win + değer” gerçeğine çevirmektir. Bu bakış, <a href=\"/tr/otel\">B2B gelir kalitesine dayalı otel dijital pazarlama kararları</a> için de temel oluşturur; tekrar dönen sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
           },
           {
             "type": "h3",
@@ -43657,7 +43657,7 @@
           "Internal Link Target: /tr/raporlama/satis-donusum",
           "Internal Link Target: /tr/raporlama/benchmark-analizi",
           "Internal Link Target: /tr/cagri-merkezi/rezervasyon-destegi",
-          "Internal Link Target: /tr/otel-dijital-pazarlama"
+          "Internal Link Target: /tr/otel"
         ]
       }
     }
@@ -43766,7 +43766,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "CRM, otelde “eski misafir datasını” gelir üreten bir varlığa çevirir: doğru segmente doğru teklifi doğru zamanda gönderir ve tekrar rezervasyonu artırır. Özellikle yüksek sezonda doluluk tavan olsa bile, düşük sezonda doğru CRM kampanyaları doluluğu stabilize edebilir. Bu yüzden CRM performansı, yalnız iletişim metrikleriyle değil; <a href=\"/tr/veri-analiz-ve-raporlama\">email funnel analizi</a> ve satış metrikleriyle yönetilmelidir."
+            "text": "CRM, otelde “eski misafir datasını” gelir üreten bir varlığa çevirir: doğru segmente doğru teklifi doğru zamanda gönderir ve tekrar rezervasyonu artırır. Özellikle yüksek sezonda doluluk tavan olsa bile, düşük sezonda doğru CRM kampanyaları doluluğu stabilize edebilir. Bu yüzden CRM performansı, yalnız iletişim metrikleriyle değil; <a href=\"/tr/raporlama\">email funnel analizi</a> ve satış metrikleriyle yönetilmelidir."
           },
           {
             "type": "h3",
@@ -44108,7 +44108,7 @@
           },
           {
             "type": "p",
-            "text": "Bu görünüm, hangi segmentin hangi teklif ve sezonda yeniden hedefleneceğini belirleyen <a href=\"/tr/otel-dijital-pazarlama\">CRM verisine dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Yapısal sorular ve tanımlar için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
+            "text": "Bu görünüm, hangi segmentin hangi teklif ve sezonda yeniden hedefleneceğini belirleyen <a href=\"/tr/otel\">CRM verisine dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Yapısal sorular ve tanımlar için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
           },
           {
             "type": "cta",
@@ -44217,7 +44217,7 @@
           "Internal Link Target: /tr/raporlama",
           "Internal Link Target: /tr/raporlama/satis-donusum",
           "Internal Link Target: /tr/raporlama/benchmark-analizi",
-          "Internal Link Target: /tr/otel-dijital-pazarlama",
+          "Internal Link Target: /tr/otel",
           "Internal Link Target: /tr/cagri-merkezi/satis-sonrasi-destek"
         ]
       }
@@ -44327,7 +44327,7 @@
           },
           {
             "type": "p",
-            "text": "Önce yüksek sezon, düşük sezon ve shoulder tarih aralıklarını net tanımlayın; sonra her dönemde aynı KPI setini (doluluk, fiyat, dönüşüm, kanal/pazar karması) ölçün ve geçen yıl aynı dönemle kıyaslayın. Son olarak ülke ve kanal kırılımlarıyla <a href=\"/tr/veri-analiz-ve-raporlama\">yaz kış funnel farkı</a>nı okuyup fiyat ve kampanya planını sezona göre güncelleyin."
+            "text": "Önce yüksek sezon, düşük sezon ve shoulder tarih aralıklarını net tanımlayın; sonra her dönemde aynı KPI setini (doluluk, fiyat, dönüşüm, kanal/pazar karması) ölçün ve geçen yıl aynı dönemle kıyaslayın. Son olarak ülke ve kanal kırılımlarıyla <a href=\"/tr/raporlama\">yaz kış funnel farkı</a>nı okuyup fiyat ve kampanya planını sezona göre güncelleyin."
           },
           {
             "type": "h3",
@@ -44672,7 +44672,7 @@
           },
           {
             "type": "p",
-            "text": "Bu okuma biçimi, fiyat, kanal ve kampanya önceliklerini belirleyen <a href=\"/tr/otel-dijital-pazarlama\">sezon bazlı otel dijital pazarlama kararları</a> için güçlü bir temel oluşturur. Tanımlar ve ölçüm yapısı tarafında sık sorulan konular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da göz atabilirsiniz."
+            "text": "Bu okuma biçimi, fiyat, kanal ve kampanya önceliklerini belirleyen <a href=\"/tr/otel\">sezon bazlı otel dijital pazarlama kararları</a> için güçlü bir temel oluşturur. Tanımlar ve ölçüm yapısı tarafında sık sorulan konular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da göz atabilirsiniz."
           },
           {
             "type": "cta",
@@ -44926,7 +44926,7 @@
           },
           {
             "type": "p",
-            "text": "Mobil ölçümde kritik hata, sadece “mobile conversion rate”e bakıp adımı görmemektir. Çünkü sorun bazen arama sonuç ekranında, bazen oda seçimi kartlarında, bazen form/ödeme adımında çıkar. Doğru rapor, her adımı ayrı KPI’ya böler; bu da genel <a href=\"/tr/veri-analiz-ve-raporlama\">cihaz bazlı optimizasyon</a> yaklaşımını ve <a href=\"/tr/raporlama/blog/ga4-event-tasarlama-otel-satis-hunisi\">mobil booking engine ölçümleme</a> ihtiyacını görünür kılar."
+            "text": "Mobil ölçümde kritik hata, sadece “mobile conversion rate”e bakıp adımı görmemektir. Çünkü sorun bazen arama sonuç ekranında, bazen oda seçimi kartlarında, bazen form/ödeme adımında çıkar. Doğru rapor, her adımı ayrı KPI’ya böler; bu da genel <a href=\"/tr/raporlama\">cihaz bazlı optimizasyon</a> yaklaşımını ve <a href=\"/tr/raporlama/blog/ga4-event-tasarlama-otel-satis-hunisi\">mobil booking engine ölçümleme</a> ihtiyacını görünür kılar."
           },
           {
             "type": "h3",
@@ -45138,7 +45138,7 @@
           },
           {
             "type": "p",
-            "text": "İyi optimize edilmiş mobil funnel’da, mobil dönüşüm oranını küçük iyileştirmelerle bile 0,5–1 puan artırmak; toplam rezervasyon ve gelir üzerinde anlamlı etki yaratabilir. Değer, bu artışı “hangi adım fix’i” ile aldığınızı bilmekte yatar; bu da <a href=\"/tr/otel-dijital-pazarlama\">mobil dönüşüme dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Ölçüm yapısı ve yorumlama tarafındaki yaygın sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
+            "text": "İyi optimize edilmiş mobil funnel’da, mobil dönüşüm oranını küçük iyileştirmelerle bile 0,5–1 puan artırmak; toplam rezervasyon ve gelir üzerinde anlamlı etki yaratabilir. Değer, bu artışı “hangi adım fix’i” ile aldığınızı bilmekte yatar; bu da <a href=\"/tr/otel\">mobil dönüşüme dayalı otel dijital pazarlama kararları</a> için güçlü bir temel sağlar. Ölçüm yapısı ve yorumlama tarafındaki yaygın sorular için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfasına da bakabilirsiniz."
           },
           {
             "type": "h3",
@@ -45464,7 +45464,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Metasearch, arama sonucu ile rezervasyon arasındaki “fiyat kıyas” katmanıdır. Kullanıcı ya otelin web motoruna gider (direct) ya da OTA sayfasına kayar; bazen önce OTA’da görür sonra web’de rezervasyonu tamamlar. Bu yüzden metasearch’i tek kanallı değil, <a href=\"/tr/veri-analiz-ve-raporlama\">yüksek niyetli trafik</a> etkisini görünür kılan ve <a href=\"/tr/raporlama/blog/google-ads-meta-ads-ve-ota-satislarini-tek-funnelda-birlestirmek\">Hotel Ads, reklam ve OTA trafiğini tek funnel’da okuyan</a> çok kanallı bir etki alanı olarak ele almak gerekir."
+            "text": "Metasearch, arama sonucu ile rezervasyon arasındaki “fiyat kıyas” katmanıdır. Kullanıcı ya otelin web motoruna gider (direct) ya da OTA sayfasına kayar; bazen önce OTA’da görür sonra web’de rezervasyonu tamamlar. Bu yüzden metasearch’i tek kanallı değil, <a href=\"/tr/raporlama\">yüksek niyetli trafik</a> etkisini görünür kılan ve <a href=\"/tr/raporlama/blog/google-ads-meta-ads-ve-ota-satislarini-tek-funnelda-birlestirmek\">Hotel Ads, reklam ve OTA trafiğini tek funnel’da okuyan</a> çok kanallı bir etki alanı olarak ele almak gerekir."
           },
           {
             "type": "h3",
@@ -45909,7 +45909,7 @@
           "Internal Link Target: /tr/raporlama/benchmark-analizi",
           "Internal Link Target: /tr/raporlama/satis-donusum",
           "Internal Link Target: /tr/raporlama",
-          "Internal Link Target: /tr/otel-dijital-pazarlama"
+          "Internal Link Target: /tr/otel"
         ]
       }
     }
@@ -46043,7 +46043,7 @@
           },
           {
             "type": "p",
-            "text": "Bu sıra, “kolay görünen” metriklerden (impression/click) “iş sonucu”na (booking) doğru iner ve veri tarafında pratik bir <a href=\"/tr/veri-analiz-ve-raporlama\">funnel teşhis rehberi</a> gibi çalışır. Böylece hangi noktada problem olduğunu tek tek ayırırsınız."
+            "text": "Bu sıra, “kolay görünen” metriklerden (impression/click) “iş sonucu”na (booking) doğru iner ve veri tarafında pratik bir <a href=\"/tr/raporlama\">funnel teşhis rehberi</a> gibi çalışır. Böylece hangi noktada problem olduğunu tek tek ayırırsınız."
           },
           {
             "type": "h3",
@@ -46666,7 +46666,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "“Rapor bakıyoruz ama aksiyon çıkmıyor” şikâyetinin nedeni genelde metrik eksikliği değil, ritim eksikliğidir. Rapor yönetmek demek; raporu “geçmişi anlatan bir sunum”dan çıkarıp “geleceği şekillendiren bir backlog”a dönüştürmektir. Bu yaklaşım, veri tarafında gerçek bir <a href=\"/tr/veri-analiz-ve-raporlama\">sürekli optimizasyon döngüsü</a> kurmak anlamına gelir."
+            "text": "“Rapor bakıyoruz ama aksiyon çıkmıyor” şikâyetinin nedeni genelde metrik eksikliği değil, ritim eksikliğidir. Rapor yönetmek demek; raporu “geçmişi anlatan bir sunum”dan çıkarıp “geleceği şekillendiren bir backlog”a dönüştürmektir. Bu yaklaşım, veri tarafında gerçek bir <a href=\"/tr/raporlama\">sürekli optimizasyon döngüsü</a> kurmak anlamına gelir."
           },
           {
             "type": "h3",
@@ -47005,7 +47005,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu bölüm “uygulama takvimi”dir. Aylık ritim, 30 gün içinde planla–uygula–ölç adımlarını tamamlamalıdır. Döngünün sonunda bulguların <a href=\"/tr/otel-dijital-pazarlama\">rapora dayalı otel dijital pazarlama kararları</a> üretmesi ve ekiplerin <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> çerçevesinde aynı dili konuşması beklenir."
+            "text": "Bu bölüm “uygulama takvimi”dir. Aylık ritim, 30 gün içinde planla–uygula–ölç adımlarını tamamlamalıdır. Döngünün sonunda bulguların <a href=\"/tr/otel\">rapora dayalı otel dijital pazarlama kararları</a> üretmesi ve ekiplerin <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> çerçevesinde aynı dili konuşması beklenir."
           },
           {
             "type": "h3",
@@ -47292,7 +47292,7 @@
           },
           {
             "type": "p",
-            "text": "AI burada “sihirli buton” değil; doğru veri modeli ve doğru KPI sözlüğü üzerinde çalışan bir karar destek katmanıdır. Oteller için fark yaratan nokta, veriyi tekilleştirmek ve kartları “otel dili” ile üretmektir; bu da <a href=\"/tr/veri-analiz-ve-raporlama\">2026 satış analitiği</a> içinde rezervasyon, ADR/RevPAR, komisyon, iptal, call center kapanışı ve direct booking payı gibi sinyalleri aynı bağlamda okumayı gerektirir."
+            "text": "AI burada “sihirli buton” değil; doğru veri modeli ve doğru KPI sözlüğü üzerinde çalışan bir karar destek katmanıdır. Oteller için fark yaratan nokta, veriyi tekilleştirmek ve kartları “otel dili” ile üretmektir; bu da <a href=\"/tr/raporlama\">2026 satış analitiği</a> içinde rezervasyon, ADR/RevPAR, komisyon, iptal, call center kapanışı ve direct booking payı gibi sinyalleri aynı bağlamda okumayı gerektirir."
           },
           {
             "type": "h3",
@@ -47584,7 +47584,7 @@
           },
           {
             "type": "p",
-            "text": "AI ile çalışan yapılarda, manuel analiz süresi düşüp aynı ekip kapasitesiyle daha fazla test/aksiyon denenebileceği; örneğin %10–20 daha fazla deney yürütmenin mümkün olabileceği teorik olarak anlatılabilir. Buradaki kritik kazanım, “daha çok rapor” değil “daha çok doğru aksiyon”dur; bu kazanımın gerçek değeri de ancak <a href=\"/tr/otel-dijital-pazarlama\">AI içgörülerine dayalı otel dijital pazarlama kararları</a> üretildiğinde görülür."
+            "text": "AI ile çalışan yapılarda, manuel analiz süresi düşüp aynı ekip kapasitesiyle daha fazla test/aksiyon denenebileceği; örneğin %10–20 daha fazla deney yürütmenin mümkün olabileceği teorik olarak anlatılabilir. Buradaki kritik kazanım, “daha çok rapor” değil “daha çok doğru aksiyon”dur; bu kazanımın gerçek değeri de ancak <a href=\"/tr/otel\">AI içgörülerine dayalı otel dijital pazarlama kararları</a> üretildiğinde görülür."
           },
           {
             "type": "h3",
@@ -47843,7 +47843,7 @@
           "Internal Link Target: /tr/raporlama/satis-donusum",
           "Internal Link Target: /tr/raporlama/looker-studio",
           "Internal Link Target: /tr/raporlama/benchmark-analizi",
-          "Internal Link Target: /tr/otel-dijital-pazarlama",
+          "Internal Link Target: /tr/otel",
           "Internal Link Target: /tr/raporlama"
         ]
       }
@@ -47969,7 +47969,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çerçeve, “çerez yoksa ölçüm bitti” yaklaşımını bitirir. Ölçüm artık tek bir veri kaynağına dayanmaz; birden fazla sinyalin birlikte okunmasına dayanır ve bunu veri tarafında gerçek bir <a href=\"/tr/veri-analiz-ve-raporlama\">privacy-first reporting</a> mimarisi olarak kurmak gerekir."
+            "text": "Bu çerçeve, “çerez yoksa ölçüm bitti” yaklaşımını bitirir. Ölçüm artık tek bir veri kaynağına dayanmaz; birden fazla sinyalin birlikte okunmasına dayanır ve bunu veri tarafında gerçek bir <a href=\"/tr/raporlama\">privacy-first reporting</a> mimarisi olarak kurmak gerekir."
           },
           {
             "type": "h3",
@@ -48598,7 +48598,7 @@
           },
           {
             "type": "p",
-            "text": "Bu yaklaşımın özü şudur: dynamic pricing motoru tek başına fiyat üretmez; dönüşüm sinyalleriyle beslendiğinde akıllanır. Ve rapor, revenue kararının “gözünü” açar; fiyat, dönüşüm ve gelir akışını <a href=\"/tr/veri-analiz-ve-raporlama\">fiyat ve dönüşüm verisini birlikte analiz etmek</a> mantığıyla okumak gerekir."
+            "text": "Bu yaklaşımın özü şudur: dynamic pricing motoru tek başına fiyat üretmez; dönüşüm sinyalleriyle beslendiğinde akıllanır. Ve rapor, revenue kararının “gözünü” açar; fiyat, dönüşüm ve gelir akışını <a href=\"/tr/raporlama\">fiyat ve dönüşüm verisini birlikte analiz etmek</a> mantığıyla okumak gerekir."
           },
           {
             "type": "h3",
@@ -48844,7 +48844,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "2026’da “her gün küçük testler”, her gün fiyatı rastgele oynatmak değildir. Bu bir ritimdir: küçük değişiklik → ölçüm → karar. Otelde bu yaklaşım özellikle shoulder ve düşük sezonda daha güvenlidir; yüksek sezonda ise “daha az ama daha kontrollü” test yapılır. Bu ritimden çıkan bulguların <a href=\"/tr/otel-dijital-pazarlama\">fiyat ve dönüşüm verisine dayalı otel dijital pazarlama kararları</a> üretmesi gerekir; uygulama çerçevesini netleştirmek için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfası da yardımcı olur."
+            "text": "2026’da “her gün küçük testler”, her gün fiyatı rastgele oynatmak değildir. Bu bir ritimdir: küçük değişiklik → ölçüm → karar. Otelde bu yaklaşım özellikle shoulder ve düşük sezonda daha güvenlidir; yüksek sezonda ise “daha az ama daha kontrollü” test yapılır. Bu ritimden çıkan bulguların <a href=\"/tr/otel\">fiyat ve dönüşüm verisine dayalı otel dijital pazarlama kararları</a> üretmesi gerekir; uygulama çerçevesini netleştirmek için <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> sayfası da yardımcı olur."
           },
           {
             "type": "h3",
@@ -49045,7 +49045,7 @@
           "Internal Link Target: /tr/pms-ota/online-satis",
           "Internal Link Target: /tr/raporlama/benchmark-analizi",
           "Internal Link Target: /tr/raporlama/satis-donusum",
-          "Internal Link Target: /tr/otel-dijital-pazarlama",
+          "Internal Link Target: /tr/otel",
           "Internal Link Target: /tr/raporlama"
         ]
       }
@@ -49171,7 +49171,7 @@
           },
           {
             "type": "p",
-            "text": "Bu çerçeve, “mesaj var mı?” değil “mesajdan satış çıkarıyor muyuz?” sorusuna cevap verir ve bunu bir <a href=\"/tr/veri-analiz-ve-raporlama\">yeni nesil rezervasyon kanalı</a> olarak veri analiz mimarisi içinde konumlandırır."
+            "text": "Bu çerçeve, “mesaj var mı?” değil “mesajdan satış çıkarıyor muyuz?” sorusuna cevap verir ve bunu bir <a href=\"/tr/raporlama\">yeni nesil rezervasyon kanalı</a> olarak veri analiz mimarisi içinde konumlandırır."
           },
           {
             "type": "callout",
@@ -49399,7 +49399,7 @@
           },
           {
             "type": "p",
-            "text": "Voice & chat funnel kuran otellerde, yüksek niyetli talepleri telefona gerek kalmadan hızla kapatmanın ek satış potansiyeli olabilir; bazı senaryolarda dönüşüm ve kişi başı gelir web’e göre daha yüksek görülebilir. Asıl değer, bunu KPI’larla kanıtlayıp ölçekleyebilmekte yatar. Özellikle <a href=\"/tr/raporlama/blog/2026-ai-destekli-satis-ve-donusum-optimizasyonu\">AI destekli konuşma içgörüleri</a> ile doğru aksiyonları üretmek, ardından <a href=\"/tr/otel-dijital-pazarlama\">conversational commerce verisine dayalı otel dijital pazarlama kararları</a> almak ve süreçte <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> çerçevesini referans almak gerekir."
+            "text": "Voice & chat funnel kuran otellerde, yüksek niyetli talepleri telefona gerek kalmadan hızla kapatmanın ek satış potansiyeli olabilir; bazı senaryolarda dönüşüm ve kişi başı gelir web’e göre daha yüksek görülebilir. Asıl değer, bunu KPI’larla kanıtlayıp ölçekleyebilmekte yatar. Özellikle <a href=\"/tr/raporlama/blog/2026-ai-destekli-satis-ve-donusum-optimizasyonu\">AI destekli konuşma içgörüleri</a> ile doğru aksiyonları üretmek, ardından <a href=\"/tr/otel\">conversational commerce verisine dayalı otel dijital pazarlama kararları</a> almak ve süreçte <a href=\"/tr/raporlama/satis-donusumu-sss\">Satış ve Dönüşüm Raporlama hakkında sık sorulan sorular</a> çerçevesini referans almak gerekir."
           },
           {
             "type": "media",
@@ -49738,7 +49738,7 @@
           },
           {
             "type": "p",
-            "text": "Bu entegrasyonun amacı “ESG güzel görünsün” değil; <a href=\"/tr/veri-analiz-ve-raporlama\">B2B talepte ESG etkisi</a> dahil hangi pazar ve segmentte ESG’nin satışa yansıdığını bulmaktır."
+            "text": "Bu entegrasyonun amacı “ESG güzel görünsün” değil; <a href=\"/tr/raporlama\">B2B talepte ESG etkisi</a> dahil hangi pazar ve segmentte ESG’nin satışa yansıdığını bulmaktır."
           },
           {
             "type": "callout",
@@ -49907,7 +49907,7 @@
           },
           {
             "type": "p",
-            "text": "Sürdürülebilirlik iletişimini satış raporlarıyla birleştiren otellerde, belirli pazarlarda kampanya tıklama ve rezervasyon oranlarında pozitif fark yaratılabileceği senaryo KPI hikâyeleriyle açıklanabilir. Kritik olan, etkiyi “genel” değil segment bazında ölçmek ve bunu <a href=\"/tr/otel-dijital-pazarlama\">green campaign performance</a> olarak kontrollü biçimde okumaktır."
+            "text": "Sürdürülebilirlik iletişimini satış raporlarıyla birleştiren otellerde, belirli pazarlarda kampanya tıklama ve rezervasyon oranlarında pozitif fark yaratılabileceği senaryo KPI hikâyeleriyle açıklanabilir. Kritik olan, etkiyi “genel” değil segment bazında ölçmek ve bunu <a href=\"/tr/otel\">green campaign performance</a> olarak kontrollü biçimde okumaktır."
           },
           {
             "type": "callout",
@@ -50329,7 +50329,7 @@
           },
           {
             "type": "p",
-            "text": "Yani log, sadece teknik bir çıktı değil; denetimde ve olay incelemede <a href=\"/tr/veri-analiz-ve-raporlama\">kullanıcı erişim takibi</a> için “kanıt seti”nin omurgasıdır."
+            "text": "Yani log, sadece teknik bir çıktı değil; denetimde ve olay incelemede <a href=\"/tr/raporlama\">kullanıcı erişim takibi</a> için “kanıt seti”nin omurgasıdır."
           },
           {
             "type": "h3",
@@ -50444,7 +50444,7 @@
           },
           {
             "type": "p",
-            "text": "Çok kanallı yapılarda <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA kullanıcı hareketleri</a> ayrı bir izleme katmanı olarak düşünülmelidir."
+            "text": "Çok kanallı yapılarda <a href=\"/tr/pms-ota\">PMS ve OTA kullanıcı hareketleri</a> ayrı bir izleme katmanı olarak düşünülmelidir."
           },
           {
             "type": "h3",
@@ -50942,7 +50942,7 @@
           },
           {
             "type": "p",
-            "text": "Veri saklama süresi, her kişisel veri türünün “işleme amacı” tamamlandıktan sonra ne kadar süre tutulacağını tanımlayan politikadır. KVKK açısından amaç, “daha çok veri daha iyi” değil; gerektiği kadar sakla, sonra sil/anonimleştir yaklaşımıdır. Otellerde bu belirleme, tek bir departmanın kararı olamaz: hukuk + IT + operasyon birlikte çalışmalıdır. Bu yaklaşım, genel <a href=\"/tr/veri-analiz-ve-raporlama\">veri analiz ve raporlama</a> mimarisinde yalnızca uyum dosyası değil; raporlama, operasyon ve teknik kontrol katmanı olarak ele alınmalıdır."
+            "text": "Veri saklama süresi, her kişisel veri türünün “işleme amacı” tamamlandıktan sonra ne kadar süre tutulacağını tanımlayan politikadır. KVKK açısından amaç, “daha çok veri daha iyi” değil; gerektiği kadar sakla, sonra sil/anonimleştir yaklaşımıdır. Otellerde bu belirleme, tek bir departmanın kararı olamaz: hukuk + IT + operasyon birlikte çalışmalıdır. Bu yaklaşım, genel <a href=\"/tr/raporlama\">veri analiz ve raporlama</a> mimarisinde yalnızca uyum dosyası değil; raporlama, operasyon ve teknik kontrol katmanı olarak ele alınmalıdır."
           },
           {
             "type": "p",
@@ -51010,7 +51010,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu bölümde “hukuki süre rakamı” tartışmasına girmeden, otelin uygulayabileceği bir matris kurgusu veriyoruz. Kritik nokta: süreler hukuk birimiyle netleşir; biz burada modelin nasıl kurulacağını anlatırız. Özellikle <a href=\"/tr/pms-ota-yonetimi\">PMS ve OTA veri temizliği</a> gibi çok sistemli akışlarda tek tabloyla ilerlemek şarttır."
+            "text": "Bu bölümde “hukuki süre rakamı” tartışmasına girmeden, otelin uygulayabileceği bir matris kurgusu veriyoruz. Kritik nokta: süreler hukuk birimiyle netleşir; biz burada modelin nasıl kurulacağını anlatırız. Özellikle <a href=\"/tr/pms-ota\">PMS ve OTA veri temizliği</a> gibi çok sistemli akışlarda tek tabloyla ilerlemek şarttır."
           },
           {
             "type": "h3",
@@ -51512,7 +51512,7 @@
           },
           {
             "type": "p",
-            "text": "RBAC (Role-Based Access Control), kullanıcıların sisteme erişimini “kişiye göre” değil, role göre yönetir. Yani bir kullanıcıya tek tek izin vermek yerine, rol tanımlarsınız (Reception, Reservation, Accounting, IT gibi) ve bu rolün hangi sistemlerde hangi işlemleri yapabileceğini belirlersiniz. Sonra kullanıcıları bu rollere atarsınız. Bu yapı, genel <a href=\"/tr/veri-analiz-ve-raporlama\">departman bazlı erişim kontrolü</a> yaklaşımının raporlanabilir hale gelmesini sağlar."
+            "text": "RBAC (Role-Based Access Control), kullanıcıların sisteme erişimini “kişiye göre” değil, role göre yönetir. Yani bir kullanıcıya tek tek izin vermek yerine, rol tanımlarsınız (Reception, Reservation, Accounting, IT gibi) ve bu rolün hangi sistemlerde hangi işlemleri yapabileceğini belirlersiniz. Sonra kullanıcıları bu rollere atarsınız. Bu yapı, genel <a href=\"/tr/raporlama\">departman bazlı erişim kontrolü</a> yaklaşımının raporlanabilir hale gelmesini sağlar."
           },
           {
             "type": "p",
@@ -52189,7 +52189,7 @@
           },
           {
             "type": "p",
-            "text": "Vendor risk analizi, otelin misafir verisini işleyen üçüncü tarafların (vendor) risk seviyesini ölçmek ve yönetmektir. Bu analiz, “kötü vendor var mı?” gibi sezgisel sorudan; “hangi kriterde risk yüksek ve hangi aksiyonla düşer?” sorusuna geçiş sağlar. KVKK bağlamında kritik ayrım şudur: Otel çoğu senaryoda veri sorumlusu, vendor ise veri işleyen rolündedir; bu rol ayrımı risk yönetiminin çerçevesini belirler. Bu yapı, genel <a href=\"/tr/veri-analiz-ve-raporlama\">vendor değerlendirme</a> mantığının raporlanabilir hale gelmesidir."
+            "text": "Vendor risk analizi, otelin misafir verisini işleyen üçüncü tarafların (vendor) risk seviyesini ölçmek ve yönetmektir. Bu analiz, “kötü vendor var mı?” gibi sezgisel sorudan; “hangi kriterde risk yüksek ve hangi aksiyonla düşer?” sorusuna geçiş sağlar. KVKK bağlamında kritik ayrım şudur: Otel çoğu senaryoda veri sorumlusu, vendor ise veri işleyen rolündedir; bu rol ayrımı risk yönetiminin çerçevesini belirler. Bu yapı, genel <a href=\"/tr/raporlama\">vendor değerlendirme</a> mantığının raporlanabilir hale gelmesidir."
           },
           {
             "type": "p",
@@ -52413,7 +52413,7 @@
           },
           {
             "type": "p",
-            "text": "Çağrı merkezi iş ortağı yoğun dönemde CRM üzerinden misafir verisine erişiyor; eğer erişim logları vendor tarafında görünür değilse, olay incelemesi uzar. Bu nedenle “loglama/izlenebilirlik” kriteri yüksek ağırlıkla puanlanır. Bu tip durumda <a href=\"/tr/cagri-merkezi-hizmetleri\">çağrı merkezi iş ortağı güvenliği</a> ayrıca değerlendirilmelidir."
+            "text": "Çağrı merkezi iş ortağı yoğun dönemde CRM üzerinden misafir verisine erişiyor; eğer erişim logları vendor tarafında görünür değilse, olay incelemesi uzar. Bu nedenle “loglama/izlenebilirlik” kriteri yüksek ağırlıkla puanlanır. Bu tip durumda <a href=\"/tr/cagri-merkezi\">çağrı merkezi iş ortağı güvenliği</a> ayrıca değerlendirilmelidir."
           },
           {
             "type": "h3",
@@ -52446,7 +52446,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Bu tablo, yönetim için en hızlı “nereden başlamalıyız?” cevabını verir. Özellikle <a href=\"/tr/pms-ota-yonetimi\">OTA ve PMS tedarikçi ilişkileri</a> gibi çoklu sağlayıcı yapılarında önceliklendirme kritik hale gelir."
+            "text": "Bu tablo, yönetim için en hızlı “nereden başlamalıyız?” cevabını verir. Özellikle <a href=\"/tr/pms-ota\">OTA ve PMS tedarikçi ilişkileri</a> gibi çoklu sağlayıcı yapılarında önceliklendirme kritik hale gelir."
           },
           {
             "type": "table",
@@ -52787,7 +52787,7 @@
           },
           {
             "type": "p",
-            "text": "Yedekleme (backup), sistemlerin geri yüklenebilir kopyasını üretmektir; arşiv (archive) ise verinin daha uzun süreli, daha az erişilen biçimde saklanmasıdır. KVKK açısından kritik nokta, “veri güvenliği” ve “kanıt” boyutudur: veri kaybı veya ihlal şüphesi durumunda, hangi verinin kaybolduğunu/geri geldiğini gösterebilmek ve süreçleri kayıt altına almak gerekir. Bu yaklaşım, genel <a href=\"/tr/veri-analiz-ve-raporlama\">felaket kurtarma kaydı</a> ve teknik raporlama disiplininin parçasıdır."
+            "text": "Yedekleme (backup), sistemlerin geri yüklenebilir kopyasını üretmektir; arşiv (archive) ise verinin daha uzun süreli, daha az erişilen biçimde saklanmasıdır. KVKK açısından kritik nokta, “veri güvenliği” ve “kanıt” boyutudur: veri kaybı veya ihlal şüphesi durumunda, hangi verinin kaybolduğunu/geri geldiğini gösterebilmek ve süreçleri kayıt altına almak gerekir. Bu yaklaşım, genel <a href=\"/tr/raporlama\">felaket kurtarma kaydı</a> ve teknik raporlama disiplininin parçasıdır."
           },
           {
             "type": "p",
@@ -53378,7 +53378,7 @@
           },
           {
             "type": "p",
-            "text": "Data minimization, pazarlama için sadece gerekli kişisel veriyi işlemek demektir. Bunun iki pratik sonucu vardır: bu sayede segmentasyon ve kampanya analizi, daha geniş <a href=\"/tr/veri-analiz-ve-raporlama\">veri analiz ve raporlama</a> mimarisinde daha kontrollü hale gelir."
+            "text": "Data minimization, pazarlama için sadece gerekli kişisel veriyi işlemek demektir. Bunun iki pratik sonucu vardır: bu sayede segmentasyon ve kampanya analizi, daha geniş <a href=\"/tr/raporlama\">veri analiz ve raporlama</a> mimarisinde daha kontrollü hale gelir."
           },
           {
             "type": "list",
@@ -53758,7 +53758,7 @@
           },
           {
             "type": "p",
-            "text": "Bu modeli saha aksiyonuna çevirmek için <a href=\"/tr/otel-dijital-pazarlama\">KVKK uyumlu pazarlama kararları</a> düzeyinde kampanya, segment ve kanal seçimlerini yeniden düşünmek gerekir. Sürece dair genel sorular için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
+            "text": "Bu modeli saha aksiyonuna çevirmek için <a href=\"/tr/otel\">KVKK uyumlu pazarlama kararları</a> düzeyinde kampanya, segment ve kanal seçimlerini yeniden düşünmek gerekir. Sürece dair genel sorular için <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
           },
           {
             "type": "media",
@@ -53972,7 +53972,7 @@
           },
           {
             "type": "p",
-            "text": "Bulut lokasyonu kritik çünkü veri “nerede” sorusu, hem risk yönetimini hem de denetimde kanıt setini etkiler. Otel verisi; PMS kayıtları, rezervasyon akışı, CRM segmentleri ve bazen e-posta iletişimlerini içerir. Bu veriler birden fazla ülke/yargı alanında işleniyorsa, raporlamada belirsizlik büyür. Ayrıca lokasyon, felaket senaryolarında geri dönüş planıyla da bağlantılıdır: yedekler başka lokasyondaysa, restore süreci ve süreleri etkilenir. Bu çerçeve, genel <a href=\"/tr/veri-analiz-ve-raporlama\">cloud veri güvenliği</a> ve teknik raporlama mimarisinin parçasıdır."
+            "text": "Bulut lokasyonu kritik çünkü veri “nerede” sorusu, hem risk yönetimini hem de denetimde kanıt setini etkiler. Otel verisi; PMS kayıtları, rezervasyon akışı, CRM segmentleri ve bazen e-posta iletişimlerini içerir. Bu veriler birden fazla ülke/yargı alanında işleniyorsa, raporlamada belirsizlik büyür. Ayrıca lokasyon, felaket senaryolarında geri dönüş planıyla da bağlantılıdır: yedekler başka lokasyondaysa, restore süreci ve süreleri etkilenir. Bu çerçeve, genel <a href=\"/tr/raporlama\">cloud veri güvenliği</a> ve teknik raporlama mimarisinin parçasıdır."
           },
           {
             "type": "p",
@@ -54594,7 +54594,7 @@
           },
           {
             "type": "p",
-            "text": "Dashboard’larda maskeleme, “kötü niyetli erişim” kadar “gündelik operasyon kazası”na karşı koruma sağlar. Otellerde raporlara çok sayıda kişi bakar; aynı rapor linki farklı departmanlarda açılır; sezon yoğunluğunda ekranlar açık kalabilir. Bu ortamda kişi bazlı veriyi maskelemek, olası sızıntı etkisini düşürür ve denetimde “least privilege” yaklaşımının raporlama katmanında da uygulandığını gösterir. Bu çerçeve, daha geniş <a href=\"/tr/veri-analiz-ve-raporlama\">anonim KPI kullanımı</a> ve veri analiz mimarisinin parçasıdır."
+            "text": "Dashboard’larda maskeleme, “kötü niyetli erişim” kadar “gündelik operasyon kazası”na karşı koruma sağlar. Otellerde raporlara çok sayıda kişi bakar; aynı rapor linki farklı departmanlarda açılır; sezon yoğunluğunda ekranlar açık kalabilir. Bu ortamda kişi bazlı veriyi maskelemek, olası sızıntı etkisini düşürür ve denetimde “least privilege” yaklaşımının raporlama katmanında da uygulandığını gösterir. Bu çerçeve, daha geniş <a href=\"/tr/raporlama\">anonim KPI kullanımı</a> ve veri analiz mimarisinin parçasıdır."
           },
           {
             "type": "p",
@@ -55152,7 +55152,7 @@
           },
           {
             "type": "p",
-            "text": "Kültür KPI’ları, “eğitim verdik” demek için değil; eğitimlerin davranışa dönüşüp dönüşmediğini görmek içindir. Bu yapı, otellerde <a href=\"/tr/veri-analiz-ve-raporlama\">veri koruma kültürü</a> takibini katılım, öğrenme, davranış ve olay sinyali olarak 4 kümeye ayırmayı kolaylaştırır."
+            "text": "Kültür KPI’ları, “eğitim verdik” demek için değil; eğitimlerin davranışa dönüşüp dönüşmediğini görmek içindir. Bu yapı, otellerde <a href=\"/tr/raporlama\">veri koruma kültürü</a> takibini katılım, öğrenme, davranış ve olay sinyali olarak 4 kümeye ayırmayı kolaylaştırır."
           },
           {
             "type": "h3",
@@ -55472,7 +55472,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Eğitim bir defalık olursa, özellikle turizm otellerinde sirkülasyon yüzünden kültür hızla zayıflar. Bu nedenle küçük ama düzenli testler, özellikle <a href=\"/tr/cagri-merkezi-hizmetleri\">misafir iletişiminde veri koruma kültürü</a> ve <a href=\"/tr/yazilim/sunucu-guvenlik\">teknik güvenlik farkındalığı</a> için daha etkilidir."
+            "text": "Eğitim bir defalık olursa, özellikle turizm otellerinde sirkülasyon yüzünden kültür hızla zayıflar. Bu nedenle küçük ama düzenli testler, özellikle <a href=\"/tr/cagri-merkezi\">misafir iletişiminde veri koruma kültürü</a> ve <a href=\"/tr/yazilim/sunucu-guvenlik\">teknik güvenlik farkındalığı</a> için daha etkilidir."
           },
           {
             "type": "h3",
@@ -55766,7 +55766,7 @@
           {"type":"media","slot":"h1-context-02"},
           {
             "type": "p",
-            "text": "Executive KPI seçiminin kuralı: az ama karar verdiren. Yönetim; “hangi departman hangi log alanını tutuyor?” seviyesinde değil, “risk kapanıyor mu?” seviyesinde karar verir. Bu nedenle, üst yönetim için <a href=\"/tr/veri-analiz-ve-raporlama\">büyük resmi görmek</a> adına KPI’lar 6 başlıkta toplanabilir (4–6 kart hedefiyle)."
+            "text": "Executive KPI seçiminin kuralı: az ama karar verdiren. Yönetim; “hangi departman hangi log alanını tutuyor?” seviyesinde değil, “risk kapanıyor mu?” seviyesinde karar verir. Bu nedenle, üst yönetim için <a href=\"/tr/raporlama\">büyük resmi görmek</a> adına KPI’lar 6 başlıkta toplanabilir (4–6 kart hedefiyle)."
           },
           {
             "type": "h3",
@@ -56387,7 +56387,7 @@
           {"type":"media","slot":"h1-context-02"},
           {
             "type": "p",
-            "text": "KVKK uyumlu CCTV çerçevesi, “kamera çalışıyor mu?”dan çok daha fazlasıdır. En iyi pratik yaklaşım; <a href=\"/tr/veri-analiz-ve-raporlama\">güvenlik kamerası envanteri</a>, politika, log ve raporu aynı veri güvenliği yapısı içinde düşünmektir:"
+            "text": "KVKK uyumlu CCTV çerçevesi, “kamera çalışıyor mu?”dan çok daha fazlasıdır. En iyi pratik yaklaşım; <a href=\"/tr/raporlama\">güvenlik kamerası envanteri</a>, politika, log ve raporu aynı veri güvenliği yapısı içinde düşünmektir:"
           },
           {
             "type": "list",
@@ -56792,7 +56792,7 @@
           },
           {
             "type": "p",
-            "text": "Teknik tarafta <a href=\"/tr/yazilim/sunucu-guvenlik\">görüntü kayıtlarının sunucu güvenliği</a> yaklaşımı, erişim ve depolama katmanını güçlendirir. Bu çerçeveyi misafir tarafında daha şeffaf bir dile taşımak için <a href=\"/tr/otel-dijital-pazarlama\">misafir güveni ve şeffaflık iletişimi</a> değerlendirilebilir; genel sorular için de <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
+            "text": "Teknik tarafta <a href=\"/tr/yazilim/sunucu-guvenlik\">görüntü kayıtlarının sunucu güvenliği</a> yaklaşımı, erişim ve depolama katmanını güçlendirir. Bu çerçeveyi misafir tarafında daha şeffaf bir dile taşımak için <a href=\"/tr/otel\">misafir güveni ve şeffaflık iletişimi</a> değerlendirilebilir; genel sorular için de <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçebilirsiniz."
           },
           {
             "type": "media",
@@ -57007,7 +57007,7 @@
           {"type":"media","slot":"h1-context-02"},
           {
             "type": "p",
-            "text": "KVKK uyumlu çerçeve, üç soruyu net cevaplar. Özellikle <a href=\"/tr/veri-analiz-ve-raporlama\">rezervasyon çağrısı saklama</a>, ekran kaydı, erişim logu ve performans raporlarının aynı analiz mimarisi içinde ele alınması gerekir:"
+            "text": "KVKK uyumlu çerçeve, üç soruyu net cevaplar. Özellikle <a href=\"/tr/raporlama\">rezervasyon çağrısı saklama</a>, ekran kaydı, erişim logu ve performans raporlarının aynı analiz mimarisi içinde ele alınması gerekir:"
           },
           {
             "type": "list",
@@ -57381,7 +57381,7 @@
           },
           {
             "type": "p",
-            "text": "Operasyon tarafında <a href=\"/tr/cagri-merkezi-hizmetleri\">rezervasyon çağrısı saklama</a> ve çok kanallı misafir iletişimi birlikte ele alınabilir. Kayıtların eğitim ve kalite tarafında kullanımı için <a href=\"/tr/cagri-merkezi/performans-analizi\">kalite analizi için maskeli kayıt kullanımı</a> yaklaşımı benimsenebilir; politika, saklama ve teknik dokümantasyon için ise <a href=\"/tr/yazilim/kvkk-uyum-hizmeti\">çağrı merkezi kayıt saklama politikası</a> çerçevesi kurulup detay sorular <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına taşınabilir."
+            "text": "Operasyon tarafında <a href=\"/tr/cagri-merkezi\">rezervasyon çağrısı saklama</a> ve çok kanallı misafir iletişimi birlikte ele alınabilir. Kayıtların eğitim ve kalite tarafında kullanımı için <a href=\"/tr/cagri-merkezi/performans-analizi\">kalite analizi için maskeli kayıt kullanımı</a> yaklaşımı benimsenebilir; politika, saklama ve teknik dokümantasyon için ise <a href=\"/tr/yazilim/kvkk-uyum-hizmeti\">çağrı merkezi kayıt saklama politikası</a> çerçevesi kurulup detay sorular <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına taşınabilir."
           },
           {
             "type": "media",
@@ -57648,7 +57648,7 @@
           {"type":"media","slot":"h1-context-02"},
           {
             "type": "p",
-            "text": "Wi-Fi altyapısı iki katmanda veri üretir: ağ katmanı logları ve kimlik doğrulama (captive portal) verileri. KVKK uyumu için önce “hangi veri nerede oluşuyor?” sorusunu yanıtlamak gerekir. Bu yapı, otellerde <a href=\"/tr/veri-analiz-ve-raporlama\">anonim Wi-Fi analitiği</a> ile birlikte düşünülmelidir."
+            "text": "Wi-Fi altyapısı iki katmanda veri üretir: ağ katmanı logları ve kimlik doğrulama (captive portal) verileri. KVKK uyumu için önce “hangi veri nerede oluşuyor?” sorusunu yanıtlamak gerekir. Bu yapı, otellerde <a href=\"/tr/raporlama\">anonim Wi-Fi analitiği</a> ile birlikte düşünülmelidir."
           },
           {
             "type": "h3",
@@ -58137,7 +58137,7 @@
           },
           {
             "type": "p",
-            "text": "Teknik tarafta <a href=\"/tr/yazilim/sunucu-guvenlik\">ağ erişim kayıtlarının sunucu güvenliği</a> yaklaşımı önemlidir. Login ekranı, veri minimizasyonu ve teknik dokümantasyon için <a href=\"/tr/yazilim/kvkk-uyum-hizmeti\">KVKK uyumlu ağ erişim kaydı</a> çerçevesi kurulabilir. Misafir tarafında ise <a href=\"/tr/otel-dijital-pazarlama\">izinli iletişim ve misafir güveni</a> dili korunmalı; detay sorular için de <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçilebilir."
+            "text": "Teknik tarafta <a href=\"/tr/yazilim/sunucu-guvenlik\">ağ erişim kayıtlarının sunucu güvenliği</a> yaklaşımı önemlidir. Login ekranı, veri minimizasyonu ve teknik dokümantasyon için <a href=\"/tr/yazilim/kvkk-uyum-hizmeti\">KVKK uyumlu ağ erişim kaydı</a> çerçevesi kurulabilir. Misafir tarafında ise <a href=\"/tr/otel\">izinli iletişim ve misafir güveni</a> dili korunmalı; detay sorular için de <a href=\"/tr/raporlama/kvkk-veri-guvenligi-sss\">KVKK Veri Güvenliği Raporlama hakkında sık sorulan sorular</a> sayfasına geçilebilir."
           },
           {
             "type": "media",

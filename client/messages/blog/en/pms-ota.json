@@ -1763,7 +1763,7 @@
               "Fill in the mapping table and verify with test import (sample → expansion).",
               "Track the fixes with the error log and check the quality with the first reports after go-live."
             ],
-            "href": "/downloads/data-area-map-migration-test-checklist-v1.0.pdf",
+            "href": "/downloads/data-alan-haritasi-migration-test-checklist-v1.0",
             "buttonLabel": "Download Template"
           },
           {
@@ -3520,7 +3520,7 @@
       "secondary": {
         "label": "Download Booking & Expedia Setup and Test Checklist",
         "text": "Reduce go-live errors by following room/rate mapping and test reservation steps on a single page.",
-        "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf"
+        "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf"
       }
     },
     "internalLinks": [
@@ -3911,7 +3911,7 @@
               "Latency observation target (minutes) was determined",
               "First 30-day monitoring KPI set determined"
             ],
-            "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf",
+            "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf",
             "buttonLabel": "Download Checklist"
           },
           {
@@ -3944,7 +3944,7 @@
             "variant": "secondary",
             "label": "Download Booking & Expedia Setup and Test Checklist",
             "text": "Reduce go-live errors by following room/rate mapping and test reservation steps on a single page.",
-            "href": "/downloads/booking-expedia-setup-test-checklist-v1.0.pdf"
+            "href": "/downloads/booking-expedia-kurulum-test-checklist-v1.0.pdf"
           }
         ]
       }

@@ -25,6 +25,10 @@ const LEGACY_EXACT_REDIRECTS = new Map([
   ["/tr", "/tr/"],
   ["/en", "/en/"],
   ["/en/raporlama-sss", "/en/digital-analysis-faq"],
+  [
+    "/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi",
+    "/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi",
+  ],
   ["/home", "/tr/"],
   ["/tiktok", "/tr/"],
   ["/de/kontakt", "/en/contact"],
@@ -102,7 +106,7 @@ const LEGACY_EXACT_REDIRECTS = new Map([
   ["/en/server-security-faq", "/en/software-development/server-management-faq"],
   ["/en/software/website-development", "/en/software/website-and-software"],
   ["/en/software/server-security", "/en/software/server-management"],
-  ["/smm/content-production", "/en/social-media-management/social-media-content"],
+  ["/smm/content-production", "/en/smm/social-media-content"],
   [
     "/pms-ota/blog/pms-data-migration-and-cleaning-process",
     "/en/pms-ota/blog/pms-data-migration-and-cleaning-process",
@@ -446,19 +450,6 @@ function withLocalePrefix(locale, pathname) {
   return normalizedPath === "/" ? `/${locale}/` : `/${locale}${normalizedPath}`;
 }
 
-function isLocaleRootPath(pathname) {
-  const normalizedPath = String(pathname || "").replace(/\/+$/, "");
-  const locale = normalizedPath.replace(/^\//, "");
-  return LOCALES.has(locale);
-}
-
-function getTrailingSlashCanonicalPath(rawPathname) {
-  if (!rawPathname || rawPathname === "/" || !rawPathname.endsWith("/")) return null;
-  if (isLocaleRootPath(rawPathname)) return null;
-
-  return normalizePath(rawPathname);
-}
-
 function buildLocalizedRouteMaps() {
   const byInternalKey = new Map();
   const byExternalPath = new Map();
@@ -489,16 +480,11 @@ function buildLocalizedRouteMaps() {
 
 const { byInternalKey, byExternalPath } = buildLocalizedRouteMaps();
 
-function buildRedirectResponse(request, pathname) {
-  const target = new URL(pathname, request.url);
-  return NextResponse.redirect(target, 308);
-}
-
 function normalizeHostName(value) {
   return String(value || "").trim().replace(/:\d+$/, "").toLowerCase();
 }
 
-function getHostCanonicalResponse(request) {
+function getCanonicalRedirectResponse(request, pathname) {
   const rawCurrentHost =
     request.headers.get("x-forwarded-host") ||
     request.headers.get("host") ||
@@ -511,17 +497,22 @@ function getHostCanonicalResponse(request) {
 
   const isManagedDomain =
     currentHost === "dgtlface.com" || currentHost === "www.dgtlface.com";
+  const hasCanonicalPath = pathname === request.nextUrl.pathname;
+  const hasCanonicalOrigin =
+    !isManagedDomain ||
+    (currentHost === canonicalHost && currentProtocol === CANONICAL_PROTOCOL);
 
-  if (!isManagedDomain) return null;
+  if (hasCanonicalPath && hasCanonicalOrigin) return null;
 
-  if (currentHost === canonicalHost && currentProtocol === CANONICAL_PROTOCOL) {
-    return null;
+  const target = new URL(request.url);
+  target.pathname = pathname;
+
+  if (isManagedDomain) {
+    target.hostname = canonicalHost;
+    target.port = "";
+    target.protocol = `${CANONICAL_PROTOCOL}:`;
   }
 
-  const target = request.nextUrl.clone();
-  target.hostname = canonicalHost;
-  target.port = "";
-  target.protocol = `${CANONICAL_PROTOCOL}:`;
   return NextResponse.redirect(target, 308);
 }
 
@@ -804,26 +795,34 @@ function resolveCanonicalPath(pathname, { allowUnsupportedLocale = true } = {}) 
   return null;
 }
 
-export default function middleware(request) {
-  const hostCanonicalResponse = getHostCanonicalResponse(request);
-  if (hostCanonicalResponse) return hostCanonicalResponse;
+function resolveFinalCanonicalPath(pathname) {
+  const initialPath = pathname;
+  const visitedPaths = new Set();
+  let currentPath = pathname;
 
+  for (let step = 0; step < 10; step += 1) {
+    if (visitedPaths.has(currentPath)) return initialPath;
+    visitedPaths.add(currentPath);
+
+    const nextPath = resolveCanonicalPath(currentPath);
+    if (!nextPath || nextPath === currentPath) return currentPath;
+
+    currentPath = nextPath;
+  }
+
+  return currentPath;
+}
+
+export default function middleware(request) {
   const rawPathname = request.nextUrl.pathname;
   const pathname = normalizePath(rawPathname);
-  const canonicalPath = resolveCanonicalPath(pathname);
+  const canonicalPath = resolveFinalCanonicalPath(pathname);
+  const canonicalRedirectResponse = getCanonicalRedirectResponse(
+    request,
+    canonicalPath
+  );
 
-  if (canonicalPath && canonicalPath !== rawPathname) {
-    return buildRedirectResponse(request, canonicalPath);
-  }
-
-  if (isLocaleRootPath(rawPathname) && rawPathname.endsWith("/")) {
-    return NextResponse.next();
-  }
-
-  const trailingSlashCanonicalPath = getTrailingSlashCanonicalPath(rawPathname);
-  if (trailingSlashCanonicalPath && trailingSlashCanonicalPath !== rawPathname) {
-    return buildRedirectResponse(request, trailingSlashCanonicalPath);
-  }
+  if (canonicalRedirectResponse) return canonicalRedirectResponse;
 
   return intlMiddleware(request);
 }

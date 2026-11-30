@@ -239,7 +239,7 @@ const Page = async ({ params }) => {
   const servicesUrl = getCanonicalUrl("/Services", locale);
 
   // Kritik: SEO parent canlı mimaride /tr/seo olmalı.
-  // Eğer getCanonicalUrl("/Services/seo", locale) eski /tr/seo-hizmetleri dönüyorsa bu explicit mapping korunmalı.
+  // Eğer getCanonicalUrl("/Services/seo", locale) eski /tr/seo dönüyorsa bu explicit mapping korunmalı.
   const parentSeoUrl =
     locale === "tr"
       ? `${baseUrl}/tr/seo`

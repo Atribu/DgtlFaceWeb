@@ -716,7 +716,7 @@ export const BLOG_MAP = {
 
     "otel-satis-sonrasi-destek-temel-rehber":"BlogOtelSatisSonrasiDestekTemelRehber",
     "nps-ve-misafir-memnuniyet-otel-satis-sonrasi":"BlogNpsVeMisafirMemnuniyetOtelSatisSonrasi",
-    "otel-iatel-degisim-iade-surecleri-satis-sonrasi":"BlogCagriMerkeziOtelIatelDegisimIadeSurecleriSatisSonrasi",
+    "otel-iptal-degisim-iade-surecleri-satis-sonrasi":"BlogCagriMerkeziOtelIatelDegisimIadeSurecleriSatisSonrasi",
     "otel-sikayet-yonetimi-satis-sonrasi-surec":"BlogOtelSikayetYonetimiSatisSonrasiSurec",
     "otel-satis-sonrasi-destek-ve-sadakat-programlari":"BlogCagriMerkeziOtelSatisSonrasiDestekVeSadakatProgramlari",
 

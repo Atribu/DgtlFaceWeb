@@ -275,7 +275,7 @@ export default async function Page({ params }) {
       : `${baseUrl}/en/services`;
 
   // Kritik: PMS & OTA parent canlı mimaride /tr/pms-ota olmalı.
-  // Eski /tr/pms-ota-yonetimi JSON-LD içinde kullanılmamalı.
+  // Eski /tr/pms-ota JSON-LD içinde kullanılmamalı.
   const parentPmsOtaUrl =
     locale === "tr"
       ? `${baseUrl}/tr/pms-ota`

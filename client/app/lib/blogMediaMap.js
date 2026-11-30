@@ -8310,7 +8310,7 @@ export const BLOG_MEDIA_MAP = {
   },
 
 
-  "otel-iatel-degisim-iade-surecleri-satis-sonrasi":{
+  "otel-iptal-degisim-iade-surecleri-satis-sonrasi":{
      banner: {
       src: "/images/blog/callcenter/Callcenter4-3/Callcenter4-3-1.webp",
       alt: "İptal, Değişiklik ve İade Süreçleri: Otel Satış Sonrası Destek Nasıl Yapılandırılmalı?",

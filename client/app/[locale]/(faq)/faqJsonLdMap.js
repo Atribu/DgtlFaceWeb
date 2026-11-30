@@ -74,7 +74,7 @@ export const FAQ_JSONLD_MAP = {
   },
   "dgSecondaryCta": {
     "label": "Veri analiz ve raporlama detayına yönlendirme",
-    "url": "https://dgtlface.com/tr/veri-analiz-ve-raporlama"
+    "url": "https://dgtlface.com/tr/raporlama"
   },
   "dgCtaPattern": "CTA odaklı SSS bloğu + sayfa altı buton alanı",
 
@@ -352,7 +352,7 @@ export const FAQ_JSONLD_MAP = {
   },
   "dgSecondaryCta": {
     "label": "Veri analiz ve raporlama detayına yönlendirme",
-    "url": "https://dgtlface.com/tr/veri-analiz-ve-raporlama"
+    "url": "https://dgtlface.com/tr/raporlama"
   },
   "dgCtaPattern": "CTA odaklı SSS bloğu + sayfa altı buton alanı",
 
@@ -652,14 +652,14 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/smm",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Optimize edilmiş SEM yapıları, doğru kurulumla dönüşüm oranlarını genellikle 2–3 kat artırabilir.",
@@ -876,8 +876,8 @@ export const FAQ_JSONLD_MAP = {
 "seo-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/seo-hizmetleri-sss#faq",
-  "url": "https://dgtlface.com/tr/seo-hizmetleri-sss",
+  "@id": "https://dgtlface.com/tr/seo-sss#faq",
+  "url": "https://dgtlface.com/tr/seo-sss",
   "inLanguage": "tr",
   "name": "SEO Hizmetleri SSS (Arama Motoru Optimizasyonu Soruları)",
   "description": "SEO Hizmetleri hakkında sık sorulan sorular; teknik SEO, içerik SEO’su, otel ve destinasyon bazlı yerel SEO stratejileri. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -890,7 +890,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "SEO",
   "dgSectionIndex": 4,
-  "dgParentUrl": "https://dgtlface.com/tr/seo-hizmetleri",
+  "dgParentUrl": "https://dgtlface.com/tr/seo",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -951,7 +951,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "SEO Hizmetleri için teklif al",
-    "url": "https://dgtlface.com/tr/seo-hizmetleri"
+    "url": "https://dgtlface.com/tr/seo"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -961,26 +961,26 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Organik trafiğin %50’den fazlası çoğu sektörde SEO kaynaklıdır; uzun vadeli görünürlük için kritiktir.",
   "dgResultTimeframe": "Genellikle 3–6 ay içinde anlamlı sinyaller, 6–12 ay içinde kalıcı etki görülür; süre sektör ve rekabete göre değişir.",
   "dgRefreshCycleDays": 90,
   "dgRefreshNotes": "Google algoritma güncellemeleri, SEO hizmet kapsamı veya hedeflenen sektör/GEO setinde anlamlı değişiklik olduğunda bu SSS içeriği gözden geçirilmeli ve gerektiğinde güncellenmelidir.",
-  "dgNotes": "BÖLÜM 4 – /tr/seo-hizmetleri-sss için SEO Hizmetleri SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
+  "dgNotes": "BÖLÜM 4 – /tr/seo-sss için SEO Hizmetleri SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
 
   "mainEntity": [
     {
@@ -1171,7 +1171,7 @@ export const FAQ_JSONLD_MAP = {
       "name": "SEO Hizmetleri SSS’den sonra hangi sayfaları incelemeliyim?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SEO Hizmetleri SSS sayfasından sonra, SEO Hizmetleri ana sayfasını (/tr/seo-hizmetleri), Teknik SEO, Yerel SEO, İçerik SEO ve SEO raporlama sayfalarını inceleyebilirsiniz. Ayrıca SEM ve Otel Dijital Pazarlama sayfaları, SEO’nun diğer kanallarla birlikte nasıl konumlandığını görmek için faydalıdır. Daha geniş çerçeve için Genel SSS sayfası da önerilir.",
+        "text": "SEO Hizmetleri SSS sayfasından sonra, SEO Hizmetleri ana sayfasını (/tr/seo), Teknik SEO, Yerel SEO, İçerik SEO ve SEO raporlama sayfalarını inceleyebilirsiniz. Ayrıca SEM ve Otel Dijital Pazarlama sayfaları, SEO’nun diğer kanallarla birlikte nasıl konumlandığını görmek için faydalıdır. Daha geniş çerçeve için Genel SSS sayfası da önerilir.",
         "dgShortAnswer": "Devamında SEO Hizmetleri, Teknik SEO, Yerel SEO, İçerik SEO, SEO raporlama ve Genel SSS sayfalarına göz atmanız önerilir.",
         "dgPainPointFlag": false,
         "dgCtaEmbedded": true
@@ -1189,8 +1189,8 @@ export const FAQ_JSONLD_MAP = {
 "smm-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/sosyal-medya-yonetimi-sss#faq",
-  "url": "https://dgtlface.com/tr/sosyal-medya-yonetimi-sss",
+  "@id": "https://dgtlface.com/tr/smm-sss#faq",
+  "url": "https://dgtlface.com/tr/smm-sss",
   "inLanguage": "tr",
   "name": "Sosyal Medya Yönetimi SSS (SMM Sık Sorulan Sorular)",
   "description": "Sosyal Medya Yönetimi hakkında sık sorulan sorular; içerik üretimi, planlama, topluluk yönetimi ve reklam performansı. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -1203,7 +1203,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "SMM",
   "dgSectionIndex": 5,
-  "dgParentUrl": "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+  "dgParentUrl": "https://dgtlface.com/tr/smm",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -1263,7 +1263,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Sosyal Medya Yönetimi için teklif al",
-    "url": "https://dgtlface.com/tr/sosyal-medya-yonetimi"
+    "url": "https://dgtlface.com/tr/smm"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -1273,26 +1273,26 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Kullanıcıların %70’ten fazlası, satın alma kararını sosyal medya içerikleri ile pekiştirir.",
   "dgResultTimeframe": "Genellikle 3–6 ay içinde istikrarlı bir içerik stratejisi oturur; reklam ve yönlendirmelerle birlikte sosyal medyanın rezervasyon/satışa etkisi bu dönemde daha net görülür.",
   "dgRefreshCycleDays": 90,
   "dgRefreshNotes": "Sosyal platform algoritmaları, formatlar (örneğin Reels/TikTok ağırlığı) ve DGTLFACE’in SMM hizmet kapsamı veya hedef sektörlerinde değişiklik olduğunda bu SSS içeriği gözden geçirilmeli ve gerektiğinde güncellenmelidir.",
-  "dgNotes": "BÖLÜM 5 – /tr/sosyal-medya-yonetimi-sss için SMM SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
+  "dgNotes": "BÖLÜM 5 – /tr/smm-sss için SMM SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
 
   "mainEntity": [
     {
@@ -1498,8 +1498,8 @@ export const FAQ_JSONLD_MAP = {
 "yazilim-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri-sss#faq",
-  "url": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri-sss",
+  "@id": "https://dgtlface.com/tr/yazilim-sss#faq",
+  "url": "https://dgtlface.com/tr/yazilim-sss",
   "inLanguage": "tr",
   "name": "Web & Yazılım Hizmetleri SSS (Altyapı ve Geliştirme Soruları)",
   "description": "Web & Yazılım Hizmetleri hakkında sık sorulan sorular; kurumsal web siteleri, rezervasyon altyapıları ve entegre yazılım çözümleri. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -1512,7 +1512,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "Yazılım",
   "dgSectionIndex": 6,
-  "dgParentUrl": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgParentUrl": "https://dgtlface.com/tr/yazilim",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -1568,7 +1568,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Web & Yazılım Hizmetleri için teklif al",
-    "url": "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri"
+    "url": "https://dgtlface.com/tr/yazilim"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -1578,25 +1578,25 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Kullanıcıların %53’ü 3 saniyeden uzun sürede açılan siteleri terk etmektedir; altyapı performansı kritiktir.",
   "dgResultTimeframe": "Kurumsal projelerde 4–16 hafta içinde yeni altyapı devreye alınabilir; performans ve dönüşüm etkisi lansman sonrası ilk haftalardan itibaren ölçülmeye başlanır.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "Web teknolojileri, performans standartları (CWV), güvenlik pratikleri veya DGTLFACE’in web & yazılım hizmet kapsamı değiştiğinde; ayrıca yeni PMS–OTA veya rezervasyon entegrasyonları devreye girdiğinde bu SSS içeriği güncellenmelidir.",
-  "dgNotes": "BÖLÜM 6 – /tr/web-ve-yazilim-hizmetleri-sss için Yazılım SSS kurgusu. Lokasyon odağı: Türkiye geneli.",
+  "dgNotes": "BÖLÜM 6 – /tr/yazilim-sss için Yazılım SSS kurgusu. Lokasyon odağı: Türkiye geneli.",
 
   "mainEntity": [
     {
@@ -1796,8 +1796,8 @@ export const FAQ_JSONLD_MAP = {
 "creative-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/creative-ve-tasarim-sss#faq",
-  "url": "https://dgtlface.com/tr/creative-ve-tasarim-sss",
+  "@id": "https://dgtlface.com/tr/creative-sss#faq",
+  "url": "https://dgtlface.com/tr/creative-sss",
   "inLanguage": "tr",
   "name": "Creative & Tasarım Hizmetleri SSS",
   "description": "Creative & Tasarım Hizmetleri hakkında sık sorulan sorular; grafik tasarım, video prodüksiyon, kampanya kreatifleri ve marka kimliği. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -1810,7 +1810,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "Creative",
   "dgSectionIndex": 7,
-  "dgParentUrl": "https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgParentUrl": "https://dgtlface.com/tr/creative",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -1866,7 +1866,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Creative & Tasarım Hizmetleri için teklif al",
-    "url": "https://dgtlface.com/tr/creative-ve-tasarim"
+    "url": "https://dgtlface.com/tr/creative"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -1876,25 +1876,25 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi"
+    "https://dgtlface.com/tr/smm"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Güçlü kreatifler, aynı bütçeyle gösterim başına etkileşimi 2 kata kadar artırabilir.",
   "dgResultTimeframe": "Genellikle 1–3 ay içinde kreatif kalitesine bağlı olarak etkileşim, geri bildirim ve marka algısında belirgin sinyaller görülmeye başlanır.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "Görsel trendler, sosyal medya formatları, video tüketim alışkanlıkları veya DGTLFACE’in creative hizmet modeli değiştiğinde; ayrıca yeni sektör veya kampanya türleri eklendiğinde bu SSS içeriği güncellenmeli, özellikle örnekler ve pain point soruları taze tutulmalıdır.",
-  "dgNotes": "BÖLÜM 7 – /tr/creative-ve-tasarim-sss için Creative SSS kurgusu. Lokasyon odağı: Türkiye geneli.",
+  "dgNotes": "BÖLÜM 7 – /tr/creative-sss için Creative SSS kurgusu. Lokasyon odağı: Türkiye geneli.",
 
   "mainEntity": [
     {
@@ -2096,8 +2096,8 @@ export const FAQ_JSONLD_MAP = {
 "cagri-merkezi-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri-sss#faq",
-  "url": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri-sss",
+  "@id": "https://dgtlface.com/tr/cagri-merkezi-sss#faq",
+  "url": "https://dgtlface.com/tr/cagri-merkezi-sss",
   "inLanguage": "tr",
   "name": "Çağrı Merkezi Hizmetleri SSS",
   "description": "Çağrı Merkezi Hizmetleri hakkında sık sorulan sorular; çok dilli destek, rezervasyon, satış sonrası süreçler ve performans takibi. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -2110,7 +2110,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "Çağrı Merkezi",
   "dgSectionIndex": 8,
-  "dgParentUrl": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+  "dgParentUrl": "https://dgtlface.com/tr/cagri-merkezi",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -2170,7 +2170,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Çağrı Merkezi Hizmetleri için teklif al",
-    "url": "https://dgtlface.com/tr/cagri-merkezi-hizmetleri"
+    "url": "https://dgtlface.com/tr/cagri-merkezi"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -2180,25 +2180,25 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Profesyonel çağrı merkezi süreçleri, rezervasyon dönüşümlerini ve misafir memnuniyetini belirgin şekilde artırır.",
   "dgResultTimeframe": "Doğru modelle kurgulanmış bir çağrı merkezi, devreye alındıktan sonraki ilk haftalardan itibaren cevaplanma oranı ve kaçan çağrı metriklerinde; 1–3 ay içinde ise rezervasyon dönüşüm ve memnuniyet skorlarında iyileşme sinyalleri üretir.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "Çağrı merkezi çalışma saatleri, diller, kanal kapsamı (WhatsApp, DM vb.) veya DGTLFACE’in çağrı merkezi hizmet modeli değiştiğinde; ayrıca yeni ülke pazarlarına açılım yapıldığında bu SSS içeriği, özellikle voice, pain point ve GEO soruları bazında güncellenmelidir.",
-  "dgNotes": "BÖLÜM 8 – /tr/cagri-merkezi-hizmetleri-sss için Çağrı Merkezi SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
+  "dgNotes": "BÖLÜM 8 – /tr/cagri-merkezi-sss için Çağrı Merkezi SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
 
   "mainEntity": [
     {
@@ -2414,8 +2414,8 @@ export const FAQ_JSONLD_MAP = {
 "pms-ota-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/pms-ota-yonetimi-sss#faq",
-  "url": "https://dgtlface.com/tr/pms-ota-yonetimi-sss",
+  "@id": "https://dgtlface.com/tr/pms-ota-sss#faq",
+  "url": "https://dgtlface.com/tr/pms-ota-sss",
   "inLanguage": "tr",
   "name": "PMS & OTA Yönetimi SSS",
   "description": "PMS & OTA Yönetimi hakkında sık sorulan sorular; otel kanal yönetimi, fiyat optimizasyonu ve rezervasyon otomasyonu. DGTLFACE’in otel ve turizm odaklı profesyonel yaklaşımını bu SSS sayfasında bulabilirsiniz.",
@@ -2428,7 +2428,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "PMS & OTA",
   "dgSectionIndex": 9,
-  "dgParentUrl": "https://dgtlface.com/tr/pms-ota-yonetimi",
+  "dgParentUrl": "https://dgtlface.com/tr/pms-ota",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -2489,7 +2489,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "PMS & OTA Yönetimi için teklif al",
-    "url": "https://dgtlface.com/tr/pms-ota-yonetimi"
+    "url": "https://dgtlface.com/tr/pms-ota"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -2499,22 +2499,22 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/pms-ota/pms-kurulum",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/sem"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Doğru PMS–OTA kurgusu, otellerde kanal verimliliğini %20–30 oranında iyileştirebilir.",
   "dgResultTimeframe": "Sağlıklı kurulmuş bir PMS–OTA modeli, canlıya alındıktan sonraki ilk haftalarda overbooking ve fiyat hatalarını azaltır; 1–3 ay içinde kanal verimliliği, doluluk ve gelir metriklerinde iyileşme sinyalleri üretmeye başlar.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "PMS sağlayıcıları, channel manager entegrasyon yöntemleri veya DGTLFACE’in PMS & OTA hizmet kapsamı değiştiğinde; ayrıca yeni pazarlar veya OTA’lar sisteme eklendiğinde bu SSS içeriği, özellikle örnekler ve pain point soruları temelinde güncellenmelidir.",
-  "dgNotes": "BÖLÜM 9 – /tr/pms-ota-yonetimi-sss için PMS & OTA SSS kurgusu. Lokasyon odağı: Türkiye geneli + Antalya (Belek, Kemer, Side, Alanya).",
+  "dgNotes": "BÖLÜM 9 – /tr/pms-ota-sss için PMS & OTA SSS kurgusu. Lokasyon odağı: Türkiye geneli + Antalya (Belek, Kemer, Side, Alanya).",
 
   "mainEntity": [
     {
@@ -2732,7 +2732,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "Veri Analiz & Raporlama",
   "dgSectionIndex": 10,
-  "dgParentUrl": "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+  "dgParentUrl": "https://dgtlface.com/tr/raporlama",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -2794,7 +2794,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Veri Analiz & Raporlama için teklif al",
-    "url": "https://dgtlface.com/tr/veri-analiz-ve-raporlama"
+    "url": "https://dgtlface.com/tr/raporlama"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -2804,16 +2804,16 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/seo/seo-raporlama",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
 
   "dgImpactNote": "Veri odaklı karar alma, kampanya optimizasyonunda maliyet/sonuç oranını ciddi şekilde iyileştirir.",
@@ -3038,7 +3038,7 @@ export const FAQ_JSONLD_MAP = {
   "dgPageType": "FAQPage",
   "dgSilo": "Otel Dijital Pazarlama",
   "dgSectionIndex": 11,
-  "dgParentUrl": "https://dgtlface.com/tr/otel-dijital-pazarlama",
+  "dgParentUrl": "https://dgtlface.com/tr/otel",
   "dgLanguage": "TR",
   "dgPriority": "High",
 
@@ -3101,7 +3101,7 @@ export const FAQ_JSONLD_MAP = {
 
   "dgPrimaryCta": {
     "label": "Otel Dijital Pazarlama için teklif al",
-    "url": "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "url": "https://dgtlface.com/tr/otel"
   },
   "dgSecondaryCta": {
     "label": "Uzmanla görüş",
@@ -3111,17 +3111,17 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/smm",
+    "https://dgtlface.com/tr/yazilim",
+    "https://dgtlface.com/tr/cagri-merkezi",
+    "https://dgtlface.com/tr/pms-ota",
+    "https://dgtlface.com/tr/raporlama"
   ],
   "dgBacklinksPlannedFrom": [
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz",
     "https://dgtlface.com/tr/sem"
   ],
@@ -3425,9 +3425,9 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/smm",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem/google-ads-yonetimi",
@@ -3734,9 +3734,9 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/smm",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem/youtube-reklam-yonetimi",
@@ -4038,9 +4038,9 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/smm",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
@@ -4343,7 +4343,7 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/sem/remarketing-ve-display",
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama"
+    "https://dgtlface.com/tr/raporlama"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem/donusum-takibi-tag-manager",
@@ -4636,15 +4636,15 @@ export const FAQ_JSONLD_MAP = {
 
   "dgInternalLinks": [
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/seo/seo-raporlama",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/sem"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/sem/reklam-raporlama",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -4946,18 +4946,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/seo/teknik-seo",
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -5263,17 +5263,17 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/seo/yerel-seo",
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -5581,18 +5581,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/seo/icerik-seo",
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -5893,18 +5893,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -6203,18 +6203,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/seo/teknik-seo",
     "https://dgtlface.com/tr/seo/yerel-seo",
     "https://dgtlface.com/tr/seo/icerik-seo",
     "https://dgtlface.com/tr/seo/backlink-yonetimi",
     "https://dgtlface.com/tr/seo/seo-raporlama",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/raporlama",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/seo/seo-raporlama",
-    "https://dgtlface.com/tr/seo-hizmetleri",
+    "https://dgtlface.com/tr/seo",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -6515,18 +6515,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/smm/icerik-uretimi",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -6829,18 +6829,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/smm/planlama-strateji",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -7142,7 +7142,7 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
@@ -7152,7 +7152,7 @@ export const FAQ_JSONLD_MAP = {
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/smm/reels-video",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -7454,18 +7454,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
     "https://dgtlface.com/tr/sem",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -7766,18 +7766,18 @@ export const FAQ_JSONLD_MAP = {
   "dgCtaCrossLinkNote": "Genel sorular için ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/smm/icerik-uretimi",
     "https://dgtlface.com/tr/smm/planlama-strateji",
     "https://dgtlface.com/tr/smm/reels-video",
     "https://dgtlface.com/tr/smm/sosyal-medya-reklamlari",
     "https://dgtlface.com/tr/smm/analiz-raporlama",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/raporlama",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/smm/analiz-raporlama",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi",
+    "https://dgtlface.com/tr/smm",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -8076,21 +8076,21 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Web Sitesi Geliştirme için teklif al)",
-  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS sayfasını ve Web & Yazılım Hizmetleri sayfasını inceleyin: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS sayfasını ve Web & Yazılım Hizmetleri sayfasını inceleyin: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/yazilim",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/seo-hizmetleri",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/seo",
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -8394,20 +8394,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (CMS Entegrasyonu için teklif al)",
-  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/yazilim",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -8710,20 +8710,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (KVKK Uyum Hizmeti için teklif al)",
-  "dgCtaCrossLinkNote": "Genel dijital ve teknik strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgCtaCrossLinkNote": "Genel dijital ve teknik strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/yazilim",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -9024,20 +9024,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Sunucu Güvenlik için teklif al)",
-  "dgCtaCrossLinkNote": "Genel dijital ve teknik strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgCtaCrossLinkNote": "Genel dijital ve teknik strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/yazilim",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -9337,20 +9337,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Bakım & Destek Hizmetleri için teklif al)",
-  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+  "dgCtaCrossLinkNote": "Genel dijital strateji için ana SSS ve Web & Yazılım Hizmetleri sayfalarına bakın: https://dgtlface.com/tr/sss, https://dgtlface.com/tr/yazilim",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/yazilim/web-sitesi-gelistirme",
     "https://dgtlface.com/tr/yazilim/cms-entegrasyonu",
     "https://dgtlface.com/tr/yazilim/kvkk-uyum-hizmeti",
     "https://dgtlface.com/tr/yazilim/sunucu-guvenlik",
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/yazilim/bakim-ve-destek",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri",
+    "https://dgtlface.com/tr/yazilim",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -9648,20 +9648,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Grafik & Motion Tasarım için teklif al)",
-  "dgCtaCrossLinkNote": "Genel kreatif yaklaşım için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgCtaCrossLinkNote": "Genel kreatif yaklaşım için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/sosyal-medya-yonetimi"
+    "https://dgtlface.com/tr/smm"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -9958,20 +9958,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (UI/UX Tasarım için teklif al)",
-  "dgCtaCrossLinkNote": "Genel kreatif yaklaşım için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgCtaCrossLinkNote": "Genel kreatif yaklaşım için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/web-ve-yazilim-hizmetleri"
+    "https://dgtlface.com/tr/yazilim"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -10271,10 +10271,10 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Video Prodüksiyon için teklif al)",
-  "dgCtaCrossLinkNote": "Genel kreatif ve marka iletişimi yaklaşımı için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgCtaCrossLinkNote": "Genel kreatif ve marka iletişimi yaklaşımı için ana Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
@@ -10284,7 +10284,7 @@ export const FAQ_JSONLD_MAP = {
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/creative/video-produksiyon",
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -10593,20 +10593,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Etkinlik Prodüksiyonu için teklif al)",
-  "dgCtaCrossLinkNote": "Genel yaratıcı yaklaşım için Creative & Tasarım sayfasını inceleyin: https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgCtaCrossLinkNote": "Genel yaratıcı yaklaşım için Creative & Tasarım sayfasını inceleyin: https://dgtlface.com/tr/creative",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -10909,20 +10909,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Kurumsal Hediye Tasarımı için teklif al)",
-  "dgCtaCrossLinkNote": "Genel creative yaklaşım için Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative-ve-tasarim",
+  "dgCtaCrossLinkNote": "Genel creative yaklaşım için Creative & Tasarım sayfasına bakın: https://dgtlface.com/tr/creative",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/creative/grafik-motion-tasarim",
     "https://dgtlface.com/tr/creative/ui-ux-tasarim",
     "https://dgtlface.com/tr/creative/video-produksiyon",
     "https://dgtlface.com/tr/creative/etkinlik-produksiyonu",
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/creative/kurumsal-hediye-tasarimi",
-    "https://dgtlface.com/tr/creative-ve-tasarim",
+    "https://dgtlface.com/tr/creative",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -11224,20 +11224,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (4 Dilli Çağrı Merkezi için teklif al)",
-  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi-hizmetleri ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -11566,20 +11566,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Rezervasyon Destek Hizmeti için teklif al)",
-  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi-hizmetleri ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -11886,20 +11886,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Mesaj Yönetimi için teklif al)",
-  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi-hizmetleri ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -12209,20 +12209,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Satış Sonrası Destek için teklif al)",
-  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi-hizmetleri ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -12537,20 +12537,20 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Çağrı Merkezi Performans Analizi için teklif al)",
-  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi-hizmetleri ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "Genel çağrı merkezi yaklaşımı için /tr/cagri-merkezi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/4-dilli-cagri-merkezi",
     "https://dgtlface.com/tr/cagri-merkezi/rezervasyon-destegi",
     "https://dgtlface.com/tr/cagri-merkezi/mesaj-yonetimi",
     "https://dgtlface.com/tr/cagri-merkezi/satis-sonrasi-destek",
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama"
+    "https://dgtlface.com/tr/otel"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/cagri-merkezi/performans-analizi",
-    "https://dgtlface.com/tr/cagri-merkezi-hizmetleri",
+    "https://dgtlface.com/tr/cagri-merkezi",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -12852,17 +12852,17 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (PMS Kurulum Hizmeti için teklif al)",
-  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota-yonetimi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/pms-ota/pms-kurulum",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/sem"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/pms-ota/pms-kurulum",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -13177,7 +13177,7 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (OTA Entegrasyonu için teklif al)",
-  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota-yonetimi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
     "https://dgtlface.com/tr/pms-ota/pms-kurulum",
@@ -13185,12 +13185,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -13516,7 +13516,7 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Kanal Yönetimi için teklif al)",
-  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota-yonetimi ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
+  "dgCtaCrossLinkNote": "PMS & OTA stratejisi için /tr/pms-ota ve ana SSS sayfasını inceleyin: https://dgtlface.com/tr/sss",
 
   "dgInternalLinks": [
     "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu",
@@ -13524,12 +13524,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/rezervasyon-yonetimi",
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/pms-ota/kanal-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/pms-ota/kanal-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -13857,19 +13857,19 @@ export const FAQ_JSONLD_MAP = {
     "placement": "Orta + Alt bölüm"
   },
   "dgCtaPattern": "Orta bölümde ‘Uzmanla görüş’ çağrısı + sayfa altı ana CTA butonu (Online Satış stratejisi için teklif al)",
-  "dgCtaCrossLinkNote": "PMS & OTA ve dijital pazarlama stratejisi için /tr/pms-ota/kanal-yonetimi, /tr/pms-ota/ota-entegrasyonu ve /tr/otel-dijital-pazarlama sayfalarını inceleyin.",
+  "dgCtaCrossLinkNote": "PMS & OTA ve dijital pazarlama stratejisi için /tr/pms-ota/kanal-yonetimi, /tr/pms-ota/ota-entegrasyonu ve /tr/otel sayfalarını inceleyin.",
 
   "dgInternalLinks": [
     "https://dgtlface.com/tr/pms-ota/kanal-yonetimi",
     "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/pms-ota/online-satis",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -14195,12 +14195,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/otel/cagri-merkezi",
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/pms-ota/rezervasyon-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/pms-ota/rezervasyon-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -14526,12 +14526,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
     "https://dgtlface.com/tr/raporlama/looker-studio",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/raporlama/looker-studio",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -14860,12 +14860,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/kanal-yonetimi",
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
     "https://dgtlface.com/tr/raporlama/benchmark-analizi",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/raporlama/benchmark-analizi",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -15190,12 +15190,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
     "https://dgtlface.com/tr/raporlama/satis-donusum",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/raporlama/satis-donusum",
-    "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+    "https://dgtlface.com/tr/raporlama",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -15853,12 +15853,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/otel/seo",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/otel/seo",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -16185,12 +16185,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/sosyal-medya",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/otel/sosyal-medya",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -16514,12 +16514,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/raporlama/satis-donusum",
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/otel/reklam-yonetimi",
-    "https://dgtlface.com/tr/otel-dijital-pazarlama",
+    "https://dgtlface.com/tr/otel",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -16845,12 +16845,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/pms-ota/online-satis",
     "https://dgtlface.com/tr/otel/seo",
     "https://dgtlface.com/tr/otel/ota-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/otel/ota-yonetimi",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 
@@ -17175,12 +17175,12 @@ export const FAQ_JSONLD_MAP = {
     "https://dgtlface.com/tr/otel/ota-yonetimi",
     "https://dgtlface.com/tr/otel/cagri-merkezi",
     "https://dgtlface.com/tr/otel/pms-entegrasyonu",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
   "dgBacklinksPlannedFrom": [
     "https://dgtlface.com/tr/otel/pms-entegrasyonu",
-    "https://dgtlface.com/tr/pms-ota-yonetimi",
+    "https://dgtlface.com/tr/pms-ota",
     "https://dgtlface.com/tr/hizmetlerimiz"
   ],
 

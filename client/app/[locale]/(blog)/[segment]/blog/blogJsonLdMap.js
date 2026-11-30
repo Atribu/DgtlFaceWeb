@@ -14306,11 +14306,11 @@ export const BLOG_JSONLD_MAP = {
           },
           {
             "@type": "Service",
-            "@id": "https://dgtlface.com/tr/otel-dijital-pazarlama#service",
+            "@id": "https://dgtlface.com/tr/otel#service",
             name: "Otel Dijital Pazarlama",
             serviceType: "Hotel Digital Marketing Strategy",
             provider: { "@type": "Organization", name: "DGTLFACE" },
-            url: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+            url: "https://dgtlface.com/tr/otel",
           },
           {
             "@type": "BreadcrumbList",
@@ -14554,11 +14554,11 @@ export const BLOG_JSONLD_MAP = {
           },
           {
             "@type": "Service",
-            "@id": "https://dgtlface.com/tr/otel-dijital-pazarlama#service",
+            "@id": "https://dgtlface.com/tr/otel#service",
             name: "Otel Dijital Pazarlama",
             serviceType: "Hotel Digital Marketing Strategy",
             provider: { "@type": "Organization", name: "DGTLFACE" },
-            url: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+            url: "https://dgtlface.com/tr/otel",
           },
           {
             "@type": "BreadcrumbList",
@@ -15719,11 +15719,11 @@ export const BLOG_JSONLD_MAP = {
           },
           {
             "@type": "Service",
-            "@id": "https://dgtlface.com/tr/veri-analiz-ve-raporlama#service",
+            "@id": "https://dgtlface.com/tr/raporlama#service",
             name: "Veri Analiz ve Raporlama",
             serviceType: "Analytics & Reporting",
             provider: { "@type": "Organization", name: "DGTLFACE" },
-            url: "https://dgtlface.com/tr/veri-analiz-ve-raporlama",
+            url: "https://dgtlface.com/tr/raporlama",
           },
           {
             "@type": "BreadcrumbList",
@@ -59404,7 +59404,7 @@ export const BLOG_JSONLD_MAP = {
 
       "@type": "Service",
 
-      "@id": "https://dgtlface.com/tr/veri-analiz-ve-raporlama#service",
+      "@id": "https://dgtlface.com/tr/raporlama#service",
 
       "name": "Veri Analizi ve Raporlama",
 
@@ -119530,7 +119530,7 @@ export const BLOG_JSONLD_MAP = {
         ],
       },
 
-      "otel-iatel-degisim-iade-surecleri-satis-sonrasi": {
+      "otel-iptal-degisim-iade-surecleri-satis-sonrasi": {
         "@context": "https://schema.org",
         "@graph": [
           {
@@ -119549,8 +119549,8 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "WebPage",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi#webpage",
-            url: "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi#webpage",
+            url: "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi",
             name: "İptal, Değişiklik ve İade Süreçleri: Otel Satış Sonrası Destek Nasıl Yapılandırılmalı?",
             description:
               "Otel iptal, değişiklik ve iade süreçlerini net politikalar, script’ler ve OTA/direkt kanal akışlarıyla kurun. Gelir kaybını sınırlarken memnuniyeti koruyun.",
@@ -119564,10 +119564,10 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "Article",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi#article",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi#article",
             mainEntityOfPage: {
               "@id":
-                "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi#webpage",
+                "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi#webpage",
             },
             headline:
               "İptal, Değişiklik ve İade Süreçleri: Otel Satış Sonrası Destek Nasıl Yapılandırılmalı?",
@@ -119613,7 +119613,7 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "BreadcrumbList",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi#breadcrumb",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi#breadcrumb",
             itemListElement: [
               {
                 "@type": "ListItem",
@@ -119637,14 +119637,14 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 4,
                 name: "İptal, Değişiklik ve İade Süreçleri",
-                item: "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi",
+                item: "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi",
               },
             ],
           },
           {
             "@type": "FAQPage",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iatel-degisim-iade-surecleri-satis-sonrasi#faq",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/otel-iptal-degisim-iade-surecleri-satis-sonrasi#faq",
             mainEntity: [
               {
                 "@type": "Question",
@@ -122353,7 +122353,7 @@ export const BLOG_JSONLD_MAP = {
         ],
       },
 
-      "cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi": {
+      "cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi": {
         "@context": "https://schema.org",
         "@graph": [
           {
@@ -122375,8 +122375,8 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "Article",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi#article",
-            url: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi#article",
+            url: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi",
             headline:
               "CX Score (Bileşik Deneyim Skoru): Otel Çağrı Merkezinde Yeni Nesil KPI’lar",
             name: "CX Score (Bileşik Deneyim Skoru): Otel Çağrı Merkezinde Yeni Nesil KPI’lar",
@@ -122385,7 +122385,7 @@ export const BLOG_JSONLD_MAP = {
             isPartOf: { "@id": "https://dgtlface.com/#website" },
             mainEntityOfPage: {
               "@id":
-                "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi#article",
+                "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi#article",
             },
             about: [
               "CX Score",
@@ -122410,7 +122410,7 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "BreadcrumbList",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi#breadcrumb",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi#breadcrumb",
             itemListElement: [
               {
                 "@type": "ListItem",
@@ -122434,15 +122434,15 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 4,
                 name: "CX Score (Bileşik Deneyim Skoru): Otel Çağrı Merkezinde Yeni Nesil KPI’lar",
-                item: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi",
+                item: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi",
               },
             ],
           },
           {
             "@type": "FAQPage",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi#faq",
-            url: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bileşik-deneyim-skoru-yeni-nesil-kpi",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi#faq",
+            url: "https://dgtlface.com/tr/cagri-merkezi/blog/cx-score-bilesik-deneyim-skoru-yeni-nesil-kpi",
             inLanguage: "tr-TR",
             mainEntity: [
               {
@@ -122504,8 +122504,8 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": ["Article", "Report"],
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasınır#article",
-            url: "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasınır",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasinir#article",
+            url: "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasinir",
             headline:
               "Speech Analytics ve Duygu Analizi Sonuçlarını KPI Paneline Nasıl Taşırsınız?",
             name: "Speech Analytics ve Duygu Analizi Sonuçlarını KPI Paneline Nasıl Taşırsınız?",
@@ -122514,7 +122514,7 @@ export const BLOG_JSONLD_MAP = {
             isPartOf: { "@id": "https://dgtlface.com/#website" },
             mainEntityOfPage: {
               "@id":
-                "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasınır#article",
+                "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasinir#article",
             },
             about: [
               "Speech Analytics",
@@ -122539,7 +122539,7 @@ export const BLOG_JSONLD_MAP = {
           {
             "@type": "BreadcrumbList",
             "@id":
-              "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasınır#breadcrumb",
+              "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasinir#breadcrumb",
             itemListElement: [
               {
                 "@type": "ListItem",
@@ -122563,7 +122563,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 4,
                 name: "Speech Analytics ve Duygu Analizi Sonuçlarını KPI Paneline Nasıl Taşırsınız?",
-                item: "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasınır",
+                item: "https://dgtlface.com/tr/cagri-merkezi/blog/speech-analytics-ve-duygu-analizi-kpi-paneline-nasil-tasinir",
               },
             ],
           },
@@ -133475,7 +133475,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -133638,7 +133638,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -133775,7 +133775,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -133890,7 +133890,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -134004,7 +134004,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -134927,7 +134927,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135076,7 +135076,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135245,7 +135245,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135368,7 +135368,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135499,7 +135499,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135678,7 +135678,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -135884,7 +135884,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -136068,7 +136068,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -136253,7 +136253,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -136435,7 +136435,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "PMS & OTA Yönetimi",
-                item: "https://dgtlface.com/tr/pms-ota-yonetimi",
+                item: "https://dgtlface.com/tr/pms-ota",
               },
               {
                 "@type": "ListItem",
@@ -137434,7 +137434,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -137624,7 +137624,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -137814,7 +137814,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138032,7 +138032,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138222,7 +138222,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138440,7 +138440,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138612,7 +138612,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138812,7 +138812,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -138984,7 +138984,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -139156,7 +139156,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -139344,7 +139344,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -139516,7 +139516,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -139700,7 +139700,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -139872,7 +139872,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140060,7 +140060,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140120,7 +140120,7 @@ export const BLOG_JSONLD_MAP = {
 
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
       { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140240,7 +140240,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140374,7 +140374,7 @@ export const BLOG_JSONLD_MAP = {
 
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
       { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140436,7 +140436,7 @@ export const BLOG_JSONLD_MAP = {
 
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
       { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140478,7 +140478,7 @@ export const BLOG_JSONLD_MAP = {
 
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+      { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
       { "@type": "ListItem", "position": 3, "name": "PMS Kurulum & Destek", "item": "https://dgtlface.com/tr/pms-ota/pms-kurulum" },
 
@@ -140794,7 +140794,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -141010,7 +141010,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -141226,7 +141226,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -141436,7 +141436,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -141654,7 +141654,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -141896,7 +141896,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -142106,7 +142106,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -142316,7 +142316,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -142538,7 +142538,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -142748,7 +142748,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -142940,7 +142940,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -143150,7 +143150,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -143360,7 +143360,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -143552,7 +143552,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -143788,7 +143788,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -143998,7 +143998,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -144208,7 +144208,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -144400,7 +144400,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "OTA Entegrasyonu (Booking, Expedia)", "item": "https://dgtlface.com/tr/pms-ota/ota-entegrasyonu" },
 
@@ -144596,7 +144596,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -144780,7 +144780,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -144964,7 +144964,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -145148,7 +145148,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -145336,7 +145336,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -145530,7 +145530,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -145714,7 +145714,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -145898,7 +145898,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146082,7 +146082,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146266,7 +146266,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146450,7 +146450,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146634,7 +146634,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146812,7 +146812,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -146990,7 +146990,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147156,7 +147156,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147288,7 +147288,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147424,7 +147424,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147532,7 +147532,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147716,7 +147716,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -147866,7 +147866,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/tr/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Kanal Yönetimi (Channel Management)", "item": "https://dgtlface.com/tr/pms-ota/kanal-yonetimi" },
 
@@ -148094,7 +148094,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -148414,7 +148414,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -148732,7 +148732,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -149058,7 +149058,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -149380,7 +149380,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -149701,7 +149701,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -150023,7 +150023,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -150343,7 +150343,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -150661,7 +150661,7 @@ export const BLOG_JSONLD_MAP = {
 
           "name": "PMS & OTA Yönetimi",
 
-          "item": "https://dgtlface.com/tr/pms-ota-yonetimi"
+          "item": "https://dgtlface.com/tr/pms-ota"
 
         },
 
@@ -150962,7 +150962,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -151244,7 +151244,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -151524,7 +151524,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -151806,7 +151806,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -152078,7 +152078,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -152360,7 +152360,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -152608,7 +152608,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -152856,7 +152856,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -153101,7 +153101,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -153349,7 +153349,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -153583,7 +153583,7 @@ export const BLOG_JSONLD_MAP = {
 
         { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://dgtlface.com/" },
 
-        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota-yonetimi" },
+        { "@type": "ListItem", "position": 2, "name": "PMS & OTA Yönetimi", "item": "https://dgtlface.com/tr/pms-ota" },
 
         { "@type": "ListItem", "position": 3, "name": "Online Satış Optimizasyonu", "item": "https://dgtlface.com/tr/pms-ota/online-satis" },
 
@@ -180345,7 +180345,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -180493,7 +180493,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -180639,7 +180639,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -180766,7 +180766,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -180910,7 +180910,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -188365,7 +188365,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -188496,7 +188496,7 @@ export const BLOG_JSONLD_MAP = {
                   "@type": "ListItem",
                   position: 2,
                   name: "Otel Dijital Pazarlama",
-                  item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                  item: "https://dgtlface.com/tr/otel",
                 },
                 {
                   "@type": "ListItem",
@@ -188623,7 +188623,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -188757,7 +188757,7 @@ export const BLOG_JSONLD_MAP = {
                   "@type": "ListItem",
                   position: 2,
                   name: "Otel Dijital Pazarlama",
-                  item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                  item: "https://dgtlface.com/tr/otel",
                 },
                 {
                   "@type": "ListItem",
@@ -188894,7 +188894,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189047,7 +189047,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189176,7 +189176,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189320,7 +189320,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189455,7 +189455,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189575,7 +189575,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189704,7 +189704,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189839,7 +189839,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -189967,7 +189967,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190087,7 +190087,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190209,7 +190209,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190330,7 +190330,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190459,7 +190459,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190603,7 +190603,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",
@@ -190733,7 +190733,7 @@ export const BLOG_JSONLD_MAP = {
                   "@type": "ListItem",
                   position: 2,
                   name: "Otel Dijital Pazarlama",
-                  item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                  item: "https://dgtlface.com/tr/otel",
                 },
                 {
                   "@type": "ListItem",
@@ -190855,7 +190855,7 @@ export const BLOG_JSONLD_MAP = {
                 "@type": "ListItem",
                 position: 2,
                 name: "Otel Dijital Pazarlama",
-                item: "https://dgtlface.com/tr/otel-dijital-pazarlama",
+                item: "https://dgtlface.com/tr/otel",
               },
               {
                 "@type": "ListItem",

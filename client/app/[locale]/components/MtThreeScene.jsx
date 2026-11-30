@@ -450,7 +450,7 @@ export default function MyThreeScene() {
 
         <div className="flex gap-4">
           <Link
-            href="/antalya-dijital-pazarlama-hizmetleri"
+            href="/tr/hizmetlerimiz"
             className="flex items-center gradient-border-button w-[184px] h-[42px] text-[14px] ml-3 font-bold justify-center font-inter leading-[16.8px] tracking-[-0.28px] "
           >
             {t("button")}
