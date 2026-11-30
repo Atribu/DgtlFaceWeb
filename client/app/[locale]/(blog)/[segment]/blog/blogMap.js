@@ -221,7 +221,7 @@ export const BLOG_MAP = {
     "entity-ve-anlamsal-seo-icerikte-varlik-odakli-yapisal-yaklasim":"BlogEntityVeAnlamsalSEOIcerikteVarlikOdakliYapisalYaklasim",
     "uzun-form-ve-kisa-form-icerik-stratejisi-ne-zaman-hangisi":"BlogUzunFormVeKisaFormIcerikStratejisiNeZamanHangisi",
     "icerik-ux-ve-okunabilirlik-seo-ile-tasarimi-nasil-dengelersiniz":"BlogIcerikUxVeOkunabilirlikSeoIleTasarimiNasilDengelersiniz",
-    "aq-sss-icerik-stratejisi-ve-faq-schema-kullanimi":"BlogFaqSssIcerikStratejisiVeFaqSchemaKullanimi",
+    "faq-sss-icerik-stratejisi-ve-faq-schema-kullanimi":"BlogFaqSssIcerikStratejisiVeFaqSchemaKullanimi",
     "programatik-ve-sablon-bazli-icerik-seo-buyuk-yapilarda":"BlogProgramatikVeSablonBazliIcerikSeoBuyukYapilarda",
     "persona-odakli-icerik-stratejisi-farkli-kitlelere-farkli-mesajlar":"BlogPersonaOdakliIcerikStratejisiFarkliKitlelereFarkliMesajlar",
     "veri-istatistik-ve-orneklerle-icerik-zenginlestirme":"BlogVeriIstatistikVeOrneklerleIcerikZenginlestirme",
@@ -277,10 +277,7 @@ export const BLOG_MAP = {
 
     "etkilesim-metrikleri-engaged-session-scroll-depth-ve-icerik-kalitesi":"BlogEtkilesimMetrikleriEngagedSessionScrollDepthVeIcerikKalitesi",
     "search-generative-experience-ai-overview-metrikleri-seo-raporuna-nasil-eklenir":"BlogSearchGenerativeExperienceAiOverviewMetrikleriSeoRaporunaNasilEklenir",
-    "seo-ops-icin-otomatik-rapor-ve-slack-e-posta-alert-sistemleri":"BlogSeoOpsIcinOtomatikRaporVeSlackEPostaAlertSistemleri",
-    "prediktif-analitik-ve-sosyal-medya-icerik-performans-tahmini":"BlogPrediktifAnalitikVeSosyalMedyaIcerikPerformansTahmini",
-    "yaratici-kume-analizi-creative-clustering-ile-sosyal-medya-iceriklerini-gruplamak":"BlogYaraticiKumeAnaliziCreativeClusteringIleSosyalMedyaIcerikleriniGruplamak",
-    "analytics-operasyonlari-icin-dokumantasyon-ve-knowledge-base-yapisi":"BlogAnalyticsOperasyonlariIcinDokumantasyonVeKnowledgeBaseYapisi"
+    "seo-ops-icin-otomatik-rapor-ve-slack-e-posta-alert-sistemleri":"BlogSeoOpsIcinOtomatikRaporVeSlackEPostaAlertSistemleri"
   },
 
     smm: {
@@ -415,7 +412,10 @@ export const BLOG_MAP = {
      "sosyal-medya-gelir-raporlama-ve-crm-entegrasyonu":"BlogSosyalMedyaGelirRaporlamaVeCrmEntegrasyonu",
      "raporlama-ritmi-ve-sosyal-medya-analiz-operasyon-kulturu":"BlogRaporlamaRitmiVeSosyalMedyaAnalizOperasyonKulturu",
      "kitle-kohort-analizi-takipci-ve-ziyaretci-kohortlari-ile-sosyal-medya-raporu":"BlogKitleKohortAnaliziTakipciVeZiyaretciKohortlariIleSosyalMedyaRaporu",
-     "share-of-voice-ve-sosyal-medya-pazar-payi-analizi":"BlogShareOfVoiceVeSosyalMedyaPazarPayiAnalizi"
+     "share-of-voice-ve-sosyal-medya-pazar-payi-analizi":"BlogShareOfVoiceVeSosyalMedyaPazarPayiAnalizi",
+     "prediktif-analitik-ve-sosyal-medya-icerik-performans-tahmini":"BlogPrediktifAnalitikVeSosyalMedyaIcerikPerformansTahmini",
+     "yaratici-kume-analizi-creative-clustering-ile-sosyal-medya-iceriklerini-gruplamak":"BlogYaraticiKumeAnaliziCreativeClusteringIleSosyalMedyaIcerikleriniGruplamak",
+     "analytics-operasyonlari-icin-dokumantasyon-ve-knowledge-base-yapisi":"BlogAnalyticsOperasyonlariIcinDokumantasyonVeKnowledgeBaseYapisi"
   },
 
     yazilim: {
@@ -690,7 +690,8 @@ export const BLOG_MAP = {
     "kurumsal-hediye-trendleri-2025-2026":"BlogKurumsalHediyeTrendleri20252026",
     "ai-ile-kurumsal-hediye-tasarimi-ve-kisisellestirme":"BlogAiIleKurumsalHediyeTasarimiVeKisisellestirme",
     "phygital-nft-ve-dijital-hediye-deneyimleri":"BlogPhygitalNftVeDijitalHediyeDeneyimleri",
-    "on-demand-ve-son-dakika-kurumsal-hediye-lojistigi":"BlogOnDemandVeSonDakikaKurumsalHediyeLojistigi"
+    "on-demand-ve-son-dakika-kurumsal-hediye-lojistigi":"BlogOnDemandVeSonDakikaKurumsalHediyeLojistigi",
+    "influencer-ve-ugc-icin-hediye-seeding-kampanyalari":"BlogInfluencerVeUgcIcinHediyeSeedingKampanyalari"
     
   },
 
@@ -1030,7 +1031,6 @@ export const BLOG_MAP = {
 
     "cagri-merkezi-verilerini-looker-studioya-tasimak":"BlogCagriMerkeziVerileriniLookerStudioyaTasimak",
 
-    "influencer-ve-ugc-icin-hediye-seeding-kampanyalari":"BlogInfluencerVeUgcIcinHediyeSeedingKampanyalari",
     "resepsiyon-ve-satis-ekipleri-icin-looker-studio-kpi-paneli":"BlogResepsiyonVeSatisEkipleriIcinLookerStudioKpiPaneli",
     "looker-studio-gorsel-tasarim-en-iyi-uygulamalar":"BlogLookerStudioGorselTasarimEnIyiUygulamalar",
     "looker-studio-icin-veri-isimlendirme-ve-standartlar":"BlogLookerStudioIcinVeriIsimlendirmeVeStandartlar",

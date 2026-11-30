@@ -24,6 +24,7 @@ const LEGACY_EXACT_REDIRECTS = new Map([
   ["/", "/tr/"],
   ["/tr", "/tr/"],
   ["/en", "/en/"],
+  ["/en/raporlama-sss", "/en/digital-analysis-faq"],
   ["/home", "/tr/"],
   ["/tiktok", "/tr/"],
   ["/de/kontakt", "/en/contact"],

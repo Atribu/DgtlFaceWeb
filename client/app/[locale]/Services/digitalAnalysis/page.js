@@ -399,7 +399,11 @@ const Page = async ({ params }) => {
 
         <FaqPrompt
           namespace="DigitalAnalysis.faqPrompt"
-          faqSlug="raporlama-sss"
+          faqSlug={
+            locale === "tr"
+              ? "veri-analiz-ve-raporlama-sss"
+              : "digital-analysis-faq"
+          }
         />
 
         <Contact />

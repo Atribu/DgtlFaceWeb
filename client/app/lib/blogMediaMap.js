@@ -36821,7 +36821,7 @@ export const BLOG_MEDIA_MAP = {
     }
   },
 
-  "aq-sss-icerik-stratejisi-ve-faq-schema-kullanimi":{
+  "faq-sss-icerik-stratejisi-ve-faq-schema-kullanimi":{
     banner: {
       src: "/images/blog/seo/SEO3-11/SEO3-11-1.webp",
       alt: "FAQ ve SSS İçerik Stratejisi: Kullanıcı Sorularını ve FAQ Schema’yı Nasıl Kullanırsınız?",
