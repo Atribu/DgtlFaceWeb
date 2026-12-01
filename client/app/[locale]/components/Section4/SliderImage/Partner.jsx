@@ -17,6 +17,7 @@ import irenic from "./Before/irenic.svg";
 import syhotel from "./Before/sy-logo.svg";
 import mihotel from "./Before/mi-hotel.png";
 import sietehotel from "./Before/sietelogo.avif";
+import mintahills from "./Before/mintahills.png";
 
 // Mevcut logolar - After
 import bookToHolidaysHover from "./After/booktoholidays.svg";
@@ -102,6 +103,13 @@ const partnerLogos = [
     gradient: true,
     width: 110,
     height: 75,
+  },
+  {
+    src: mintahills,
+    alt: "Minta Hills",
+    preserveOriginal: true,
+    width: 130,
+    height: 130,
   },
 ];
 
@@ -310,6 +318,24 @@ export default function Partner() {
       ${isCenter ? "opacity-100" : "opacity-0"}
     `}
                         style={maskStyle}
+                      />
+                    </div>
+                  ) : logo.preserveOriginal ? (
+                    /* Detaylı raster logolar özgün renk ve tipografisiyle korunur. */
+                    <div
+                      className="relative shrink-0"
+                      style={{
+                        width: logoWidth,
+                        height: logoHeight,
+                        maxWidth: "100%",
+                      }}
+                    >
+                      <Image
+                        src={logo.src}
+                        alt={logo.alt}
+                        fill
+                        sizes={`${logoWidth}px`}
+                        className="object-contain"
                       />
                     </div>
                   ) : (
