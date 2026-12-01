@@ -337,6 +337,25 @@ export default function Partner() {
                         sizes={`${logoWidth}px`}
                         className="object-contain"
                       />
+
+                      {/* Merkezdeyken detayları koruyan mor-mavi renk katmanı. */}
+                      <div
+                        aria-hidden="true"
+                        className={`
+                          pointer-events-none
+                          absolute inset-0
+                          bg-gradient-to-b
+                          from-[#AC63D5]
+                          via-[#7775D7]
+                          to-[#27B8CE]
+                          transition-opacity duration-[900ms] ease-in-out
+                          ${isCenter ? "opacity-100" : "opacity-0"}
+                        `}
+                        style={{
+                          ...maskStyle,
+                          mixBlendMode: "color",
+                        }}
+                      />
                     </div>
                   ) : (
                     /* MEVCUT LOGOLAR - BEFORE / AFTER */
