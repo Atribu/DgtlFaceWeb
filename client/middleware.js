@@ -53,6 +53,11 @@ const LEGACY_EXACT_REDIRECTS = new Map([
   ["/tr/iletisim", "/tr/antalya-dijital-pazarlama-iletisim"],
   ["/tr/raporlama/benchmark-analizi-sss", "/tr/raporlama/benchmark-analiz-sss"],
   ["/tr/raporlama/satis-donusum-sss", "/tr/raporlama/satis-donusumu-sss"],
+  // Eski iç linklerden kalan, canlıda sunucu tarafında yönlenen adresler
+  ["/sem/tagManager", "/tr/sem/donusum-takibi-tag-manager"],
+  ["/callcenter/messageManagement", "/tr/cagri-merkezi/mesaj-yonetimi"],
+  ["/tr/sem/youtubeAdvertising", "/tr/sem/youtube-reklam-yonetimi"],
+  ["/tr/yazilim/crm-entegrasyonu", "/tr/yazilim/cms-entegrasyonu"],
   ["/antalya-dijital-pazarlama-blog", "/tr/bloglar"],
   ["/tr/antalya-dijital-pazarlama-blog", "/tr/bloglar"],
   ["/antalya-dijital-pazarlama-hizmetleri", "/tr/hizmetlerimiz"],
@@ -350,6 +355,26 @@ const LEGACY_INTERNAL_ROUTE_MAP = {
   "/Services/hotel/pmsIntegration": {
     tr: "/tr/otel/pms-entegrasyonu",
     en: "/en/hotel/pms-integration",
+  },
+  "/Services/sem/contentSeo": {
+    tr: "/tr/seo/icerik-seo",
+    en: "/en/seo/content-seo",
+  },
+  "/Services/sem/technicalSeo": {
+    tr: "/tr/seo/teknik-seo",
+    en: "/en/seo/technical-seo",
+  },
+  "/Services/pms/pmsIntegration": {
+    tr: "/tr/pms-ota/pms-kurulum",
+    en: "/en/pms-ota/pms-integration",
+  },
+  "/Services/smm/creative": {
+    tr: "/tr/creative",
+    en: "/en/creative-design",
+  },
+  "/Services/software/kvvk": {
+    tr: "/tr/yazilim/kvkk-uyum-hizmeti",
+    en: "/en/software/kvkk-compliance-service",
   },
 };
 

@@ -396,16 +396,15 @@ export const seoConfig = {
     },
    
   },
-  "/Services/software/serverManagementService": { // TR Slug: /antalya-yazilim/sunucu-yonetimi
+  "/Services/software/serverManagementService": { // TR Slug: /yazilim/sunucu-guvenlik
     tr: {
-      title: "Web Sitesi Bakım & Teknik Destek – Sürekli Performans ve Güvenlik | DGTLFACE",
-      description: "DGTLFACE, web sitesi bakım ve teknik destek hizmetleri sunar. Performans izleme, hata çözümü ve düzenli güncellemelerle sitenizi güçlendirir.",
+      title: "Sunucu Yönetimi ve Güvenliği – SSL, Firewall, DDoS",
+      description: "Web siteniz için güvenli sunucu yönetimi: SSL, firewall ve WAF, DDoS koruması, yedekleme ve performans optimizasyonu ile altyapınızı koruyun.",
     },
     en: {
-      title: "Website Maintenance & Technical Support – Ongoing Performance and Security | DGTLFACE",
-      description: "SDGTLFACE provides website maintenance and technical support. We strengthen your site with performance monitoring, issue resolution, and regular updates.",
+      title: "Server Management & Security – SSL, Firewall, DDoS",
+      description: "Secure server management for your website: SSL, firewall and WAF, DDoS protection, backups and performance optimization to protect your infrastructure.",
     },
- 
   },
   "/Services/software/cmsInstallationService": { // TR Slug: /antalya-yazilim/cms-kurulumu
     tr: {
