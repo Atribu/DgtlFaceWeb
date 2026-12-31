@@ -354,6 +354,7 @@ export async function generateMetadata({ params }) {
   //  Başlık & açıklama (elinde hangi alanlar varsa)
   const title = post?.meta?.title || post?.title || "DGTLFACE Blog";
   const description =
+    post?.seo?.metaDescription ||
     post?.meta?.description ||
     post?.description ||
     post?.h1?.intro ||

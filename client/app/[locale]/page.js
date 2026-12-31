@@ -6,6 +6,7 @@ import RouteIntlProvider, {
 
 import { getBaseUrl, getCanonicalUrl } from "@/app/lib/seo/get-canonical";
 import { getOgImageByPathnameKey } from "@/app/lib/og-map";
+import { getSeoData } from "@/app/lib/seo-utils";
 
 // The localized homepage is public and does not depend on request-specific data.
 // Keep it in Next.js' full-route cache and refresh it periodically as a safety net.
@@ -16,7 +17,7 @@ const MyThreeScene = dynamic(() => import("./components/MtThreeScene"));
 
 const HOME_SEO = {
   tr: {
-    title: "DGTLFACE | Dijital Dönüşüm Partneriniz",
+    title: `${getSeoData("/", "tr").title} | DGTLFACE`,
     schemaName: "DGTLFACE – Dijital Pazarlama & Teknoloji Partneri",
     description:
       "DGTLFACE; SEO, SEM, sosyal medya yönetimi, yazılım, creative, çok dilli çağrı merkezi ve otel teknolojileri alanlarında profesyonel dijital pazarlama çözümleri sunan teknoloji partneridir.",

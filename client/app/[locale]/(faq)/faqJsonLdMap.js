@@ -14767,8 +14767,8 @@ export const FAQ_JSONLD_MAP = {
 "benchmark-analiz-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/raporlama/benchmark-analizi-sss#faq",
-  "url": "https://dgtlface.com/tr/raporlama/benchmark-analizi-sss",
+  "@id": "https://dgtlface.com/tr/raporlama/benchmark-analiz-sss#faq",
+  "url": "https://dgtlface.com/tr/raporlama/benchmark-analiz-sss",
   "inLanguage": "tr",
   "name": "Benchmark Analizi SSS",
   "description": "Otel benchmark analizi, rakip set tanımı, pazar ve fiyat karşılaştırma raporları ile Antalya–Belek–Kemer–Side–Bodrum–Alanya destinasyonları için gelir odaklı konumlama hakkında sık sorulan sorular.",
@@ -14873,7 +14873,7 @@ export const FAQ_JSONLD_MAP = {
   "dgResultTimeframe": "Benchmark analizi düzenli uygulanmaya başlandıktan sonraki 1–3 ay içinde fiyat ve kampanya kararlarında daha tutarlı bir yapı; 3–6 ay içinde ise ADR, RevPAR ve pazar payı açısından daha dengeli ve kârlı bir konumlanma beklenebilir.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "OTA/pazar verisi erişim yöntemleri, kullanılabilen benchmark araçları, destinasyon talep yapısı veya DGTLFACE’in benchmark raporlama modeli (KPI, frekans, kapsam) değiştiğinde; ayrıca otelin hedef pazarları veya segment konumlandırması revize edildiğinde bu SSS, özellikle örnekler, GEO soruları ve pain point soruları düzeyinde güncellenmelidir.",
-  "dgNotes": "BÖLÜM 48 – /tr/raporlama/benchmark-analizi-sss için Benchmark Analizi SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
+  "dgNotes": "BÖLÜM 48 – /tr/raporlama/benchmark-analiz-sss için Benchmark Analizi SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
 
   "mainEntity": [
     {
@@ -15098,8 +15098,8 @@ export const FAQ_JSONLD_MAP = {
 "satis-donusumu-sss":{
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://dgtlface.com/tr/raporlama/satis-donusum-sss#faq",
-  "url": "https://dgtlface.com/tr/raporlama/satis-donusum-sss",
+  "@id": "https://dgtlface.com/tr/raporlama/satis-donusumu-sss#faq",
+  "url": "https://dgtlface.com/tr/raporlama/satis-donusumu-sss",
   "inLanguage": "tr",
   "name": "Satış & Dönüşüm Raporlama SSS",
   "description": "Satış ve dönüşüm raporları, web rezervasyon hunisi, OTA performansı ve çağrı merkezi satış verilerinin birlikte analiz edilmesi hakkında sık sorulan sorular.",
@@ -15203,7 +15203,7 @@ export const FAQ_JSONLD_MAP = {
   "dgResultTimeframe": "Satış & Dönüşüm raporlama modeli devreye alındıktan sonraki 1–3 ay içinde temel funnel metriklerinin ve kanal dönüşüm oranlarının daha net takip edilmesi; 3–6 ay içinde ise web/OTA/call center dönüşüm oranlarında ve kanal kârlılığında iyileşme beklenebilir.",
   "dgRefreshCycleDays": 180,
   "dgRefreshNotes": "GA4, PMS, OTA ve call center veri modelleri, attribution yaklaşımları veya DGTLFACE’in satış & dönüşüm raporlama çerçevesi (funnel tanımları, KPI seti) değiştiğinde; ayrıca otellerin kanal stratejisi veya gelir hedefleri revize edildiğinde bu SSS, özellikle funnel açıklamaları, KPI soruları ve pain point alanları bağlamında güncellenmelidir.",
-  "dgNotes": "BÖLÜM 49 – /tr/raporlama/satis-donusum-sss için Satış & Dönüşüm Raporlama SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
+  "dgNotes": "BÖLÜM 49 – /tr/raporlama/satis-donusumu-sss için Satış & Dönüşüm Raporlama SSS kurgusu. Lokasyon odağı: Türkiye geneli + turizm bölgeleri.",
 
   "mainEntity": [
     {

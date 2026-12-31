@@ -5,6 +5,12 @@ import Section3 from './Section3/Section3'
 import Section4 from './Section4/Section4'
 import QuestionsSection from '../components/subPageComponents/QuestionsSection'
 import Contact from '../components/Section6/ContactMain.jsx'
+import { buildStaticPageMetadata } from "@/app/lib/seo/page-metadata";
+
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  return buildStaticPageMetadata({ pathnameKey: "/aboutus", locale });
+}
 
 const Page = () => {
   return (

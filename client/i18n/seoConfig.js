@@ -166,16 +166,15 @@ export const seoConfig = {
   
   },
 
-    "/Services/hotel": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel": { // TR Slug: /otel
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel Dijital Pazarlama Hizmetleri – SEO, Reklam ve OTA",
+      description: "Oteller için SEO, reklam, sosyal medya, PMS ve OTA yönetimi ile 4 dilli çağrı merkezi tek çatı altında. Direkt rezervasyon ve geliri birlikte büyütün.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel Digital Marketing Services – SEO, Ads & OTA",
+      description: "SEO, advertising, social media, PMS & OTA management and a 4-language call center for hotels under one roof, built to grow direct bookings and revenue.",
     },
-  
   },
 
   //---------------------------------------------------------
@@ -183,6 +182,16 @@ export const seoConfig = {
   //---------------------------------------------------------
 
   // SEM Alt Sayfaları
+  "/Services/sem/youtubeAdvertising": { // TR Slug: /sem/youtube-reklam-yonetimi
+    tr: {
+      title: "YouTube Reklam Yönetimi – Video Reklam Optimizasyonu",
+      description: "DGTLFACE, YouTube reklamlarınızı hedef kitleye uygun optimize ederek görünürlük ve dönüşümlerinizi artırır. Video reklam yönetiminde uzman ekiple çalışın.",
+    },
+    en: {
+      title: "YouTube Ads Management – Video Ad Optimization",
+      description: "DGTLFACE optimizes your YouTube ads for the right audience to increase visibility and conversions. Work with a team experienced in video ad management.",
+    },
+  },
   "/Services/sem/remarketingDisplay": { // TR Slug: /antalya-sem/google-web-araclari
     tr: {
       title: "Remarketing & Display Reklam Yönetimi – Yeniden Hedefleme Uzmanlığı | DGTLFACE",
@@ -641,79 +650,170 @@ export const seoConfig = {
 
   //hotel subpages
 
-    "/Services/hotel/seo": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/seo": { // TR Slug: /otel/seo
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel SEO Hizmeti – Otellere Özel SEO Çalışması",
+      description: "Otellere özel SEO çalışması: anahtar kelime araştırması, teknik SEO, içerik, yerel SEO ve çok dilli yapı. Hedef, Google'dan gelen direkt rezervasyon.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel SEO Services – Grow Your Direct Bookings",
+      description: "SEO for hotels and resorts: keyword research, technical SEO, content, local SEO, multilingual structure and schema to grow direct bookings from Google.",
     },
-  
   },
 
 
-    "/Services/hotel/socialMedia": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/socialMedia": { // TR Slug: /otel/sosyal-medya
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel Sosyal Medya Yönetimi – Instagram ve Reels",
+      description: "Oteller için Instagram, Reels, TikTok ve Facebook yönetimi: içerik stratejisi, üretim, yayın planı, DM ve yorum yönetimi, influencer iş birlikleri.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel Social Media Management – Instagram & Reels",
+      description: "Instagram, Reels, TikTok and Facebook management for hotels: content strategy, production, publishing plan, DM and comment handling, influencer work.",
     },
-  
   },
 
 
-    "/Services/hotel/adsManagement": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/adsManagement": { // TR Slug: /otel/reklam-yonetimi
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel Reklam Yönetimi – Google Ads, Meta ve YouTube",
+      description: "Oteller için Google Ads, Meta Ads ve YouTube kampanyaları: hedef pazar planlama, dönüşüm takibi, remarketing ve rezervasyon odaklı raporlama.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel Ads Management – Google, Meta & YouTube",
+      description: "Google Ads, Meta Ads and YouTube campaigns for hotels, with market targeting, conversion tracking, remarketing and booking-focused reporting.",
     },
-  
   },
 
 
-    "/Services/hotel/otaManagement": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/otaManagement": { // TR Slug: /otel/ota-yonetimi
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel OTA Yönetimi – Booking, Expedia ve Agoda",
+      description: "Booking, Expedia, Agoda ve diğer OTA kanallarında fiyat, envanter, içerik, kampanya ve yorum yönetimi. Doluluk ve geliri veriyle yönetin.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel OTA Management – Booking, Expedia & Agoda",
+      description: "Pricing, inventory, content, campaign and review management on Booking, Expedia, Agoda and other OTAs, driven by data to improve occupancy and revenue.",
     },
-  
   },
 
 
-    "/Services/hotel/pmsIntegration": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/pmsIntegration": { // TR Slug: /otel/pms-entegrasyonu
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel PMS Entegrasyonu – OTA, Kanal ve Web Bağlantısı",
+      description: "Elektraweb ve benzeri otel PMS sistemlerinde kurulum, eşleştirme, eğitim ve destek. PMS, OTA, channel manager ve web rezervasyon motoru birlikte çalışsın.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel PMS Integration – OTA, Channel & Web Booking",
+      description: "Setup, mapping, training and support for Elektraweb and similar hotel PMS systems. Connect your PMS with OTAs, channel manager and website booking engine.",
     },
-  
   },
 
-      "/Services/hotel/callCenter": { // TR Slug: /antalya-pazarlama-sistem-kurulumu
+  "/Services/hotel/callCenter": { // TR Slug: /otel/cagri-merkezi
     tr: {
-      title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Otel Rezervasyon Çağrı Merkezi – Çok Dilli Destek",
+      description: "Telefon, WhatsApp, DM, OTA mesajları ve web formlarından gelen rezervasyon taleplerini çok dilli çağrı merkezi ekibiyle tek akışta yönetin.",
     },
     en: {
- title: "Otel Dijital Pazarlama & Dönüşüm Hizmetleri – Turizm Teknolojilerinde Lider | DGTLFACE",
-      description: "DGTLFACE, oteller için SEO, SEM, sosyal medya, PMS entegrasyonu, OTA yönetimi ve 4 dilli çağrı merkezi çözümleri sunar. Turizm sektörüne özel dijital dönüşüm sağlar.",
+      title: "Hotel Reservation Call Center – Multilingual Support",
+      description: "Manage booking requests from phone, WhatsApp, DM, OTA messages and web forms in one flow with a multilingual hotel reservation call center team.",
     },
-  
+  },
+};
+
+/**
+ * Blog kategori listelerinin (/tr/seo/bloglar, /en/hotel/bloglar ...) SEO metinleri.
+ * Anahtarlar app/lib/blog-route-segments.js içindeki segment adlarıdır.
+ */
+export const blogListingSeoConfig = {
+  sem: {
+    tr: {
+      title: "SEM Blogları – Google Ads ve Dijital Reklam Rehberleri",
+      description: "Google Ads, YouTube reklamları, remarketing, dönüşüm takibi ve reklam raporlama üzerine DGTLFACE ekibinin hazırladığı rehberleri okuyun.",
+    },
+    en: {
+      title: "SEM Blog – Google Ads and Digital Advertising Guides",
+      description: "Read DGTLFACE guides on Google Ads, YouTube advertising, remarketing, conversion tracking and ad performance reporting.",
+    },
+  },
+  seo: {
+    tr: {
+      title: "SEO Blogları – Teknik, Yerel ve İçerik SEO Rehberleri",
+      description: "Teknik SEO, yerel SEO, içerik SEO, backlink yönetimi ve SEO raporlama üzerine DGTLFACE ekibinin hazırladığı rehberleri okuyun.",
+    },
+    en: {
+      title: "SEO Blog – Technical, Local and Content SEO Guides",
+      description: "Read DGTLFACE guides on technical SEO, local SEO, content SEO, backlink management and SEO reporting.",
+    },
+  },
+  smm: {
+    tr: {
+      title: "SMM Blogları – Sosyal Medya Strateji ve İçerik Rehberleri",
+      description: "Sosyal medya stratejisi, içerik üretimi, Reels ve kısa video, sosyal medya reklamları ve raporlama üzerine DGTLFACE rehberlerini okuyun.",
+    },
+    en: {
+      title: "SMM Blog – Social Media Strategy and Content Guides",
+      description: "Read DGTLFACE guides on social media strategy, content production, Reels and short video, social media ads and reporting.",
+    },
+  },
+  yazilim: {
+    tr: {
+      title: "Yazılım Blogları – Web Sitesi, CMS ve Sunucu Güvenliği",
+      description: "Web sitesi geliştirme, CMS entegrasyonu, KVKK uyumu, sunucu güvenliği ve teknik bakım üzerine DGTLFACE ekibinin hazırladığı rehberleri okuyun.",
+    },
+    en: {
+      title: "Software Blog – Website, CMS and Server Security Guides",
+      description: "Read DGTLFACE guides on website development, CMS integration, KVKK compliance, server security and technical maintenance.",
+    },
+  },
+  creative: {
+    tr: {
+      title: "Creative Blogları – Tasarım, UI/UX ve Video Rehberleri",
+      description: "Grafik tasarım, UI/UX, video prodüksiyon, etkinlik prodüksiyonu ve kurumsal hediye üzerine DGTLFACE ekibinin hazırladığı rehberleri okuyun.",
+    },
+    en: {
+      title: "Creative Blog – Design, UI/UX and Video Guides",
+      description: "Read DGTLFACE guides on graphic design, UI/UX, video production, event production and corporate gifts.",
+    },
+  },
+  "cagri-merkezi": {
+    tr: {
+      title: "Çağrı Merkezi Blogları – Otel Rezervasyon ve Misafir Desteği",
+      description: "Çok dilli çağrı merkezi, rezervasyon desteği, mesaj yönetimi, performans analizi ve satış sonrası destek üzerine DGTLFACE rehberlerini okuyun.",
+    },
+    en: {
+      title: "Call Center Blog – Hotel Reservation and Guest Support Guides",
+      description: "Read DGTLFACE guides on multilingual call centers, reservation support, message management, performance analysis and after-sales support.",
+    },
+  },
+  "pms-ota": {
+    tr: {
+      title: "PMS & OTA Blogları – Kanal, Fiyat ve Rezervasyon Yönetimi",
+      description: "PMS kurulumu, OTA entegrasyonu, kanal yönetimi, online satış ve rezervasyon yönetimi üzerine DGTLFACE ekibinin hazırladığı rehberleri okuyun.",
+    },
+    en: {
+      title: "PMS & OTA Blog – Channel, Rate and Reservation Management",
+      description: "Read DGTLFACE guides on PMS setup, OTA integration, channel management, online sales and reservation management.",
+    },
+  },
+  raporlama: {
+    tr: {
+      title: "Veri Analizi ve Raporlama Blogları – Looker Studio Rehberleri",
+      description: "Looker Studio panelleri, benchmark ve pazar analizi, satış ve dönüşüm analizi ile KVKK veri güvenliği üzerine DGTLFACE rehberlerini okuyun.",
+    },
+    en: {
+      title: "Data Analytics & Reporting Blog – Looker Studio Guides",
+      description: "Read DGTLFACE guides on Looker Studio dashboards, benchmark and market analysis, sales and conversion analysis and KVKK data security.",
+    },
+  },
+  otel: {
+    tr: {
+      title: "Otel Blogları – Otel SEO, Reklam ve OTA Yönetimi Rehberleri",
+      description: "Otel SEO, otel reklam yönetimi, sosyal medya, OTA ve kanal yönetimi, PMS entegrasyonu ve rezervasyon çağrı merkezi üzerine DGTLFACE rehberlerini okuyun.",
+    },
+    en: {
+      title: "Hotel Blog – Hotel SEO, Advertising and OTA Management Guides",
+      description: "Read DGTLFACE guides on hotel SEO, hotel ads, social media, OTA and channel management, PMS integration and reservation call centers.",
+    },
   },
 };

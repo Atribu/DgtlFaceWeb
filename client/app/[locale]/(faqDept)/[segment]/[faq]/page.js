@@ -22,6 +22,7 @@ import {
   resolveFaqContentSlug,
 } from "@/app/lib/faq-url";
 import { getSiteUrl } from "@/app/lib/site-url";
+import { faqSeoConfigEn } from "@/i18n/faqSeoConfig";
 
 //  Aynı namespace'in locale'e göre doğru slug'ını bul
 function findSlugByNs(ns, locale, FAQ_MAP) {
@@ -117,20 +118,22 @@ export async function generateMetadata({ params }) {
   const resolvedSlug = resolveFaqContentSlug(slug, locale, segment);
   const baseJsonLd = FAQ_JSONLD_MAP?.[resolvedSlug] || FAQ_JSONLD_MAP?.[slug];
   const fixedJsonLd = fixFaqJsonLdLocale(baseJsonLd, locale);
-  if (!fixedJsonLd) return {};
+  const pageNs = FAQ_MAP?.[resolvedSlug];
+  const enSeo = locale === "en" ? faqSeoConfigEn[pageNs] : null;
+  if (!fixedJsonLd && !enSeo) return {};
 
   const siteUrl = getSiteUrl();
   const ogImage = getFaqOgImageUrl({ slug: resolvedSlug, locale, segment, siteUrl });
 
-  const title = fixedJsonLd.dgTitle || fixedJsonLd.name || "";
+  const title = enSeo?.title || fixedJsonLd?.dgTitle || fixedJsonLd?.name || "";
   const description =
-    fixedJsonLd.dgMetaDescription || fixedJsonLd.description || "";
-  const canonical = fixedJsonLd.url || "";
-  const pageNs = FAQ_MAP?.[resolvedSlug];
+    enSeo?.description ||
+    fixedJsonLd?.dgMetaDescription ||
+    fixedJsonLd?.description ||
+    "";
   const trSlug = findFaqSlugByNamespace(pageNs, "tr") || resolvedSlug;
   const enSlug = findFaqSlugByNamespace(pageNs, "en") || resolvedSlug;
-  const canonicalUrl =
-    canonical || `${siteUrl}${buildFaqHrefBySlug(resolvedSlug, locale)}`;
+  const canonicalUrl = `${siteUrl}${buildFaqHrefBySlug(resolvedSlug, locale)}`;
 
   return {
     title,
@@ -167,13 +170,6 @@ export default async function Page({ params }) {
   const slug = resolvedParams?.faq;        // ✅ doğru: [faq]
   const resolvedSlug = resolveFaqContentSlug(slug, locale, segment);
 
-  if (
-    (locale === "en" && /-sss$/.test(slug)) ||
-    (locale === "tr" && /-faq$/.test(slug))
-  ) {
-    permanentRedirect(buildFaqHrefBySlug(resolvedSlug, locale, segment));
-  }
-
   const pageNs = FAQ_MAP?.[resolvedSlug];
   const baseJsonLd = FAQ_JSONLD_MAP?.[resolvedSlug];
   if (!pageNs) notFound();
@@ -182,7 +178,7 @@ export default async function Page({ params }) {
   const canonicalHref = buildFaqHrefBySlug(resolvedSlug, locale);
   const currentHref = `/${locale}/${segment}/${slug}`;
 
-  // Public slug, legacy slug ve canonical path tek yerde normalize edilir.
+  // Public slug, legacy slug, diğer dilin slug'ı ve canonical path tek yerde normalize edilir.
   if (currentHref !== canonicalHref) {
     permanentRedirect(canonicalHref);
   }

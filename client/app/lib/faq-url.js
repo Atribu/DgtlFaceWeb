@@ -62,9 +62,9 @@ function getFaqInternalSlug(slug, locale) {
 }
 
 function getFaqPublicSlug(slug, locale, deptSegment = null) {
-  const internalSlug = getFaqInternalSlug(slug, locale);
+  if (locale !== "tr") return resolveFaqContentSlug(slug, locale, deptSegment);
 
-  if (locale !== "tr") return internalSlug;
+  const internalSlug = getFaqInternalSlug(slug, locale);
 
   const resolvedDeptSegment =
     deptSegment || FAQ_SLUG_DEPT_SEGMENT_MAP?.[locale]?.[internalSlug];
@@ -113,7 +113,22 @@ export function getServicesFaqHref(locale) {
   return `/${locale}/${locale === "en" ? "services-faq" : "hizmetlerimiz-sss"}`;
 }
 
+// Türkçe adreste görünen slug'ı (ör. otel/ota-yonetimi-sss) FAQ_MAP'teki adına çevirir.
+function toInternalTrSlug(slug, deptSegment) {
+  const cleanedSlug = cleanFaqSlug(slug);
+  const internalSlug = TR_FAQ_SLUG_ALIAS_TO_INTERNAL[cleanedSlug] || cleanedSlug;
+
+  return deptSegment === "otel"
+    ? TR_HOTEL_FAQ_PUBLIC_TO_INTERNAL[internalSlug] || internalSlug
+    : internalSlug;
+}
+
 export function resolveFaqContentSlug(slug, locale, deptSegment = null) {
+  // /en/otel/ota-yonetimi-sss gibi karışık adresler İngilizce karşılığını bulabilsin.
+  if (locale === "en" && /-sss$/.test(cleanFaqSlug(slug))) {
+    return getFaqInternalSlug(toInternalTrSlug(slug, deptSegment), locale);
+  }
+
   const internalSlug = getFaqInternalSlug(slug, locale);
 
   if (locale === "tr" && deptSegment === "otel") {

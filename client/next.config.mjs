@@ -29,6 +29,10 @@ const nextConfig = {
   compress: true,
   skipTrailingSlashRedirect: true,
 
+  // Dinamik sayfalarda Next.js title/canonical/hreflang etiketlerini <body> içine
+  // akıtıyor; Googlebot da bu listede yok. Tüm isteklerde <head> içinde kalsınlar.
+  htmlLimitedBots: /.*/,
+
   experimental: {
     optimizePackageImports: ["lucide-react", "date-fns"],
   },

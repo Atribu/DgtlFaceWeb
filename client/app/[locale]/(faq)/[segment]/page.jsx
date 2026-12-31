@@ -23,6 +23,7 @@ import { getFaqOgImageUrl } from "../utils/faqOgImage";
 import FaqMainServer from "../../sss/components/FaqMainServer";
 import JsonLd from "../../components/seo/JsonLd";
 import { getFaqNamespace } from "@/app/lib/get-faq-namespace";
+import { faqSeoConfigEn } from "@/i18n/faqSeoConfig";
 
 // -----------------------------
 // Meta helper
@@ -179,12 +180,13 @@ export async function generateMetadata({ params }) {
   const baseJsonLd = FAQ_JSONLD_MAP?.[localizedSlug] || FAQ_JSONLD_MAP?.[slug];
   const fixedJsonLd = fixFaqJsonLdLocale(baseJsonLd, locale);
 
-  const meta = metaFromJsonLd(fixedJsonLd);
+  const pageNs = FAQ_MAP?.[localizedSlug] || FAQ_MAP?.[slug];
+  const meta =
+    (locale === "en" && faqSeoConfigEn[pageNs]) || metaFromJsonLd(fixedJsonLd);
   if (!meta) return {};
 
   const siteUrl = getSiteUrl();
   const ogImage = getFaqOgImageUrl({ slug, locale, segment: slug, siteUrl });
-  const pageNs = FAQ_MAP?.[localizedSlug] || FAQ_MAP?.[slug];
   const trSlug = findFaqSlugByNamespace(pageNs, "tr") || slug;
   const enSlug = findFaqSlugByNamespace(pageNs, "en") || slug;
   const canonicalUrl = `${siteUrl}${buildFaqHrefBySlug(slug, locale)}`;
@@ -229,7 +231,10 @@ export default async function Page({ params }) {
     (locale === "en" && /-sss$/.test(slug)) ||
     (locale === "tr" && /-faq$/.test(slug))
   ) {
-    permanentRedirect(buildFaqHrefBySlug(slug, locale));
+    const targetHref = buildFaqHrefBySlug(slug, locale);
+    // Karşılığı olmayan slug kendine yönlenip sonsuz döngüye girmesin.
+    if (targetHref === `/${locale}/${slug}`) notFound();
+    permanentRedirect(targetHref);
   }
 
   if (isFaqDetailSlug(slug, locale)) {
